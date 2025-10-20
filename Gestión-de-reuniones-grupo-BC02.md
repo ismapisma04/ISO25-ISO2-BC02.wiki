@@ -8,7 +8,9 @@ Al realizar el análisis, hemos sacado que nuestro proyecto va a tener lo siguie
 * Una semana de trabajo son 40h semanales
 * Un requisito funcional se mapeara en un solo caso de uso (1:1)
 * Un caso de uso se realizara en una y solo una iteración (1:1)
+
 Al realizar los supuestos, hemos obtenido los siguientes:
+
 * La agenda se hará en días en lugar de semanas
 * Duración de la iteración inicial de 6 días
 * Duración de la iteración N de 10 dias
@@ -16,7 +18,9 @@ Al realizar los supuestos, hemos obtenido los siguientes:
 * Los trabajadores no trabajaran en fin de semana ni festivo
 * El proyecto inicia el 16/10/2025
 * Para la arquitectura de cliente-servidor, usaremos la técnica de solapamiento en las iteraciones de elaboración y construcción
+
 Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso para los estudiantes:
+
 * Consulta catálogo bibliográfico general
 * Consulta biblográfica de asignaturas
 * Realización de prestamos
