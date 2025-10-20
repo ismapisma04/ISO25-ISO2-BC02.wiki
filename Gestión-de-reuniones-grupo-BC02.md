@@ -1,6 +1,7 @@
 **Día 15 de octubre**
 
-En la reunión de trabajo celebrada en el 15/10, iniciamos el análisis del enunciado del proyecto. Hemos hecho el análisis y los supuestos, además de empezar los modelos de caso de uso:
+En la reunión de trabajo celebrada en el 15/10, iniciamos el análisis del enunciado del proyecto. Hemos hecho el análisis y los supuestos, además de empezar los modelos de caso de uso
+
 Al realizar el análisis, hemos sacado que nuestro proyecto va a tener lo siguiente:
 * Arquitectura Cliente-Servidor
 * Iteración inicial (fase de inicio) con coste fijo 1000€
