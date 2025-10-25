@@ -29,3 +29,4 @@ Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso 
 * Historial de préstamos
 * Solicitud material bibliográfico
 * Gestión de notificaciones
+* jkf
