@@ -22,13 +22,10 @@ Al realizar los supuestos, hemos obtenido los siguientes:
 
 Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso para los estudiantes:
 
-* Consulta catálogo bibliográfico general
-* Consulta biblográfica de asignaturas
-* Realización de prestamos
-* Acceso a recursos electrónicos
-* Historial de préstamos
-* Solicitud material bibliográfico
-* Gestión de notificaciones
+CDU1. Consulta de material bibliográfico
+CDU2. Gestión de préstamos y devoluciones 
+CDU3. Acceso a recursos electrónicos
+CDU4. Solicitud material bibliográfico
 
 **Día 25 de octubre**
 
@@ -36,33 +33,31 @@ En la reunion de trabajo celebrada el 25/10/2025 vamos a finializar el modelo de
 
 Continuación de los casos de uso para los estudiantes:
 
-* Solicitud del espacio físico
-* Solicitud del hardware específico
-* Unión a grupos de estudio
-* Unión a grupos de lectura
+CDU5. Solicitud del espacio físico o hardware específico
+CDU6. Unión a grupos de estudio y lectura
 
 Casos de uso para los docentes:
 
-* Gestión de bibliografía de asignaturas y proyectos de investigación
-* Gestión de grupos de estudio
-* Consulta de estadísticas de alumnos e investigadores del grupo
-* Acceso a recursos restringidos
-* Solicitud de estudios bibliométricos de I+D
+CDU7. Gestión de bibliografía de asignaturas y proyectos de investigación
+CDU8. Gestión de grupos de estudio
+CDU9. Consulta de estadísticas de alumnos e investigadores del grupo
+CDU10. Acceso a recursos restringidos
+CDU11. Solicitud de estudios bibliométricos de I+D
 
 Casos de uso para el personal bibliotecario:
 
-* Gestión de usuarios
-* Gestión de registros bibliográficos
-* Gestión de préstamos y devoluciones
-* Gestión de reservas
-* Gestión de inventario
-* Realización de informes
+CDU12. Gestión de usuarios
+CDU13. Gestión de registros bibliográficos
+CDU3. Gestión de préstamos y devoluciones 
+CDU14. Gestión de reservas
+CDU15. Gestión de inventario
+CDU16. Realización de informes
 
 Casos de uso para el administrador del sistema:
 
-* Configuración de parámetros del sistema
-* Gestión de roles
-* Auditoría de actividades
-* Integración de sistemas
-* Generación de estadísticas
-* Gestión de actualizaciones
+CDU17. Configuración de parámetros del sistema
+CDU18. Gestión de roles
+CDU19. Auditoría de actividades
+CDU20. Integración de sistemas
+CDU21. Generación de estadísticas
+CDU22. Gestión de actualizaciones
