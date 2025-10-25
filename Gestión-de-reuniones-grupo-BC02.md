@@ -22,7 +22,8 @@ Al realizar los supuestos, hemos obtenido los siguientes:
 
 Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso para los estudiantes:
 
-> CDU1.  Consulta de material bibliográfico
+
+*** CDU1.  Consulta de material bibliográfico
 CDU2.  Gestión de préstamos y devoluciones
 
 CDU3.  Acceso a recursos electrónicos
