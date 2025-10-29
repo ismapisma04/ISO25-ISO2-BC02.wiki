@@ -18,7 +18,8 @@ Al realizar los supuestos, hemos obtenido los siguientes:
 * Salario de cada trabajador: 22€/h
 * Los trabajadores no trabajaran en fin de semana ni festivo
 * El proyecto inicia el 16/10/2025
-* Para la arquitectura de cliente-servidor, usaremos la técnica de solapamiento en las iteraciones de elaboración y construcción
+* Para la arquitectura de cliente-servidor, usaremos la técnica de solapamiento en las iteraciones de elaboración y construcción, creando una tabla de esfuerzos solapada entre los dos 
+* Cada trabajador tendrá conocimientos de todas las áreas, pudiendo trabajar en cualquier sector
 
 Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso para los estudiantes:
 
