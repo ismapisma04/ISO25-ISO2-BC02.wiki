@@ -87,4 +87,4 @@ En la reunión de trabajo celebrada el 29/10/2025, hemos terminado la planificac
 
 **Día 4 de noviembre de 2025**
 
-En la reunión de trabajo celebrada el 4/11/2025, hemos terminado la agenda del proyecto, y hemos empezado la parte de gestión de la configuración
+En la reunión de trabajo celebrada el 4/11/2025, hemos terminado la agenda del proyecto, y hemos empezado la parte de la gestión de configuración
