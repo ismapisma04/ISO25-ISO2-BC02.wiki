@@ -20,6 +20,7 @@ Al realizar los supuestos, hemos obtenido los siguientes:
 * El proyecto inicia el 16/10/2025
 * Para la arquitectura de cliente-servidor, usaremos la técnica de solapamiento en las iteraciones de elaboración y construcción, creando una tabla de esfuerzos solapada entre los dos 
 * Cada trabajador tendrá conocimientos de todas las áreas, pudiendo trabajar en cualquier sector
+* La línea base del proyecto queda perfectamente definida a partir del caso de uso 10
 
 Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso para los estudiantes:
 
