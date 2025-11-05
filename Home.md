@@ -7,6 +7,7 @@
 
 ## <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/76cc8206-0ca4-46a2-b358-b8db84715f81" /> ¿QUIENES SOMOS?
 
+
 <div align="center">
 |       Personas       |          Email's           |
 | -------------------- | -------------------------- |
