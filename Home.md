@@ -1,5 +1,5 @@
 
-### <img width="12" height="12" alt="image" src="https://github.com/user-attachments/assets/8fa8a886-814f-412b-8073-b9e8f3c1147a" /> REPOSITORIO DE TRABAJO TEÓRICO-PRÁCTICO ISO II
+# <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/8fa8a886-814f-412b-8073-b9e8f3c1147a" /> REPOSITORIO DE TRABAJO TEÓRICO-PRÁCTICO ISO II <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/8fa8a886-814f-412b-8073-b9e8f3c1147a" />
 
 # Indice
 
