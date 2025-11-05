@@ -5,6 +5,6 @@
 
 ***
 
-## <img width="900" height="512" alt="image" src="https://github.com/user-attachments/assets/dadb9e0f-1e16-47a6-a7bf-2369848e99de" /> ¿QUIENES SOMOS?
+## <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/76cc8206-0ca4-46a2-b358-b8db84715f81" /> ¿QUIENES SOMOS?
 
 1. Gestión de reuniones ---> [véase](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
