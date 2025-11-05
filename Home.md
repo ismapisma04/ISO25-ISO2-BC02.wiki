@@ -1,6 +1,5 @@
-GIT RAMA DEL GRUPO ISO25-ISO2-BC02
 
-Bienvenido al git de nuestro grupo en él encontraremos los siguientes contenidos:
+### <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/8fa8a886-814f-412b-8073-b9e8f3c1147a" /> REPOSITORIO DE TRABAJO TEÓRICO-PRÁCTICO ISO II
 
 # Indice
 
