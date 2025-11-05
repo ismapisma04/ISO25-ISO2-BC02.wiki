@@ -3,6 +3,8 @@
 <img width="284" height="177" alt="image" src="https://github.com/user-attachments/assets/5f7a1494-9420-4386-b779-70effae1f655" />
 </div>
 
+***
+
 ## <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/930ac8c4-2507-4abf-8aff-ebc55fc18492" /> ¿QUIENES SOMOS?
 
 1. Gestión de reuniones ---> [véase](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
