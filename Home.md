@@ -6,14 +6,11 @@
 ***
 
 ## <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/76cc8206-0ca4-46a2-b358-b8db84715f81" /> ¿QUIENES SOMOS?
-
-<div text-align="center">
-|       Personas       |          Email's           |
-| -------------------- | -------------------------- |
-| Jesús Márquez Duque  | Jesus.Marquez1@alu.uclm.es |
-| Ismael Serrano Usero | Ismael.Serrano3@alu.uclm.es|
-</div>
-
+|       Personas         |          Email's           |
+| --------------------   | -------------------------- |
+| Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es |
+| Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es|
+| Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es|
 ***
 
 1. Gestión de reuniones ---> [véase](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
