@@ -24,4 +24,10 @@
 
 ***
 
-1. Gestión de reuniones ---> [véase](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
+<div align="center">
+
+## 🗒️ÍNDICE
+
+[1.](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02) **Gestión de reuniones**
+
+[2.] 
