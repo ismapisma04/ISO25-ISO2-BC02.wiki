@@ -6,11 +6,12 @@
 
 ***
 
-## <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/76cc8206-0ca4-46a2-b358-b8db84715f81" /> ¿QUIÉNES SOMOS?
-
 <div align="center">
 
- |       Personas         |          Email's            |
+## 👥 ¿QUIÉNES SOMOS?
+
+
+ |       👤Personas      |          📧 Email's         |
  | :--------------------: | :--------------------------:|
  | Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es  |
  | Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es |
