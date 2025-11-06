@@ -109,10 +109,10 @@ Durante esta sesión:
 📅 **Fecha:** 06/11/2025  
 🎯 **Título:** Tutoría con el profesor  
 👥 **Asistencia:** Ainhoa Sánchez, Ismael Serrano, Jesús Marquez y David Ruíz
--El grupo se reunió con el profesor para aclarar dudas sobre el trabajo teórico y
-mostrarle los avances realizados.
 
 ### 📝 Detalles de la reunión
+-El grupo se reunió con el profesor para aclarar dudas sobre el trabajo teórico y
+mostrarle los avances realizados.
 
 
 
