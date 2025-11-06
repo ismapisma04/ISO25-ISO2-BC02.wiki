@@ -26,7 +26,7 @@
 
 <div align="center">
 
-## 📱 TECNOLOGÍA USADA EN EL PROYECTO
+## 🤖 TECNOLOGÍAS USADA EN EL PROYECTO
 
 | 🔧 Programa    |   📖 Edicion/Versión    |
 | :------------: | :-----------: |
