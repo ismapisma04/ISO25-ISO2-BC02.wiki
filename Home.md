@@ -35,13 +35,23 @@
 
 </div>
 
-<div align="center">
-
 ***
+
+<div align="center">
 
 ## 🗒️ÍNDICE DE PÁGINAS
 </div>
 
 1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones)
 2. 
+
+***
+
+<div align="center">
+
+## 📁 DOCUMENTACIÓN DEL PROYECTO
+
+| 📄 Documentos | 📱 Programa usado | 🔗 Enlace |
+| :-------------: | :-----------: | :------------: |
+| Hoja de planificación | Microsoft Excel | [Abrir archivo]()|
 
