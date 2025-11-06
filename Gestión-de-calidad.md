@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 Gestión de calidad
+# 📈 GESTIÓN DE CALIDAD
 </div>
 
 ***
