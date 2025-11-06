@@ -53,5 +53,5 @@
 
 | 📄 Documentos | 📱 Programa usado | 🔗 Enlace |
 | :-------------: | :-----------: | :------------: |
-| Hoja de planificación | Microsoft Excel | [Abrir archivo]()|
+| Hoja de planificación | Microsoft Excel | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx)|
 
