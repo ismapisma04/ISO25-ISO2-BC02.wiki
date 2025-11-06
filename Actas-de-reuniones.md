@@ -17,7 +17,7 @@
 ## 1º Acta
 📅 **Fecha:** 15/10/2025  
 🎯 **Título:** Primera reunión y análisis del enunciado del proyecto  
-👥 **Asistencia:** Todos  
+👥 **Asistencia:** Todos los integrantes 
 
 ### 📝 Detalles de la reunión
 
@@ -54,7 +54,7 @@ Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar 
 ## 2º Acta
 📅 **Fecha:** 25/10/2025  
 🎯 **Título:** Preparar el entorno git y finalizar casos de uso  
-👥 **Asistencia:** Todos  
+👥 **Asistencia:** Todos los integrantes  
 
 ### 📝 Detalles de la reunión
 
@@ -67,19 +67,20 @@ Se completó el **modelo de casos de uso**, continuando el trabajo anterior.
 - **CDU6.** Unión a grupos de estudio.
 
 **Docentes:**
-- CDU7 – CDU11 (gestión, grupos, estadísticas, recursos restringidos, bibliometría).
+- **CDU7 – CDU11** (gestión, grupos, estadísticas, recursos restringidos, bibliometría).
 
 **Personal bibliotecario:**
-- CDU12 – CDU16 (usuarios, registros, préstamos, reservas, inventario, informes).
+- **CDU12 – CDU16** (usuarios, registros, préstamos, reservas, inventario, informes).
 
 **Administrador:**
-- CDU17 – CDU22 (configuración, roles, auditoría, integración, estadísticas y actualizaciones).
+- **CDU17 – CDU22** (configuración, roles, auditoría, integración, estadísticas y actualizaciones).
 
 ---
 
 ## 3º Acta
 📅 **Fecha:** 29/10/2025  
 🎯 **Título:** Terminar planificación y avanzar trabajo teórico  
+👥 **Asistencia:** Todos los integrantes
 
 ### 📝 Detalles de la reunión
 
@@ -92,6 +93,7 @@ Durante esta sesión:
 ## 4º Acta
 📅 **Fecha:** 04/11/2025  
 🎯 **Título:** Terminar agenda y empezar gestión de configuración  
+👥 **Asistencia:** Todos los integrantes, a excepcion de David Ruiz Sánchez
 
 ### 📝 Detalles de la reunión
 
@@ -106,6 +108,7 @@ Durante esta sesión:
 ## 5º Acta
 📅 **Fecha:** 06/11/2025  
 🎯 **Título:** Tutoría con el profesor  
+👥 **Asistencia:** 
 
 ### 📝 Detalles de la reunión
 
