@@ -111,7 +111,7 @@ Durante esta sesión:
 👥 **Asistencia:** Ainhoa Sánchez, Ismael Serrano, Jesús Marquez y David Ruíz
 
 ### 📝 Detalles de la reunión
--El grupo se reunió con el profesor para aclarar dudas sobre el trabajo teórico y
+- El grupo se reunió con el profesor para aclarar dudas sobre el trabajo teórico y
 mostrarle los avances realizados.
 
 
