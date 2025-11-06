@@ -6,7 +6,7 @@
 
 ***
 
-## <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/76cc8206-0ca4-46a2-b358-b8db84715f81" /> ¿Quiénes somos?
+## <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/76cc8206-0ca4-46a2-b358-b8db84715f81" /> ¿QUIÉNES SOMOS?
 
 <div align="center">
 
@@ -20,6 +20,7 @@
  | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    |
 
 </div>
+
 ***
 
 1. Gestión de reuniones ---> [véase](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
