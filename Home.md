@@ -31,3 +31,9 @@
 
 1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones)
 2. 
+
+<div align="center">
+
+## 📱 TECNOLOGÍA USADA EN EL PROYECTO
+</div>
+
