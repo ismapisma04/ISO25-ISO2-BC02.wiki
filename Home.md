@@ -43,7 +43,8 @@
 </div>
 
 1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones)
-2. 
+2. [Gestión de configuración]()
+3. [Gestión de calidad]()
 
 ***
 
