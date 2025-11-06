@@ -27,7 +27,7 @@
 <div align="center">
 
 ## 🗒️ÍNDICE
+</div>
 
-[1.](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02) **Gestión de reuniones**
-
-[2.] 
+1. [Índice de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
+2. 
