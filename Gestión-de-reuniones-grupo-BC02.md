@@ -1,91 +1,114 @@
-**Día 15 de octubre**
+# 📚 Índice de Actas
 
-En la reunión de trabajo celebrada en el 15/10/2025, iniciamos el análisis del enunciado del proyecto. Hemos hecho el análisis y los supuestos, además de empezar los modelos de caso de uso
 
-Al realizar el análisis, hemos sacado que nuestro proyecto va a tener lo siguiente:
-* Arquitectura Cliente-Servidor
-* Iteración inicial (fase de inicio) con coste fijo 1000€
-* Ultima iteracion N (tareas de cierre) con un coste fijo de 2000€
-* Una semana de trabajo son 40h semanales
-* Un requisito funcional se mapeara en un solo caso de uso (1:1)
-* Un caso de uso se realizara en una y solo una iteración (1:1)
+<div align="center">
 
-Al realizar los supuestos, hemos obtenido los siguientes:
+| Nº Acta | Título | Fecha |
+|:------:|--------|:-----:|
+| [1º](#1º-acta) | Primera reunión y análisis del enunciado del proyecto | 15/10/2025 |
+| [2º](#2º-acta) | Preparar el entorno git y finalizar casos de uso | 25/10/2025 |
+| [3º](#3º-acta) | Terminar planificación y avanzar trabajo teórico | 29/10/2025 |
+| [4º](#4º-acta) | Terminar agenda y empezar gestión de configuración | 04/11/2025 |
+| [5º](#5º-acta) | Tutoría con el profesor | 06/11/2025 |
+</div>
 
-* La agenda se hará en días en lugar de semanas
-* Duración de la iteración inicial de 6 días
-* Duración de la iteración N de 10 dias
-* Salario de cada trabajador: 22€/h
-* Los trabajadores no trabajaran en fin de semana ni festivo
-* El proyecto inicia el 16/10/2025
-* Para la arquitectura de cliente-servidor, usaremos la técnica de solapamiento en las iteraciones de elaboración y construcción, creando una tabla de esfuerzos solapada entre los dos 
-* Cada trabajador tendrá conocimientos de todas las áreas, pudiendo trabajar en cualquier sector
-* La línea base del proyecto queda perfectamente definida a partir de la iteración 10
+---
 
-Hemos empezado el modelo de casos de uso obteniendo los siguientes casos de uso para los estudiantes:
+## 1º Acta
+📅 **Fecha:** 15/10/2025  
+🎯 **Título:** Primera reunión y análisis del enunciado del proyecto  
+👥 **Asistencia:** Todos  
 
-CDU1.  Consulta de material bibliográfico
+### 📝 Detalles de la reunión
 
-CDU2.  Gestión de préstamos y devoluciones
+En esta reunión iniciamos el análisis del enunciado del proyecto.  
+Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar los **modelos de caso de uso**.
 
-CDU3.  Acceso a recursos electrónicos
+#### Resultados del análisis:
+- Arquitectura Cliente-Servidor.
+- Iteración inicial (fase de inicio) con coste fijo de **1000€**.
+- Iteración final N (cierre) con coste fijo de **2000€**.
+- Una semana de trabajo son **40 horas**.
+- Relación **1:1** entre requisito funcional → caso de uso.
+- Cada caso de uso se realiza en **una sola iteración**.
 
-CDU4.  Solicitud material bibliográfico
+#### Supuestos definidos:
+- La agenda se organizará en **días**, no semanas.
+- Duración fase inicial: **6 días**.
+- Duración iteración final: **10 días**.
+- Salario por trabajador: **22€/h**.
+- **No se trabaja** fines de semana ni festivos.
+- El proyecto comienza el **16/10/2025**.
+- Se usará **solapamiento** entre iteraciones de elaboración y construcción.
+- Todos los trabajadores pueden trabajar en cualquier área.
+- La **línea base queda definida en la iteración 10**.
 
-**Día 25 de octubre**
+#### Casos de uso iniciales (Estudiantes):
+- **CDU1**. Consulta de material bibliográfico.
+- **CDU2**. Gestión de préstamos y devoluciones.
+- **CDU3**. Acceso a recursos electrónicos.
+- **CDU4**. Solicitud de material bibliográfico.
 
-En la reunion de trabajo celebrada el 25/10/2025 vamos a finializar el modelo de casos de uso, siguiendo la lógica de la reunión anterior
+---
 
-Continuación de los casos de uso para los estudiantes:
+## 2º Acta
+📅 **Fecha:** 25/10/2025  
+🎯 **Título:** Preparar el entorno git y finalizar casos de uso  
+👥 **Asistencia:** Todos  
 
-CDU5.  Solicitud del espacio físico o hardware específico
+### 📝 Detalles de la reunión
 
-CDU6.  Unión a grupos de estudio y lectura
+Se completó el **modelo de casos de uso**, continuando el trabajo anterior.
 
-Casos de uso para los docentes:
+#### Nuevos casos de uso añadidos:
 
-CDU7.  Gestión de bibliografía de asignaturas y proyectos de investigación
+**Estudiantes:**
+- **CDU5.** Solicitud de espacio físico o hardware.
+- **CDU6.** Unión a grupos de estudio.
 
-CDU8.  Gestión de grupos de estudio
+**Docentes:**
+- CDU7 – CDU11 (gestión, grupos, estadísticas, recursos restringidos, bibliometría).
 
-CDU9.  Consulta de estadísticas de alumnos e investigadores del grupo
+**Personal bibliotecario:**
+- CDU12 – CDU16 (usuarios, registros, préstamos, reservas, inventario, informes).
 
-CDU10.  Acceso a recursos restringidos
+**Administrador:**
+- CDU17 – CDU22 (configuración, roles, auditoría, integración, estadísticas y actualizaciones).
 
-CDU11.  Solicitud de estudios bibliométricos de I+D
+---
 
-Casos de uso para el personal bibliotecario:
+## 3º Acta
+📅 **Fecha:** 29/10/2025  
+🎯 **Título:** Terminar planificación y avanzar trabajo teórico  
 
-CDU12.  Gestión de usuarios
+### 📝 Detalles de la reunión
 
-CDU13.  Gestión de registros bibliográficos
+Durante esta sesión:
+- Se **finalizó la planificación** del proyecto.
+- Se **inició la elaboración de la agenda** detallada.
 
-CDU3.  Gestión de préstamos y devoluciones 
+---
 
-CDU14.  Gestión de reservas
+## 4º Acta
+📅 **Fecha:** 04/11/2025  
+🎯 **Título:** Terminar agenda y empezar gestión de configuración  
 
-CDU15.  Gestión de inventario
+### 📝 Detalles de la reunión
 
-CDU16.  Realización de informes
+- Se **finalizó la agenda** del proyecto.
+- Se comenzó la **gestión de configuración**, incluyendo:
+  - Control de versiones,
+  - Organización de ramas,
+  - Flujo de trabajo colaborativo.
 
-Casos de uso para el administrador del sistema:
+---
 
-CDU17.  Configuración de parámetros del sistema
+## 5º Acta
+📅 **Fecha:** 06/11/2025  
+🎯 **Título:** Tutoría con el profesor  
 
-CDU18.  Gestión de roles
+### 📝 Detalles de la reunión
 
-CDU19.  Auditoría de actividades
 
-CDU20.  Integración de sistemas
 
-CDU21.  Generación de estadísticas
-
-CDU22.  Gestión de actualizaciones
-
-**Día 29 de octubre de 2025**
-
-En la reunión de trabajo celebrada el 29/10/2025, hemos terminado la planificación, y hemos empezado la agenda del proyecto
-
-**Día 4 de noviembre de 2025**
-
-En la reunión de trabajo celebrada el 4/11/2025, hemos terminado la agenda del proyecto, y hemos empezado la parte de la gestión de configuración, en la que se incluye el control de versiones
+---
