@@ -44,7 +44,7 @@
 
 1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones)
 2. [Gestión de configuración](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n)
-3. [Gestión de calidad]()
+3. [Gestión de calidad](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-calidad)
 
 ***
 
