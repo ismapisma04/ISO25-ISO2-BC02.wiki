@@ -27,17 +27,19 @@
 <div align="center">
 
 ## 📱 TECNOLOGÍA USADA EN EL PROYECTO
+
+| 🔧 Programa    |   📖 Edicion/Versión    |
+| :------------: | :-----------: |
+| Microsoft Word | Office 2025   |
+| Microsoft Excel| Office 2025   |
+
 </div>
 
-| 🔧 Herramienta |    Versión    |
-| :------------: | :-----------: |
-| Microsoft word | Office 2025   |
-| Microsoft excel| Office 2025   |
 <div align="center">
 
 ***
 
-## 🗒️ÍNDICE
+## 🗒️ÍNDICE DE PÁGINAS
 </div>
 
 1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones)
