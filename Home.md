@@ -1,5 +1,6 @@
-# <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/8fa8a886-814f-412b-8073-b9e8f3c1147a" /> REPOSITORIO DE TRABAJO TEÓRICO-PRÁCTICO ISO II GRUPO BC02
 <div align="center">
+
+# <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/8fa8a886-814f-412b-8073-b9e8f3c1147a" /> REPOSITORIO DE TRABAJO TEÓRICO-PRÁCTICO ISO II GRUPO BC02
 <img width="284" height="177" alt="image" src="https://github.com/user-attachments/assets/5f7a1494-9420-4386-b779-70effae1f655" />
 </div>
 
