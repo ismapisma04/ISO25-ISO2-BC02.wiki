@@ -29,5 +29,5 @@
 ## 🗒️ÍNDICE
 </div>
 
-1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-reuniones-grupo-BC02)
+1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones)
 2. 
