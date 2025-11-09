@@ -130,7 +130,7 @@ mostrarle los avances realizados.
     * Ainhoa Sanchez Esteban y Carlos Salgado Rojas se encargarán de terminar el versionado y de revisar que todos los puntos del plan de gestión de configuración estan puestos 
     * David Ruiz Sánchez y Manuel Porrero Sierra se encargarán de explicar cuáles casos de uso hemos unificado y porqué
 
-Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del plan de gestión de configuración estan puestos, algo que ya está correcto y que ha añadido a la wiki, mientras que Jesús Márquez Duque ha avanzado en la parte de gestión de calidad, añadiendo la característica de fiabilidad al proyecto
+Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del plan de gestión de configuración estan puestos, algo que ya está correcto y que ha añadido a la wiki, y ha indicado los roles de cada integrante del grupo, mientras que Jesús Márquez Duque ha avanzado en la parte de gestión de calidad, añadiendo la característica de fiabilidad al proyecto
 
 ---
 
