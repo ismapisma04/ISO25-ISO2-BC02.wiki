@@ -121,7 +121,7 @@ mostrarle los avances realizados.
 
 ## 6º Acta
 📅 **Fecha:** 09/11/2025  
-🎯 **Título:** Distribución de puntos del trabajo que quedan 
+🎯 **Título:** Distribución de puntos del trabajo que quedan  
 👥 **Asistencia:** Todos los integrantes menos David Ruiz Sánchez
 
 ### 📝 Detalles de la reunión
