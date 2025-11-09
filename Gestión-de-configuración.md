@@ -11,19 +11,19 @@ Propósitos: crear el plan de configuración de la gestión de la biblioteca uni
 
 ---
 
-Alcance del plan: Este plan se aplica a todas las fases del ciclo de vida de nuestro proyecto, abarcando desde la toma de requisitos hasta la entrega y mantenimiento. En ella tendremos las configuraciones de software, documentación, versiones y bases de datos 
+-Alcance del plan: Este plan se aplica a todas las fases del ciclo de vida de nuestro proyecto, abarcando desde la toma de requisitos hasta la entrega y mantenimiento. En ella tendremos las configuraciones de software, documentación, versiones y bases de datos 
 
  
 
-Relación con la organización y otros proyectos: Se usarán políticas y metodologías, así como estándares de buenas prácticas como el IEEE 828:2012 o el ISO/IEC 
+-Relación con la organización y otros proyectos: Se usarán políticas y metodologías, así como estándares de buenas prácticas como el IEEE 828:2012 o el ISO/IEC 
 
  
 
-Términos clave:  Base line, branch, commit, pull, elemento de configuración, tag, merge, release, issue 
+-Términos clave:  Base line, branch, commit, pull, elemento de configuración, tag, merge, release, issue 
 
  
 
-Referencias: Términos como línea base, auditorias, semantic versioning y estándares como IEE 828:2012 
+-Referencias: Términos como línea base, auditorias, semantic versioning y estándares como IEE 828:2012 
 
  
 
@@ -59,15 +59,15 @@ Todo esto se hace mediante Configuration Manager (CM)
 
 El equipo trabaja con capacidades multidisciplinares, de acuerdo con nuestros supuestos, siguiendo la planificación propuesta de trabajo teniendo en cuenta las horas y los costes necesarios. Se realizará además un control de versiones para la realización de las iteraciones. 
 
-Los roles coordinador quedan: 
+-Los roles coordinador quedan: 
 
-Coordinador: Jesus Márquez Duque 
+-Coordinador: Jesus Márquez Duque 
 
-Responsables de coordinación: Ainhoa Sánchez Esteban y Carlos Salgado Rojas 
+-Responsables de coordinación: Ainhoa Sánchez Esteban y Carlos Salgado Rojas 
 
-Desarrolladores: Manuel Porrero Sierra y David Ruíz Sánchez 
+-Desarrolladores: Manuel Porrero Sierra y David Ruíz Sánchez 
 
-Revisor de calidad: Ismael Serrano Usero 
+-Revisor de calidad: Ismael Serrano Usero 
  
 ---
 
@@ -79,7 +79,7 @@ Se deberá realizar un control de versiones mediante ramas (main, develop, featu
 
 **POLITICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS**
 
-Semantic versioning 2.0 (formato m.m.p): 
+-Semantic versioning 2.0 (formato m.m.p): 
 
 MAJOR:  Cambios que rompen la compatibilidad 
 
@@ -87,13 +87,13 @@ MINOR: Cambios que no rompen la compatibilidad de las dependencias
 
 PATCH: Arreglos que no cambian la interfaz 
 
-Commits 
+-Commits 
 
-Revisiones de código 
+-Revisiones de código 
 
-Auditorias de cambios 
+-Auditorias de cambios 
 
-Liberaciones: Solo versiones válidas probadas 
+-Liberaciones: Solo versiones válidas probadas 
 
 ---
 
