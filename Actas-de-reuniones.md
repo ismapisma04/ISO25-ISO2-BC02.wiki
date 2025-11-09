@@ -125,4 +125,14 @@ mostrarle los avances realizados.
 👥 **Asistencia:** Todos los integrantes menos David Ruiz Sánchez
 
 ### 📝 Detalles de la reunión
-- Nos hemos repartido los puntos que faltan en el trabajo
+- Nos hemos repartido los puntos que faltan en el trabajo de tal forma que: 
+    * Ismael Serrano Usero y Jesús Márquez Duque se encargarán del apartado de gestión de calidad, que consiste en elegir las características de calidad que podrían implementarse en el proyecto, justificando dicha elección, y como cambia la planificacion del proyecto en cuanto a esas características
+    * Ainhoa Sanchez Esteban y Carlos Salgado Rojas se encargarán de terminar el versionado y de revisar que todos los puntos del plan de gestión de configuración estan puestos 
+    * David Ruiz Sánchez y Manuel Porrero Sierra se encargarán de explicar cuáles casos de uso hemos unificado y porqué
+
+
+---
+
+
+
+
