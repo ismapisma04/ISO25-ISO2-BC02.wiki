@@ -108,7 +108,7 @@ Durante esta sesión:
 ## 5º Acta
 📅 **Fecha:** 06/11/2025  
 🎯 **Título:** Tutoría con el profesor  
-👥 **Asistencia:** Ainhoa Sánchez, Ismael Serrano, Jesús Marquez y David Ruíz
+👥 **Asistencia:** Ainhoa Sánchez Esteban, Ismael Serrano Usero, Jesús Marquez Duque y David Ruiz Sanchez
 
 ### 📝 Detalles de la reunión
 - El grupo se reunió con el profesor para aclarar dudas sobre el trabajo teórico y
@@ -117,3 +117,11 @@ mostrarle los avances realizados.
 
 
 ---
+
+## 6º Acta
+📅 **Fecha:** 09/11/2025  
+🎯 **Título:** Tutoría con el profesor  
+👥 **Asistencia:** 
+
+### 📝 Detalles de la reunión
+- 
