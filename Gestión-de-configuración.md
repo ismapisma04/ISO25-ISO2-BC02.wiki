@@ -5,7 +5,7 @@
 
 ***
 
-##**INTRODUCCIÓN** 
+##INTRODUCCIÓN
 
 Propósitos: crear el plan de configuración de la gestión de la biblioteca universitaria, utilizando para ello una arquitectura cliente-servidor y realizando un control de versiones, controles de cambio y optimización del sistema. 
 
@@ -27,13 +27,13 @@ Propósitos: crear el plan de configuración de la gestión de la biblioteca uni
 
  
 
-##**CRITERIOS PARA LA IDENTIFICACIÓN DE LOS ELEMENTOS DE CONFIGURACIÓN**
+##CRITERIOS PARA LA IDENTIFICACIÓN DE LOS ELEMENTOS DE CONFIGURACIÓN
 
 Aplicamos el Configuration Management (CM) para proteger la integridad del producto. Tendremos documentos (requisitos, análisis, diseño…), bases de datos, pruebas, configuraciones del servidor (con scripts de despliegues) y entregables. 
 
 ---
 
-**LIMITACIONES Y SUPOSICIONES**
+##LIMITACIONES Y SUPOSICIONES
 
 Tendremos un total de 6 trabajadores, todos con capacidades de realizar cualquier disciplina. Se tiene en cuenta una arquitectura cliente-servidor con solapamiento entre ambos. Se utilizarán herramientas gratuitas pues se cuenta con limitaciones económicas para la realización. 
 
@@ -41,7 +41,7 @@ Se trabajará en una única rama para el desarrollo y la producción. El presupu
 
 ---
 
-##**RESPONSABILIDADES Y AUTORIDADES DEL PLAN**
+##RESPONSABILIDADES Y AUTORIDADES DEL PLAN
 
 Para realizar la aplicación del Plan de Gestión de Configuración vamos a requerir una serie de roles definidos, dando así consigo responsabilidades y niveles de autoridad. 
 
@@ -55,7 +55,7 @@ Todo esto se hace mediante Configuration Manager (CM)
 
 ---
 
-##**ORGANIZACIÓN DEL PROYECTO** 
+##ORGANIZACIÓN DEL PROYECTO
 
 El equipo trabaja con capacidades multidisciplinares, de acuerdo con nuestros supuestos, siguiendo la planificación propuesta de trabajo teniendo en cuenta las horas y los costes necesarios. Se realizará además un control de versiones para la realización de las iteraciones. 
 
@@ -71,13 +71,13 @@ El equipo trabaja con capacidades multidisciplinares, de acuerdo con nuestros su
  
 ---
 
-##**RESPONSABILIDADES DE LA GESTIÓN DE CONFIGURACIÓN**
+##RESPONSABILIDADES DE LA GESTIÓN DE CONFIGURACIÓN
 
 Se deberá realizar un control de versiones mediante ramas (main, develop, feature, release y hotfix). Se usaran tags para marcar las versiones de los elementos de configuracion, auditorias para la revision antes de la liberación y backups para la realizacion de copias periodicas. 
 
 ---
 
-##**POLITICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS**
+##POLITICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS
 
 -Semantic versioning 2.0 (formato m.m.p): 
 
@@ -97,7 +97,7 @@ PATCH: Arreglos que no cambian la interfaz
 
 ---
 
-##**ACTIVIDADES PLANIFICADAS, AGENDAS Y RECURSOS** 
+##ACTIVIDADES PLANIFICADAS, AGENDAS Y RECURSOS 
 
 Agendas del CM: El proyecto inicia con la It0, dedicada a la planificación e identificación de elementos de configuración, continuando con el control de versiones y auditorías en iteraciones posteriores hasta la liberación final. 
 
@@ -105,7 +105,7 @@ Recursos del CM: Usaremos Git como repositorio, para el control de versiones, do
 
 ---
  
-**MANTENIMIENTO DEL PLAN DEL CONFIGURATION MANAGEMENT (CM)** 
+##MANTENIMIENTO DEL PLAN DEL CONFIGURATION MANAGEMENT (CM) 
 
 Tendremos un documento de configuración que habrá que revisar en cada iteración, registrando cambios en una petición de cambios evaluada por el CM, para poder adaptar el proyecto a necesidades cambiantes. 
 
@@ -115,6 +115,6 @@ Quedaran documentadas todas las modificaciones y reuniones en la wiki para garan
 
 --- 
 
-##**CONTROL DE VERSIONES** 
+##CONTROL DE VERSIONES
 
 Realizaremos un informe de control de versiones para controlar la realización de todos los componentes de nuestro sistema, comprobando que quedan perfectamente identificados y realizados. Para su realización usaremos el esquema de versionado de Semantic Versioning. 
