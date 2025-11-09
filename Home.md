@@ -11,14 +11,14 @@
 ## 👥 ¿QUIÉNES SOMOS?
 
 
- |       👤Personas      |          📧 Email's         |
- | :--------------------: | :--------------------------:|
- | Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es  |
- | Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es |
- | Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es |
- | Carlos Salgado Rojas   | Carlos.Salgado3@alu.uclm.es |
- | Manuel Porrero Sierra  | Manuel.Porrero@alu.uclm.es  |
- | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    |
+ |       👤Personas      |          📧 Email's         | ⚔️ Roles |
+ | :--------------------: | :--------------------------: | :---------------: |
+ | Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es  | Coordinador |
+ | Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es | Revisor |
+ | Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es | Configuracion |
+ | Carlos Salgado Rojas   | Carlos.Salgado3@alu.uclm.es | Configuracion |
+ | Manuel Porrero Sierra  | Manuel.Porrero@alu.uclm.es  | Desarrollador |
+ | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    | Desarrollador |
 
 </div>
 
