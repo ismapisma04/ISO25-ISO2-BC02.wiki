@@ -4,6 +4,7 @@
 </div>
 
 ***
+
 **INTRODUCCIÓN** 
 
 Propósitos: crear el plan de configuración de la gestión de la biblioteca universitaria, utilizando para ello una arquitectura cliente-servidor y realizando un control de versiones, controles de cambio y optimización del sistema. 
@@ -30,7 +31,7 @@ Referencias: Términos como línea base, auditorias, semantic versioning y está
 
 Aplicamos el Configuration Management (CM) para proteger la integridad del producto. Tendremos documentos (requisitos, análisis, diseño…), bases de datos, pruebas, configuraciones del servidor (con scripts de despliegues) y entregables. 
 
- 
+---
 
 **LIMITACIONES Y SUPOSICIONES**
 
@@ -38,7 +39,7 @@ Tendremos un total de 6 trabajadores, todos con capacidades de realizar cualquie
 
 Se trabajará en una única rama para el desarrollo y la producción. El presupuesto para la iteración inicial sera de 1000€ y la iteración final de 2000€ 
 
- 
+---
 
 **RESPONSABILIDADES Y AUTORIDADES DEL PLAN**
 
@@ -51,6 +52,8 @@ Todo la Gestión de Configuración va a estar supervisado por el coordinador del
 Todo el equipo estará implicado sobre todo en seguir el plan acordado e implementar correctamente las politicas definidas previamente por la CMA e ir gestionando las versiones, las ramas, auditorías de configuración, etc.  
 
 Todo esto se hace mediante Configuration Manager (CM)  
+
+---
 
 **ORGANIZACIÓN DEL PROYECTO** 
 
@@ -66,10 +69,13 @@ Desarrolladores: Manuel Porrero Sierra y David Ruíz Sánchez
 
 Revisor de calidad: Ismael Serrano Usero 
  
+---
 
 **RESPONSABILIDADES DE LA GESTIÓN DE CONFIGURACIÓN**
 
 Se deberá realizar un control de versiones mediante ramas (main, develop, feature, release y hotfix). Se usaran tags para marcar las versiones de los elementos de configuracion, auditorias para la revision antes de la liberación y backups para la realizacion de copias periodicas. 
+
+---
 
 **POLITICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS**
 
@@ -89,12 +95,15 @@ Auditorias de cambios
 
 Liberaciones: Solo versiones válidas probadas 
 
+---
+
 **ACTIVIDADES PLANIFICADAS, AGENDAS Y RECURSOS** 
 
 Agendas del CM: El proyecto inicia con la It0, dedicada a la planificación e identificación de elementos de configuración, continuando con el control de versiones y auditorías en iteraciones posteriores hasta la liberación final. 
 
 Recursos del CM: Usaremos Git como repositorio, para el control de versiones, documentación y organización del proyecto, ademas de maven para las compilaciones y visual paradign para el modelado UML 
 
+---
  
 **MANTENIMIENTO DEL PLAN DEL CONFIGURATION MANAGEMENT (CM)** 
 
@@ -104,7 +113,7 @@ El plan de configuración permitirá la integración, mostrando las versiones li
 
 Quedaran documentadas todas las modificaciones y reuniones en la wiki para garantizar el avance del desarrollo 
 
- 
+--- 
 
 **CONTROL DE VERSIONES** 
 
