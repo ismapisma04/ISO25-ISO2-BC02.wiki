@@ -10,6 +10,7 @@
 | [3º](#3º-acta) | Terminar planificación y avanzar trabajo teórico | 29/10/2025 |
 | [4º](#4º-acta) | Terminar agenda y empezar gestión de configuración | 04/11/2025 |
 | [5º](#5º-acta) | Tutoría con el profesor | 06/11/2025 |
+| [6º](#6º-acta) | Distribución de puntos del trabajo que quedan| 09/11/2025|
 </div>
 
 ---
@@ -111,7 +112,7 @@ Durante esta sesión:
 👥 **Asistencia:** Ainhoa Sánchez Esteban, Ismael Serrano Usero, Jesús Marquez Duque y David Ruiz Sanchez
 
 ### 📝 Detalles de la reunión
-- El grupo se reunió con el profesor para aclarar dudas sobre el trabajo teórico y
+- El grupo se reunió con el profesor Moisés Rodriguez Monje para aclarar dudas sobre el trabajo teórico y
 mostrarle los avances realizados.
 
 
@@ -120,8 +121,8 @@ mostrarle los avances realizados.
 
 ## 6º Acta
 📅 **Fecha:** 09/11/2025  
-🎯 **Título:** Tutoría con el profesor  
-👥 **Asistencia:** 
+🎯 **Título:** Distribución de puntos del trabajo que quedan 
+👥 **Asistencia:** Todos los integrantes menos David Ruiz Sánchez
 
 ### 📝 Detalles de la reunión
-- 
+- Nos hemos repartido los puntos que faltan en el trabajo
