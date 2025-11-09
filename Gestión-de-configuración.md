@@ -5,7 +5,7 @@
 
 ***
 
-- **INTRODUCCIÓN** 
+**- INTRODUCCIÓN** 
 
 Propósitos: crear el plan de configuración de la gestión de la biblioteca universitaria, utilizando para ello una arquitectura cliente-servidor y realizando un control de versiones, controles de cambio y optimización del sistema. 
 
