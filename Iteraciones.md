@@ -2,7 +2,7 @@
 
 | **✔️ Iteraciones** |
 | :----------------: |
-| [Iteración 0](ITERACIÓN-0) |
+| [Iteración 0](##:ITERACIÓN-0) |
 
 <div align="center">
 
