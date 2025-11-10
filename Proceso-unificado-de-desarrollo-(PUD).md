@@ -59,4 +59,4 @@ Tendremos los siguientes casos de uso, según el cliente:
 - **CDU19**. Auditoría de actividades
 - **CDU20**. Integración de sistemas
 - **CDU21**. Generación de estadísticas
-– **CDU22**. Gestión de actualizaciones
+- **CDU22**. Gestión de actualizaciones
