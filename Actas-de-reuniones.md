@@ -10,7 +10,8 @@
 | [3º](#3º-acta) | Terminar planificación y avanzar trabajo teórico | 29/10/2025 |
 | [4º](#4º-acta) | Terminar agenda y empezar gestión de configuración | 04/11/2025 |
 | [5º](#5º-acta) | Tutoría con el profesor | 06/11/2025 |
-| [6º](#6º-acta) | Distribución de puntos del trabajo que quedan| 09/11/2025|
+| [6º](#6º-acta) | Distribución de puntos del trabajo que quedan | 09/11/2025 |
+| [7º](#7º-acta) | Comienzo de la realización del trabajo práctico | 10/11/2025 |
 </div>
 
 ---
