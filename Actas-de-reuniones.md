@@ -64,30 +64,30 @@ Se completó el **modelo de casos de uso**, continuando el trabajo anterior.
 #### Nuevos casos de uso añadidos:
 
 **Estudiantes:**
-- **CDU5.** Solicitud de espacio físico o hardware.
-- **CDU6.** Unión a grupos de estudio.
+- **CDU5**. Solicitud de espacio físico o hardware.
+- **CDU6**. Unión a grupos de estudio.
 
 **Docentes:**
-- **CDU7.** Gestión de bibliografía de asignaturas y proyectos de investigación
-- **CDU8.** Gestión de grupos de estudio
-- **CDU9.** Consulta de estadísticas de alumnos e investigadores del grupo
-- **CDU10.** Acceso a recursos restringidos
-– **CDU11.** Solicitud de estudios bibliométricos de I+D
+- **CDU7**. Gestión de bibliografía de asignaturas y proyectos de investigación
+- **CDU8**. Gestión de grupos de estudio
+- **CDU9**. Consulta de estadísticas de alumnos e investigadores del grupo
+- **CDU10**. Acceso a recursos restringidos
+– **CDU11**. Solicitud de estudios bibliométricos de I+D
 
 **Personal bibliotecario:**
-- **CDU12.** Gestión de usuarios
-- **CDU13.** Gestión de registros bibliográficos
-- **CDU14.** Gestión de reservas
-- **CDU15.** Gestión de inventario
-- **CDU16.** Realización de informes
+- **CDU12**. Gestión de usuarios
+- **CDU13**. Gestión de registros bibliográficos
+- **CDU14**. Gestión de reservas
+- **CDU15**. Gestión de inventario
+- **CDU16**. Realización de informes
 
 **Administrador:**
-- **CDU17.** Configuración de parámetros del sistema
-- **CDU18.** Gestión de roles
-- **CDU19.** Auditoría de actividades
-- **CDU20.** Integración de sistemas
-- **CDU21.** Generación de estadísticas
-– **CDU22.** Gestión de actualizaciones
+- **CDU17**. Configuración de parámetros del sistema
+- **CDU18**. Gestión de roles
+- **CDU19**. Auditoría de actividades
+- **CDU20**. Integración de sistemas
+- **CDU21**. Generación de estadísticas
+– **CDU22**. Gestión de actualizaciones
 
 ---
 
