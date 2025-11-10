@@ -107,6 +107,4 @@ Para la realización del proyecto práctico, se acuerda que las parejas de traba
 
 - **Testers:** Ainhoa Sánchez Esteban e Ismael Serrano Usero
 
-Se ha comenzado ademas la realización del diagrama de casos de uso en la iteración 0 para el comienzo de la realización práctica de la planificación
-
-
+Se ha comenzado ademas la realización del diagrama de casos de uso en la iteración 0 para el comienzo de la realización práctica de la planificación. Además, Jesús Márquez Duque ha explicado las características de calidad de fiabilidad y portabilidad de la gestión de calidad
