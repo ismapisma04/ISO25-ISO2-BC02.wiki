@@ -54,16 +54,18 @@
 
 <div align="center">
 
-## 🗒️ÍNDICE DE ITERACIONES
+## ✔️ ÍNDICE DE ITERACIONES
 
 | 📄 **Páginas** |
 | :-----------------------------------------------------------------------------------------------------------------: |
-| 1. [Actas de reuniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Actas-de-reuniones) |
-| 2. [Proceso unificado de desarrollo(PUD)](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Proceso-unificado-de-desarrollo-(PUD))|
-| 3. [Gestión de configuración](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n) |
-| 4. [Gestión de calidad](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-calidad) |
+| [Iteración 0](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-0) |
+| [Iteración 1](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-1) |
+| [Iteración 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-2) |
+| [Iteración 3](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-3) |
 
 </div>
+
+***
 
 <div align="center">
 
