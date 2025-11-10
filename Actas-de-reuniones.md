@@ -72,7 +72,7 @@ Se completó el **modelo de casos de uso**, continuando el trabajo anterior.
 - **CDU8**. Gestión de grupos de estudio
 - **CDU9**. Consulta de estadísticas de alumnos e investigadores del grupo
 - **CDU10**. Acceso a recursos restringidos
-– **CDU11**. Solicitud de estudios bibliométricos de I+D
+- **CDU11**. Solicitud de estudios bibliométricos de I+D
 
 **Personal bibliotecario:**
 - **CDU12**. Gestión de usuarios
