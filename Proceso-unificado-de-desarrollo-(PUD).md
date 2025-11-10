@@ -2,3 +2,8 @@
 
 # 📆 PROCESO UNIFICADO DE DESARROLLO
 </div>
+
+***
+
+## ANÁLISIS Y SUPUESTOS
+
