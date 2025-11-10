@@ -96,7 +96,7 @@ Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del p
 ## 7º Acta
 📅 **Fecha:** 10/11/2025  
 🎯 **Título:** Comienzo de la realización del trabajo práctico  
-👥 **Asistencia:** Todos menos David Ruiz e Ismael Serrano
+👥 **Asistencia:** Todos menos David Ruiz Sánchez e Ismael Serrano Usero
 
 ### 📝 Detalles de la reunión
 Para la realización del proyecto práctico, se acuerda que las parejas de trabajo queden:
