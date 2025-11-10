@@ -47,7 +47,7 @@
 | 2. [Proceso unificado de desarrollo(PUD)](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Proceso-unificado-de-desarrollo-(PUD))|
 | 3. [Gestión de configuración](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n) |
 | 4. [Gestión de calidad](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-calidad) |
-
+| 5. [Iteraciones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteraciones) |
 </div>
 
 ***
