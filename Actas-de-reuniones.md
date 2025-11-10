@@ -25,14 +25,6 @@
 En esta reunión iniciamos el análisis del enunciado del proyecto.  
 Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar los **modelos de caso de uso**.
 
-
-
-#### Casos de uso iniciales (Estudiantes):
-- **CDU1**. Consulta de material bibliográfico.
-- **CDU2**. Gestión de préstamos y devoluciones.
-- **CDU3**. Acceso a recursos electrónicos.
-- **CDU4**. Solicitud de material bibliográfico.
-
 ---
 
 ## 2º Acta
@@ -43,34 +35,6 @@ Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar 
 ### 📝 Detalles de la reunión
 
 Se completó el **modelo de casos de uso**, continuando el trabajo anterior.
-
-#### Nuevos casos de uso añadidos:
-
-**Estudiantes:**
-- **CDU5**. Solicitud de espacio físico o hardware.
-- **CDU6**. Unión a grupos de estudio.
-
-**Docentes:**
-- **CDU7**. Gestión de bibliografía de asignaturas y proyectos de investigación
-- **CDU8**. Gestión de grupos de estudio
-- **CDU9**. Consulta de estadísticas de alumnos e investigadores del grupo
-- **CDU10**. Acceso a recursos restringidos
-- **CDU11**. Solicitud de estudios bibliométricos de I+D
-
-**Personal bibliotecario:**
-- **CDU12**. Gestión de usuarios
-- **CDU13**. Gestión de registros bibliográficos
-- **CDU14**. Gestión de reservas
-- **CDU15**. Gestión de inventario
-- **CDU16**. Realización de informes
-
-**Administrador:**
-- **CDU17**. Configuración de parámetros del sistema
-- **CDU18**. Gestión de roles
-- **CDU19**. Auditoría de actividades
-- **CDU20**. Integración de sistemas
-- **CDU21**. Generación de estadísticas
-– **CDU22**. Gestión de actualizaciones
 
 ---
 
@@ -110,7 +74,6 @@ Durante esta sesión:
 ### 📝 Detalles de la reunión
 - El grupo se reunió con el profesor Moisés Rodriguez Monje para aclarar dudas sobre el trabajo teórico y
 mostrarle los avances realizados.
-
 
 
 ---
