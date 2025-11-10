@@ -5,7 +5,7 @@
 
 ***
 
-## 3.1- FIABILIDAD
+## FIABILIDAD
 Para que sea fiable, el proyecto ha de:
 - Tener mayor madurez, es decir, que el proyecto esté preparado para su uso. Para ello, nuestro sistema tiene que hacer correctamente las funciones tanto del cliente, como del servidor
 - Tener disponibilidad, es decir, que el proyecto sea operativo siempre. Para ello, nuestro sistema puede tener varios servidores para que, si uno falla, otro pueda sustituirse en su lugar
@@ -18,7 +18,7 @@ Esta característica de calidad afecta a las siguientes fases de planificación 
 
 ---
 
-## 3.2- PORTABILIDAD
+## PORTABILIDAD
 Para que sea portable, el proyecto ha de:
 - Adaptarse al cliente que use este sistema. Para ello, hay que probar en distintos dispositivos el correcto funcionamiento del sistema
 - Tener capacidad de ser instalado, de tal forma que el proyecto pueda instalarse en cualquier sistema operativo. Para ello, se pueden realizar pruebas de instalación del sistema en cada uno de los sistemas operativos   
