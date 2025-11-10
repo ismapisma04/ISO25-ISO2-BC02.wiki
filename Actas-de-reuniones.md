@@ -25,24 +25,7 @@
 En esta reunión iniciamos el análisis del enunciado del proyecto.  
 Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar los **modelos de caso de uso**.
 
-#### Resultados del análisis:
-- Arquitectura Cliente-Servidor.
-- Iteración inicial (fase de inicio) con coste fijo de **1000€**.
-- Iteración final N (cierre) con coste fijo de **2000€**.
-- Una semana de trabajo son **40 horas**.
-- Relación **1:1** entre requisito funcional → caso de uso.
-- Cada caso de uso se realiza en **una sola iteración**.
 
-#### Supuestos definidos:
-- La agenda se organizará en **días**, no semanas.
-- Duración fase inicial: **6 días**.
-- Duración iteración final: **10 días**.
-- Salario por trabajador: **22€/h**.
-- **No se trabaja** fines de semana ni festivos.
-- El proyecto comienza el **16/10/2025**.
-- Se usará **solapamiento** entre iteraciones de elaboración y construcción.
-- Todos los trabajadores pueden trabajar en cualquier área.
-- La **línea base queda definida en la iteración 10**.
 
 #### Casos de uso iniciales (Estudiantes):
 - **CDU1**. Consulta de material bibliográfico.
