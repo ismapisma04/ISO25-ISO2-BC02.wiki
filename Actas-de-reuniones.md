@@ -92,7 +92,17 @@ mostrarle los avances realizados.
 Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del plan de gestión de configuración estan puestos, algo que ya está correcto y que ha añadido a la wiki, ha indicado los casos de uso que se han unificado y por que, y ha indicado los roles de cada integrante del grupo, mientras que Jesús Márquez Duque ha avanzado parte de la gestión de calidad, añadiendo la característica de fiabilidad al proyecto
 
 ---
+## 7º Acta
+📅 **Fecha:** 10/11/2025  
+🎯 **Título:** Realización del trabajo práctico  
+👥 **Asistencia:** Todos menos David Ruiz e Ismael Serrano
 
+### 📝 Detalles de la reunión
+Para la realización del proyecto práctico, se acuerda que las parejas de trabajo queden:
+-REQUISITOS, ANALISIS Y DISEÑO: David Ruiz y Carlos
+-PROGRAMADORES: Manuel Porrero y Jesús Márquez
+-TESTERS: Ainhoa Sánchez e Ismael Serrano
 
+Se ha comenzado ademas la realización del diagrama de casos de uso en la iteración 0 para el comienzo de la realización práctica de la planificación
 
 
