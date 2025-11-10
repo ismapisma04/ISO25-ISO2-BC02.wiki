@@ -3,7 +3,7 @@
 ## ✔️  ITERACIONES
 
 ***
-
+||
 | :----------------: |
 | [Iteración 0](url) |
 | [Iteración 1](url) |
