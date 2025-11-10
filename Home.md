@@ -13,12 +13,12 @@
 
  |       👤Personas      |          📧 Email's         | ⚔️ Roles |
  | :--------------------: | :--------------------------: | :---------------: |
- | Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es  | Coordinador |
- | Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es | Revisor |
- | Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es | Responsable de coordinación |
- | Carlos Salgado Rojas   | Carlos.Salgado3@alu.uclm.es | Responsable de coordinación |
- | Manuel Porrero Sierra  | Manuel.Porrero@alu.uclm.es  | Desarrollador |
- | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    | Desarrollador |
+ | Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es  | Responsable del github |
+ | Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es | Coordinador |
+ | Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es | Desarrolladora de testing |
+ | Carlos Salgado Rojas   | Carlos.Salgado3@alu.uclm.es | Desarrollador de la implementacion |
+ | Manuel Porrero Sierra  | Manuel.Porrero@alu.uclm.es  | Desarrollador del diseño |
+ | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    | Desarrollador del análisis |
 
 </div>
 
