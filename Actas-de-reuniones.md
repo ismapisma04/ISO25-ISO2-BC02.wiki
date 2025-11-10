@@ -101,7 +101,9 @@ Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del p
 Para la realización del proyecto práctico, se acuerda que las parejas de trabajo queden:
 
 -REQUISITOS, ANALISIS Y DISEÑO: David Ruiz y Carlos Salgado
+
 -PROGRAMADORES: Manuel Porrero y Jesús Márquez
+
 -TESTERS: Ainhoa Sánchez e Ismael Serrano
 
 Se ha comenzado ademas la realización del diagrama de casos de uso en la iteración 0 para el comienzo de la realización práctica de la planificación
