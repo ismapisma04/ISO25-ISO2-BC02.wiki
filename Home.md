@@ -15,10 +15,10 @@
  | :--------------------: | :--------------------------: | :---------------: |
  | Jesús Márquez Duque    | Jesus.Marquez1@alu.uclm.es  | Responsable del github |
  | Ismael Serrano Usero   | Ismael.Serrano3@alu.uclm.es | Coordinador |
- | Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es | Desarrolladora de testing |
- | Carlos Salgado Rojas   | Carlos.Salgado3@alu.uclm.es | Desarrollador de la implementacion |
- | Manuel Porrero Sierra  | Manuel.Porrero@alu.uclm.es  | Desarrollador del diseño |
- | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    | Desarrollador del análisis |
+ | Ainhoa Sanchez Esteban | Ainhoa.Sanchez5@alu.uclm.es | Encargada de testing |
+ | Carlos Salgado Rojas   | Carlos.Salgado3@alu.uclm.es | Encargado de la implementacion |
+ | Manuel Porrero Sierra  | Manuel.Porrero@alu.uclm.es  | Encargado del diseño |
+ | David Ruiz Sánchez     | David.Ruiz27@alu.uclm.es    | Encargado del análisis |
 
 </div>
 
