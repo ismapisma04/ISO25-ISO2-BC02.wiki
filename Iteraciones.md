@@ -7,7 +7,7 @@
 
 | 📄 **Sección de las iteraciones** |
 | :-----------------------------------------------------------------------------------------------------------------: |
-| [Iteración 0](Iteracion-0) |
+| [Iteración 0](#Iteración-0) |
 | [Iteración 1](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-1) |
 | [Iteración 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-2) |
 | [Iteración 3](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteracion-3) |
