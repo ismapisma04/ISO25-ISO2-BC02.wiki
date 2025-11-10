@@ -94,17 +94,17 @@ Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del p
 ---
 ## 7º Acta
 📅 **Fecha:** 10/11/2025  
-🎯 **Título:** Realización del trabajo práctico  
+🎯 **Título:** Comienzo de la realización del trabajo práctico  
 👥 **Asistencia:** Todos menos David Ruiz e Ismael Serrano
 
 ### 📝 Detalles de la reunión
 Para la realización del proyecto práctico, se acuerda que las parejas de trabajo queden:
 
--REQUISITOS, ANALISIS Y DISEÑO: David Ruiz y Carlos Salgado
+-REQUISITOS, ANALISIS Y DISEÑO: David Ruiz Sánchez y Carlos Salgado Rojas
 
--PROGRAMADORES: Manuel Porrero y Jesús Márquez
+-PROGRAMADORES: Manuel Porrero Sierra y Jesús Márquez Duque
 
--TESTERS: Ainhoa Sánchez e Ismael Serrano
+-TESTERS: Ainhoa Sánchez Esteban e Ismael Serrano Usero
 
 Se ha comenzado ademas la realización del diagrama de casos de uso en la iteración 0 para el comienzo de la realización práctica de la planificación
 
