@@ -121,7 +121,7 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 
 ## 8º Acta
 📅 **Fecha:** 11/11/2025  
-🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, avanzado el control de versiones, y realización de los requisitos, análisis y diseño de la iteración 1
+🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, avanzado el control de versiones, y RAD de la iteración 1  
 👥 **Asistencia:** Todos los integrantes
 
 ### 📝 Detalles de la reunión
