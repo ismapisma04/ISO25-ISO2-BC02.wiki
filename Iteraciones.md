@@ -118,7 +118,7 @@ A partir de los requisitos, se ha extraído la siguiente lista de Casos de Uso (
 
 ---
 
-##Diagramas de CDU
+## Diagramas de CDU
 
 ![Estudiante](https://github.com/user-attachments/assets/d0a56513-f6ab-4a99-9854-34a4b814c9bf)
 ![Docentes e Investigadores](https://github.com/user-attachments/assets/282c4dd5-ac81-4ad8-899a-3ff3500fb48c)
