@@ -115,3 +115,5 @@ Se ha comenzado ademas la realización del diagrama de casos de uso en la iterac
 - **Carlos Salgado Rojas:** Encargado de la implementación
 - **Manuel Porrero Sierra:** Encargado del diseño
 - **David Ruiz Sánchez:** Encargado del análisis
+
+Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y cerraran las issues en los tiempos correspondientes por un desconocimiento previo del funcionamiento de estas en nuestras prácticas.
