@@ -121,8 +121,8 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 
 ## 8º Acta
 📅 **Fecha:** 11/11/2025  
-🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, y terminado el control de versiones
-👥 **Asistencia:** Carlos Salgado Rojas, Ismael Serrano Usero, David Ruiz Sánchez
+🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, y avanzado el control de versiones
+👥 **Asistencia:** Carlos Salgado Rojas, Ismael Serrano Usero, David Ruiz Sánchez y Jesús Márquez Duque
 
 ### 📝 Detalles de la reunión
-El 11 de noviembre de 2025, Carlos Salgado Rojas ha creado las branches necesarias para el proyecto y ha terminado el control de versiones, mientras que Ismael Serrano Usero ha creado el tablero kanban
+El 11 de noviembre de 2025, Carlos Salgado Rojas ha creado las branches necesarias para el proyecto y ha avanzado en el control de versiones, mientras que Ismael Serrano Usero ha creado el tablero kanban. Por otro lado, Jesús Márquez Duque ha avanzado en la wiki
