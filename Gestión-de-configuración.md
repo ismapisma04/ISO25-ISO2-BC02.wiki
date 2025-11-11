@@ -21,7 +21,7 @@
  
 - Referencias: Términos como línea base, auditorias, semantic versioning y estándares como IEE 828:2012 
 
- 
+***
 
 ## CRITERIOS PARA LA IDENTIFICACIÓN DE LOS ELEMENTOS DE CONFIGURACIÓN
 
