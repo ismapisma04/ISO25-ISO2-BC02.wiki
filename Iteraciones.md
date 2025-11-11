@@ -44,8 +44,6 @@
 
 ## ✅ ITERACIÓN 1
 
-# Iteración 1
-
 Realizado por: **david y manu  (11/11/2025)**
 
 | **CDU 1** | **Consultar material bibliográfico** | **1** |
