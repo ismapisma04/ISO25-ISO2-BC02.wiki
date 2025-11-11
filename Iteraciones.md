@@ -31,6 +31,7 @@
 | [Iteración 22](#-iteración-22) |
 
 </div>
+
 ## ✅ ITERACIÓN 0
 # Enunciado: Gestión de Biblioteca Universitaria [cite: 5]
 
