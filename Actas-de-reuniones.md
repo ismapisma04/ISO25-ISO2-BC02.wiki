@@ -121,7 +121,7 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 
 ## 8º Acta
 📅 **Fecha:** 11/11/2025  
-🎯 **Título:** Creación de las branches del proyecto
+🎯 **Título:** Creación de las branches del proyecto  
 👥 **Asistencia:** Carlos Salgado Rojas, Ismael Serrano Usero, David Ruiz Sánchez
 
 ### 📝 Detalles de la reunión
