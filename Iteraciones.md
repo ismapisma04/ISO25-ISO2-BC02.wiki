@@ -344,7 +344,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 * **UI\_GestionUsuarios (Boundary):** Interfaz donde el bibliotecario introduce los datos para el alta, baja o modificación.
 * **ControlGestionUsuarios (Control):** Gestiona la lógica de validación de entrada y el envío de la solicitud.
 * **UsuarioBiblioteca (Entity):** Representa la información de los usuarios que se están gestionando.
-<AnalisisCliente" src="https://github.com/user-attachments/assets/ff90e964-b2fe-41e4-8305-1e41ee6e96eb" />
+<img width="669" height="126" alt="image" src="https://github.com/user-attachments/assets/155e6407-4283-461a-b6ae-4b444d015805" />
 
 
 **Servidor:**
