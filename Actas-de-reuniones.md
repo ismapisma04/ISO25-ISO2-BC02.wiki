@@ -117,3 +117,11 @@ Se ha comenzado ademas la realización del diagrama de casos de uso en la iterac
 - **David Ruiz Sánchez:** Encargado del análisis
 
 Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y cerraran las issues en los tiempos correspondientes por un desconocimiento previo del funcionamiento de estas en nuestras prácticas. Jesús Márquez Duque se encargará de abrir las issues y cerrarlas, además de crear las issues que no se usaron
+
+## 8º Acta
+📅 **Fecha:** 11/11/2025  
+🎯 **Título:** Creación de las branches del proyecto
+👥 **Asistencia:** Carlos Salgado Rojas
+
+### 📝 Detalles de la reunión
+Carlos Salgado Rojas ha creado las branches necesarias para el proyecto
