@@ -123,6 +123,7 @@ Realizaremos un informe de control de versiones para controlar la realización d
 | **It4** | Servidor (v0.4.0) <br> Cliente (v0.4.0) | [Análisis It4](#) <br> [Diseño It4](#) | [Servidor (v0.4.0)](#) <br> [Cliente (v0.4.0)](#) | [Servidor (v0.4.0)](#) <br> [Cliente (v0.4.0)](#) |
 | **It5** | Servidor (v0.5.0) <br> Cliente (v0.5.0) | [Análisis It5](#) <br> [Diseño It5](#) | [Servidor (v0.5.0)](#) <br> [Cliente (v0.5.1)](#) | [Servidor (v0.5.0)](#) <br> [Cliente (v0.5.0)](#) |
 | **It6** | Servidor (v0.6.0) <br> Cliente (v0.6.0) | [Análisis It6](#) <br> [Diseño It6](#) | [Servidor (v0.6.0)](#) <br> [Cliente (v0.6.0)](#) | 
+[Servidor (v0.6.0)](#) <br> [Cliente (v0.6.0)](#) |
 ***
 
 ## VERSIONES DE LA PLANIFICACIÓN Y DEL TRABAJO TEÓRICO
