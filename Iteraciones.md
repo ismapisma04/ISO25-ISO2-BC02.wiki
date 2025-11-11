@@ -1,4 +1,4 @@
-<div align="center">
+[text](url)<div align="center">
 
 # ✔️  ITERACIONES
 </div>
@@ -117,6 +117,14 @@ A partir de los requisitos, se ha extraído la siguiente lista de Casos de Uso (
 | **CDU 22** | Gestión de actualizaciones | 5 |
 
 ---
+
+##Diagramas de CDU
+
+![Estudiante](https://github.com/user-attachments/assets/d0a56513-f6ab-4a99-9854-34a4b814c9bf)
+![Docentes e Investigadores](https://github.com/user-attachments/assets/282c4dd5-ac81-4ad8-899a-3ff3500fb48c)
+![Personal Bibliotecario](https://github.com/user-attachments/assets/c6517bf5-c8f6-4859-ad89-8e305504faaa)
+![Administrador del Sistema](https://github.com/user-attachments/assets/91fe4d2e-1fae-49ac-95a5-fa736f511579)
+
 
 ## 📝 Trabajo a Realizar
 
