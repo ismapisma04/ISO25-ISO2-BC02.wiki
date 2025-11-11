@@ -67,4 +67,12 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 - **ControlConsultaMaterial (Control):** Gestiona la lógica de validación y envío de la consulta.
 - **MaterialBibliografico (Entity):** Representa la información de los materiales almacenados.
 
-![diagrama](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/8795ee0f07965d9f40d64e5a5b4d1aa05caec036/image.png)
+![Daigrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/8795ee0f07965d9f40d64e5a5b4d1aa05caec036/image.png)
+
+### Servidor:
+
+- **API_ConsultaMaterial (Boundary):** Recibe la solicitud del cliente.
+- **ServicioConsulta (Control):** Procesa la solicitud y coordina el acceso a datos.
+- **RepositorioDeMaterial (Entity):** Gestiona el acceso a los datos almacenados.
+
+![Diadrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/08fd7f1884d51ed92453476821e1af8f145e33d6/image.png)
