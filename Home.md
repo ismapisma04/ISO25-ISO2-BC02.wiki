@@ -32,6 +32,7 @@
 | :------------: | :-----------: |
 | Microsoft Word | Office 2025   |
 | Microsoft Excel| Office 2025   |
+| Visual Paradigm| 17.2 |
 
 </div>
 
