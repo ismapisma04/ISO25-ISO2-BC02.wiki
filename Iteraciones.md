@@ -128,7 +128,7 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 * **Tecnología:** La opción preferida es **Java**.
 * **Planificación (Suposiciones):**
     * 1 Requisito Funcional (RF) se mapeará a 1 Caso de Uso (CDU).
-    * 1 CDU se realizará en 1 Iteración[cite: 74].
+    * 1 CDU se realizará en 1 Iteración.
     * Habrá una Iteración 0 (Inicio, coste 1000€) y una Iteración N (Transición, coste 2000€).
 * **Gestión y Flujo de Trabajo:**
     * Toda la documentación (actas, diagramas, etc.) está enlazada a la **wiki del repositorio**.
