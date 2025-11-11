@@ -344,11 +344,15 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 * **UI\_GestionUsuarios (Boundary):** Interfaz donde el bibliotecario introduce los datos para el alta, baja o modificación.
 * **ControlGestionUsuarios (Control):** Gestiona la lógica de validación de entrada y el envío de la solicitud.
 * **UsuarioBiblioteca (Entity):** Representa la información de los usuarios que se están gestionando.
+<AnalisisCliente" src="https://github.com/user-attachments/assets/ff90e964-b2fe-41e4-8305-1e41ee6e96eb" />
+
 
 **Servidor:**
 * **API\_GestionUsuarios (Boundary):** Recibe la solicitud del cliente (POST, PUT, DELETE).
 * **ServicioGestionUsuarios (Control):** Procesa la solicitud, aplica reglas de negocio y coordina el acceso a datos.
 * **RepositorioDeUsuarios (Entity):** Gestiona el acceso (CRUD) a los datos de usuarios almacenados.
+<AnalisisServidor" src="https://github.com/user-attachments/assets/b4baf164-d966-4ba6-9c89-a0ef59bbf7dc" />
+
 
 ---
 
@@ -360,11 +364,14 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 * **UI\_GestionUsuarios:** Muestra el formulario de datos del usuario, captura la entrada del bibliotecario y presenta los mensajes de confirmación o error.
 * **ControlGestionUsuarios:** Valida la entrada (campos requeridos, formato de email) y gestiona el envío de la solicitud (Crear, Modificar, Eliminar) al servidor.
 * **UsuarioBiblioteca:** Clase (DTO) que representa los datos de un usuario que se envían al servidor o se reciben de él.
+<DiseñoCliente"https://github.com/user-attachments/assets/03414cdf-d29c-4816-a818-5ac545940743" />
+
 
 **Servidor – Gestión de Usuarios**
 * **API\_GestionUsuarios:** Recibe las peticiones HTTP del cliente (p.ej., POST para crear, PUT para actualizar, DELETE para eliminar).
 * **ServicioGestionUsuarios:** Contiene la lógica de negocio para crear, actualizar o eliminar usuarios, incluyendo validaciones complejas (p.j., no eliminar usuarios con préstamos).
 * **RepositorioDeUsuarios:** Accede a la base de datos para ejecutar las operaciones CUD (Crear, Actualizar, Borrar) sobre la tabla de usuarios.
+<DiseñoServidor"https://github.com/user-attachments/assets/43977bd0-ab2b-4947-8caa-c51ab5593c1f" />
 
 ***
 
