@@ -73,7 +73,7 @@ Se deberá realizar un control de versiones mediante ramas (main, develop, featu
 
 ***
 
-## POLITICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS
+## POLÍTICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS
 
 - Semantic versioning 2.0 (formato m.m.p): 
 
