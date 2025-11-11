@@ -55,16 +55,6 @@
 
 <div align="center">
 
-## ✔️ ÍNDICE DE ITERACIONES
-
-
-
-</div>
-
-***
-
-<div align="center">
-
 ## 📁 DOCUMENTACIÓN DEL PROYECTO
 
 | 📄 Documentos | 📱 Programa usado | 🔗 Enlace |
