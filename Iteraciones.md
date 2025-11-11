@@ -282,7 +282,8 @@ A continuación se presentan los **Diagramas de Clase de Diseño** correspondien
 
 Realizado por: David Ruiz y Manuel Porrero (11/11/2025)
 
-## CDU 2 Gestión de usuarios
+| **CDU 12** | **Gestión de Usuarios** | **1** |
+|:--------:|:--------------------------------------|:----:|
 
 ---
 
