@@ -12,6 +12,7 @@
 | [5º](#5º-acta) | Tutoría con el profesor | 06/11/2025 |
 | [6º](#6º-acta) | Distribución de puntos del trabajo que quedan | 09/11/2025 |
 | [7º](#7º-acta) | Comienzo de la realización del trabajo práctico | 10/11/2025 |
+| [8º](#8º-acta) | Creación de las branches del proyecto | 11/11/2025 |
 </div>
 
 ---
@@ -124,4 +125,4 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 👥 **Asistencia:** Carlos Salgado Rojas
 
 ### 📝 Detalles de la reunión
-Carlos Salgado Rojas ha creado las branches necesarias para el proyecto
+El 11 de noviembre de 2025, Carlos Salgado Rojas ha creado las branches necesarias para el proyecto
