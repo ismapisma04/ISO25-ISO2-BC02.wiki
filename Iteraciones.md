@@ -1,4 +1,4 @@
-[text](url)<div align="center">
+<div align="center">
 
 # ✔️  ITERACIONES
 </div>
