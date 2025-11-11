@@ -3,7 +3,7 @@
 # ⚙️ GESTIÓN DE CONFIGURACIÓN
 </div>
 
----
+***
 
 ## INTRODUCCIÓN
 
@@ -27,7 +27,7 @@
 
 Aplicamos el Configuration Management (CM) para proteger la integridad del producto. Tendremos documentos (requisitos, análisis, diseño…), bases de datos, pruebas, configuraciones del servidor (con scripts de despliegues) y entregables. 
 
----
+***
 
 ## LIMITACIONES Y SUPOSICIONES
 
@@ -35,7 +35,7 @@ Tendremos un total de 6 trabajadores, todos con capacidades de realizar cualquie
 
 Se trabajará en una única rama para el desarrollo y la producción. El presupuesto para la iteración inicial sera de 1000€ y la iteración final de 2000€ 
 
----
+***
 
 ## RESPONSABILIDADES Y AUTORIDADES DEL PLAN
 
@@ -49,7 +49,7 @@ Todo el equipo estará implicado sobre todo en seguir el plan acordado e impleme
 
 Todo esto se hace mediante Configuration Manager (CM)  
 
----
+***
 
 ## ORGANIZACIÓN DEL PROYECTO
 
@@ -65,13 +65,13 @@ Los roles coordinador quedan:
 
 - Revisor de calidad: Ismael Serrano Usero 
  
----
+***
 
 ## RESPONSABILIDADES DE LA GESTIÓN DE CONFIGURACIÓN
 
 Se deberá realizar un control de versiones mediante ramas (main, develop, feature, release y hotfix). Se usaran tags para marcar las versiones de los elementos de configuracion, auditorias para la revision antes de la liberación y backups para la realizacion de copias periodicas. 
 
----
+***
 
 ## POLITICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS
 
@@ -99,7 +99,7 @@ PATCH: Arreglos que no cambian la interfaz
 
 - Recursos del CM: Usaremos Git como repositorio, para el control de versiones, documentación y organización del proyecto, ademas de maven para las compilaciones y visual paradign para el modelado UML 
 
----
+***
  
 ## MANTENIMIENTO DEL PLAN DEL CONFIGURATION MANAGEMENT (CM) 
 
@@ -109,7 +109,7 @@ El plan de configuración permitirá la integración, mostrando las versiones li
 
 Quedaran documentadas todas las modificaciones y reuniones en la wiki para garantizar el avance del desarrollo 
 
---- 
+***
 
 ## CONTROL DE VERSIONES
 
@@ -140,6 +140,7 @@ Realizaremos un informe de control de versiones para controlar la realización d
 | **It21** | Servidor (v0.21.0) <br> Cliente (v0.21.0) | [Análisis It21](#) <br> [Diseño It21](#) | [Servidor (v0.21.0)](#) <br> [Cliente (v0.21.0)](#) | [Servidor (v0.21.0)](#) <br> [Cliente (v0.21.0)](#) |
 | **It22** | Servidor (v0.22.0) <br> Cliente (v0.22.0) | [Análisis It22](#) <br> [Diseño It22](#) | [Servidor (v0.22.0)](#) <br> [Cliente (v0.22.0)](#) | [Servidor (v0.22.0)](#) <br> [Cliente (v0.22.0)](#) |
 
+***
 
 ## VERSIONES DE LA PLANIFICACIÓN Y DEL TRABAJO TEÓRICO
 
@@ -149,9 +150,9 @@ Realizaremos un informe de control de versiones para controlar la realización d
 | [Excel Trabajo Teórico](#) | v1.0.0 | Planificación del trabajo teórico en Excel |
 | [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
 
----
+***
 
-# Plan de Errores
+## PLAN DE ERRORES
 
 
 
