@@ -24,3 +24,19 @@
 | **It20** | Servidor (v0.20.0) <br> Cliente (v0.20.0) | [Análisis It20](#) <br> [Diseño It20](#) | [Servidor (v0.20.0)](#) <br> [Cliente (v0.20.0)](#) | [Servidor (v0.20.0)](#) <br> [Cliente (v0.20.0)](#) |
 | **It21** | Servidor (v0.21.0) <br> Cliente (v0.21.0) | [Análisis It21](#) <br> [Diseño It21](#) | [Servidor (v0.21.0)](#) <br> [Cliente (v0.21.0)](#) | [Servidor (v0.21.0)](#) <br> [Cliente (v0.21.0)](#) |
 | **It22** | Servidor (v0.22.0) <br> Cliente (v0.22.0) | [Análisis It22](#) <br> [Diseño It22](#) | [Servidor (v0.22.0)](#) <br> [Cliente (v0.22.0)](#) | [Servidor (v0.22.0)](#) <br> [Cliente (v0.22.0)](#) |
+
+
+# Versiones Planificación y Trabajo Teórico
+
+| Archivo | Versión | Contenido |
+|----------|----------|-----------|
+| [Word Trabajo Teórico](#) | v1.0.0 | Trabajo teórico en formato Word |
+| [Excel Trabajo Teórico](#) | v1.0.0 | Planificación del trabajo teórico en Excel |
+| [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
+
+---
+
+# Plan de Errores
+
+
+
