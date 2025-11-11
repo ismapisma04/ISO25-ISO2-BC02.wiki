@@ -91,7 +91,7 @@ PATCH: Arreglos que no cambian la interfaz
 
 - Liberaciones: Solo versiones válidas probadas 
 
----
+***
 
 ## ACTIVIDADES PLANIFICADAS, AGENDAS Y RECURSOS 
 
@@ -116,7 +116,7 @@ Quedaran documentadas todas las modificaciones y reuniones en la wiki para garan
 Realizaremos un informe de control de versiones para controlar la realización de todos los componentes de nuestro sistema, comprobando que quedan perfectamente identificados y realizados. Para su realización usaremos el esquema de versionado de Semantic Versioning. 
 
 | Iteración | Sistemas Involucrados | Diagrama | Implementación | Pruebas |
-|------------|------------------------|-----------|----------------|----------|
+|:------------:|:------------------------:|:-----------:|:----------------:|:----------:|
 | **It1** | Servidor (v0.1.0) <br> Cliente (v0.1.0) | [Análisis It1](#) <br> [Diseño It1](#) | [Servidor (v0.1.0)](#) <br> [Cliente (v0.1.0)](#) | [Servidor (v0.1.0)](#) <br> [Cliente (v0.1.0)](#) |
 | **It2** | Servidor (v0.2.0) <br> Cliente (v0.2.0) | [Análisis It2](#) <br> [Diseño It2](#) | [Servidor (v0.2.1)](#) <br> [Cliente (v0.2.0)](#) | [Servidor (v0.2.1)](#) <br> [Cliente (v0.2.0)](#) |
 | **It3** | Servidor (v0.3.0) <br> Cliente (v0.3.0) | [Análisis It3](#) <br> [Diseño It3](#) | [Servidor (v0.3.0)](#) <br> [Cliente (v0.3.1)](#) | [Servidor (v0.3.0)](#) <br> [Cliente (v0.3.0)](#) |
@@ -145,8 +145,8 @@ Realizaremos un informe de control de versiones para controlar la realización d
 ## VERSIONES DE LA PLANIFICACIÓN Y DEL TRABAJO TEÓRICO
 
 | Archivo | Versión | Contenido |
-|----------|----------|-----------|
-| [Word Trabajo Teórico](#) | v1.0.0 | Trabajo teórico en formato Word |
+|:----------:|:----------:|:-----------:|
+| [Word Trabajo Teórico](#) | v1.0.0 | Trabajo teórico en Word |
 | [Excel Trabajo Teórico](#) | v1.0.0 | Planificación del trabajo teórico en Excel |
 | [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
 
