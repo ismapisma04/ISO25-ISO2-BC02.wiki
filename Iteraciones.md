@@ -31,6 +31,125 @@
 | [Iteración 22](#-iteración-22) |
 
 </div>
+## ✅ ITERACIÓN 0
+# Enunciado: Gestión de Biblioteca Universitaria [cite: 5]
+
+El proyecto consiste en el desarrollo de un Sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
+
+### 🎯 Objetivos y Contexto
+
+El sistema debe administrar eficientemente los recursos, servicios y actividades de la biblioteca. Los objetivos principales incluyen:
+
+* Facilitar la interacción entre los distintos tipos de usuarios.
+* Automatizar procesos clave.
+* Proporcionar herramientas de análisis y seguimiento.
+
+### 🛠 Requisitos Clave de Arquitectura
+
+Se solicita explícitamente que el sistema:
+
+* Se integre con servicios centrales de la universidad, como el inicio de sesión único (SSO) y los sistemas de gestión de alumnos y profesorado.
+* Tenga una arquitectura cliente-servidor.
+* Permita el desarrollo de múltiples aplicaciones cliente (escritorio para Windows, Linux, Mac; móvil para Android, iPhoneOS; y acceso web).
+
+---
+
+## 👥 Tipos de Usuarios y Funcionalidades
+
+Se han identificado cuatro tipos de usuarios con funcionalidades específicas:
+
+### 1. Usuarios Estudiantes
+
+Funcionalidades básicas como búsqueda en catálogo , reserva y renovación de préstamos , acceso a recursos electrónicos , solicitud de adquisición de materiales , y petición de uso de espacios o hardware (portátiles, tablets, etc.).
+
+### 2. Usuarios Docentes e Investigadores 
+
+Todas las funcionalidades de los estudiantes, y además:
+* Gestión de bibliografía recomendada para asignaturas.
+* Gestión de bibliografía para proyectos de investigación.
+* Consulta de estadísticas de uso.
+* Acceso a recursos restringidos con cargo a proyectos.
+* Petición de estudios bibliométricos (ej. Sexenios, ANECA).
+
+### 3. Personal Bibliotecario
+
+* Gestión (alta, modificación, baja) de usuarios y registros bibliográficos.
+* Gestión de préstamos, devoluciones , reservas y renovaciones.
+* Control de inventario y generación de informes operativos.
+
+### 4. Administradores del Sistema 
+
+* Configuración de parámetros del sistema (políticas de préstamo, horarios, etc.).
+* Gestión de roles y permisos.
+* Auditoría de actividades.
+* Integración con otros sistemas ,generación de estadísticas globales y gestión de actualizaciones.
+
+---
+
+## 📋 Casos de Uso (CDU) Identificados
+
+A partir de los requisitos, se ha extraído la siguiente lista de Casos de Uso (CDU), como se muestra en la imagen proporcionada:
+
+| CDU | Descripción | Prioridad |
+| :--- | :--- | :--- |
+| **CDU 1** | Consulta de material bibliográfico | 1 |
+| **CDU 2** | Gestión de préstamos y devoluciones | 1 |
+| **CDU 3** | Acceso a recursos electrónicos | 2 |
+| **CDU 4** | Solicitud material bibliográfico | 4 |
+| **CDU 5** | Solicitud del espacio físico o hardware específico | 5 |
+| **CDU 6** | Unión a grupos de estudio y lectura | 6 |
+| **CDU 7** | Gestión de bibliografía de asignaturas y proyectos de investigación | 2 |
+| **CDU 8** | Gestión de grupos de estudio | 5 |
+| **CDU 9** | Consulta de estadísticas de alumnos e investigadores del grupo | 3 |
+| **CDU 10** | Acceso a recursos restringidos | 3 |
+| **CDU 11** | Solicitud de estudios bibliométricos de I+D | 5 |
+| **CDU 12** | Gestión de usuarios | 1 |
+| **CDU 13** | Gestión de registros bibliográficos | 1 |
+| **CDU 14** | Gestión de reservas | 2 |
+| **CDU 15** | Gestión de inventario | 3 |
+| **CDU 16** | Realización de informes | 3 |
+| **CDU 17** | Configuración de parámetros del sistema | 1 |
+| **CDU 18** | Gestión de roles | 2 |
+| **CDU 19** | Auditoría de actividades | 4 |
+| **CDU 20** | Integración de sistemas | 2 |
+| **CDU 21** | Generación de estadísticas | 3 |
+| **CDU 22** | Gestión de actualizaciones | 5 |
+
+---
+
+## 📝 Trabajo a Realizar
+
+El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto de requisitos para una primera versión.
+
+### Metodología y Planificación (Bloque 1)
+
+* **Metodología:** Se utilizará el **Proceso Unificado de Desarrollo (PUD)**.
+* **Tecnología:** La opción preferida es **Java**.
+* **Planificación (Suposiciones):**
+    * 1 Requisito Funcional (RF) se mapeará a 1 Caso de Uso (CDU).
+    * 1 CDU se realizará en 1 Iteración[cite: 74].
+    * Habrá una Iteración 0 (Inicio, coste 1000€) y una Iteración N (Transición, coste 2000€).
+* **Gestión y Flujo de Trabajo:**
+    * Toda la documentación (actas, diagramas, etc.) está enlazada a la **wiki del repositorio**.
+    * Las decisiones de reunión se mapearán a **Issues en GitHub** y se seguirá el avance en un **tablero Kanban**.
+    * Se usará **Visual Paradigm** para la gestión de proyectos y la generación automática de código.
+    * El desarrollo se gestionará como un **proyecto multimódulo de Maven**.
+    * Se usará **Semantic Versioning** para las versiones.
+* **Gestión de Configuración y Calidad:** Se debe definir un Plan de Gestión de Configuración (incluyendo Git Flow) y abordar aspectos de calidad.
+
+### Pruebas y Mantenimiento (Bloque 2)
+
+* **Gestión de Pruebas:** Desarrollar un plan de pruebas que alcance al menos un **75% de cobertura**. Generar informes con **Surefire y Jacoco**.
+* **Gestión de Mantenimiento:** Corregir errores y mejorar la limpieza del código. Generar informes automatizados con **PMD/Findbugs**[.
+
+### Herramientas Usadas
+
+1.  Entorno Eclipse (con plugins de Maven y Git).
+2.  Servidor de base de datos MySQL.
+3.  Cliente MySQL Workbench.
+4.  Visual Paradigm.
+
+***
 
 ***
 
