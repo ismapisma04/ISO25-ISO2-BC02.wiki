@@ -114,6 +114,35 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ![Diadrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/08fd7f1884d51ed92453476821e1af8f145e33d6/image.png)
 
 ***
+## 🎨 Diseño
+
+A continuación se presentan los **Diagramas de Clase de Diseño** correspondientes al caso de uso **Consultar Material Bibliográfico**.
+
+---
+
+### Cliente – Consulta de Material
+
+- **UI_ConsultaMaterial:** Muestra el formulario al usuario, permite introducir el texto de búsqueda y presenta los resultados.
+- **ControlConsultaMaterial:** Valida la entrada del usuario y gestiona el envío de la solicitud al servidor.
+- **MaterialBibliografico:** Clase que representa cada material mostrado al usuario.
+
+![DIAGRAMA CLIENTE](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/b8f5743c891c1b3eeee9760b34de34b2280ff06f/prueba_2/WhatsApp%20Image%202025-11-11%20at%2015.37.06.jpeg)
+
+---
+
+### Servidor – Gestión de Consulta
+
+- **API_ConsultaMaterial:** Recibe la consulta enviada desde el cliente.
+- **ServicioConsulta:** Contiene la lógica de negocio para buscar el material solicitado.
+- **RepositorioDeMaterial:** Accede a la base de datos y recupera los elementos que coinciden con la búsqueda.
+
+![DIAGRAMA SERVIDOR](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/b8f5743c891c1b3eeee9760b34de34b2280ff06f/prueba_2/WhatsApp%20Image%202025-11-11%20at%2015.35.13.jpeg)
+
+---
+
+### Organización en Paquetes
+
+
 
 ## ✅ ITERACIÓN 2
 
