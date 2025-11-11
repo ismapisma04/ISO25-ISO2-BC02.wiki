@@ -249,7 +249,3 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 
 
-***
-
-## ✅ ITERACIÓN 23
-
