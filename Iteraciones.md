@@ -280,7 +280,90 @@ A continuación se presentan los **Diagramas de Clase de Diseño** correspondien
 
 ## ✅ ITERACIÓN 3
 
+Realizado por: David Ruiz y Manuel Porrero (11/11/2025)
 
+## CDU 2 Gestión de usuarios
+
+---
+
+### 👤 Cliente
+
+**Requisitos funcionales del cliente:**
+* **RF1:** El bibliotecario podrá visualizar una interfaz para la gestión de usuarios (alta, baja y modificación).
+* **RF2:** El bibliotecario podrá buscar usuarios existentes para modificarlos o eliminarlos.
+* **RF3:** El bibliotecario podrá acceder a un formulario para dar de alta un nuevo usuario.
+* **RF4:** El bibliotecario podrá guardar los datos de un usuario nuevo o modificado.
+* **RF5:** El bibliotecario podrá eliminar un usuario existente del sistema.
+
+**Flujo principal:**
+1.  El bibliotecario accede al módulo "Gestión de Usuarios".
+2.  La interfaz muestra una lista de usuarios existentes y las opciones para "Crear Nuevo", "Modificar" y "Eliminar".
+3.  **Alta:** El bibliotecario selecciona "Crear Nuevo". La interfaz muestra un formulario vacío. El bibliotecario introduce los datos del nuevo usuario y confirma.
+4.  **Modificación:** El bibliotecario busca y selecciona un usuario. La interfaz muestra los datos actuales en el formulario. El bibliotecario modifica los datos y confirma.
+5.  **Baja:** El bibliotecario busca y selecciona un usuario. Pulsa "Eliminar" y confirma la acción.
+6.  La interfaz valida los datos ingresados (en alta o modificación).
+7.  La interfaz envía la solicitud (crear, modificar o eliminar) al servidor.
+8.  El bibliotecario recibe un mensaje de confirmación o error.
+
+**Flujos alternativos:**
+* Si el bibliotecario introduce datos inválidos (p.ej., email duplicado, campos obligatorios vacíos), la interfaz mostrará un mensaje de error.
+* Si el bibliotecario intenta eliminar un usuario con préstamos activos, la interfaz mostrará un mensaje de error específico.
+* Si la búsqueda de un usuario no arroja resultados, se mostrará un mensaje informativo.
+
+---
+
+### 🖥️ Servidor
+
+**Requisitos funcionales del servidor:**
+* **RF1:** Recibir las solicitudes de alta, baja o modificación de usuarios desde el cliente.
+* **RF2:** Validar los datos recibidos (p.ej., unicidad de DNI o email).
+* **RF3:** Ejecutar la operación correspondiente (INSERT, UPDATE, DELETE) en el repositorio de usuarios.
+* **RF4:** Devolver una respuesta de éxito o error al cliente.
+
+**Flujo principal:**
+1.  El servidor recibe la solicitud de gestión (p.ej., "Crear Usuario" con los datos del formulario).
+2.  Valida los datos (p.ej., que el email no exista ya en la base de datos).
+3.  Procesa la operación contra el repositorio de usuarios (crea el nuevo registro, actualiza el existente o lo elimina).
+4.  Genera una respuesta de éxito.
+5.  Envía la respuesta al cliente.
+
+**Flujos alternativos:**
+* Si la validación de los datos falla, el servidor devuelve un mensaje de error específico (p.ej., "Email ya registrado").
+* Si ocurre un error al acceder a la base de datos, se devuelve un mensaje de error.
+* Si se intenta modificar o eliminar un usuario que no existe, se devuelve un error "No encontrado".
+
+---
+
+### 🔍 Análisis
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+**Cliente:**
+* **Bibliotecario (Actor):** Interactúa con el sistema para gestionar los usuarios.
+* **UI\_GestionUsuarios (Boundary):** Interfaz donde el bibliotecario introduce los datos para el alta, baja o modificación.
+* **ControlGestionUsuarios (Control):** Gestiona la lógica de validación de entrada y el envío de la solicitud.
+* **UsuarioBiblioteca (Entity):** Representa la información de los usuarios que se están gestionando.
+
+**Servidor:**
+* **API\_GestionUsuarios (Boundary):** Recibe la solicitud del cliente (POST, PUT, DELETE).
+* **ServicioGestionUsuarios (Control):** Procesa la solicitud, aplica reglas de negocio y coordina el acceso a datos.
+* **RepositorioDeUsuarios (Entity):** Gestiona el acceso (CRUD) a los datos de usuarios almacenados.
+
+---
+
+### 🎨 Diseño
+
+A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de usuarios.
+
+**Cliente – Gestión de Usuarios**
+* **UI\_GestionUsuarios:** Muestra el formulario de datos del usuario, captura la entrada del bibliotecario y presenta los mensajes de confirmación o error.
+* **ControlGestionUsuarios:** Valida la entrada (campos requeridos, formato de email) y gestiona el envío de la solicitud (Crear, Modificar, Eliminar) al servidor.
+* **UsuarioBiblioteca:** Clase (DTO) que representa los datos de un usuario que se envían al servidor o se reciben de él.
+
+**Servidor – Gestión de Usuarios**
+* **API\_GestionUsuarios:** Recibe las peticiones HTTP del cliente (p.ej., POST para crear, PUT para actualizar, DELETE para eliminar).
+* **ServicioGestionUsuarios:** Contiene la lógica de negocio para crear, actualizar o eliminar usuarios, incluyendo validaciones complejas (p.j., no eliminar usuarios con préstamos).
+* **RepositorioDeUsuarios:** Accede a la base de datos para ejecutar las operaciones CUD (Crear, Actualizar, Borrar) sobre la tabla de usuarios.
 
 ***
 
