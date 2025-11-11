@@ -116,4 +116,4 @@ Se ha comenzado ademas la realización del diagrama de casos de uso en la iterac
 - **Manuel Porrero Sierra:** Encargado del diseño
 - **David Ruiz Sánchez:** Encargado del análisis
 
-Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y cerraran las issues en los tiempos correspondientes por un desconocimiento previo del funcionamiento de estas en nuestras prácticas.
+Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y cerraran las issues en los tiempos correspondientes por un desconocimiento previo del funcionamiento de estas en nuestras prácticas. Jesús Márquez Duque se ecnargará de abrir las issues y cerrarlas, además de crear las issues que no se usaron
