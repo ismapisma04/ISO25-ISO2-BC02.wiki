@@ -30,7 +30,6 @@
 | [Iteración 20](#-iteración-20) |
 | [Iteración 21](#-iteración-21) |
 | [Iteración 22](#-iteración-22) |
-| [Iteración 23](#-iteración-23) |
 
 </div>
 
