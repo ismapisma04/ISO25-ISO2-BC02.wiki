@@ -1,6 +1,6 @@
 # Iteración 1
 
-Realizado por: **Alonso y Sandra (18/11/2024)**
+Realizado por: **david y manu  (11/11/2025)**
 
 | **CDU 1** | **Consultar material bibliográfico** | **1** |
 |:--------:|:--------------------------------------|:----:|
@@ -67,4 +67,4 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 - **ControlConsultaMaterial (Control):** Gestiona la lógica de validación y envío de la consulta.
 - **MaterialBibliografico (Entity):** Representa la información de los materiales almacenados.
 
-![diagrama](<img width="934" height="174" alt="image" src="https://github.com/user-attachments/assets/c94a50a7-5368-4cac-bd3b-5b6bf2869759" />)
+![diagrama](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/8795ee0f07965d9f40d64e5a5b4d1aa05caec036/image.png)
