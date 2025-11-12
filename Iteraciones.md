@@ -269,9 +269,11 @@ A continuación se presentan los **Diagramas de Clase de Diseño** correspondien
 
 ---
 
-### Organización en Paquetes
+### Implementacion
 
+Realizado por: Jesús Márquez Duque (12/11/2025)
 
+Clase 
 
 ## ✅ ITERACIÓN 2
 
