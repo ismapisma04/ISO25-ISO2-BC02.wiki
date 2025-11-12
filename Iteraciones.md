@@ -376,6 +376,96 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ***
 
 ## ✅ ITERACIÓN 4
+Realizado por: David Ruiz y Manuel Porrero (12/11/2025)
+
+## CDU 13 Gestión de registros bibliográficos
+
+---
+
+### 👤 Cliente
+
+**Requisitos funcionales del cliente:**
+* **RF1:** El bibliotecario podrá visualizar una interfaz para la gestión de registros bibliográficos (alta, baja y modificación).
+* **RF2:** El bibliotecario podrá buscar registros existentes (por título, autor, ISBN) para modificarlos o eliminarlos.
+* **RF3:** El bibliotecario podrá acceder a un formulario para dar de alta un nuevo registro bibliográfico.
+* **RF4:** El bibliotecario podrá guardar los datos de un registro nuevo o modificado.
+* **RF5:** El bibliotecario podrá eliminar un registro existente del sistema.
+
+**Flujo principal:**
+1.  El bibliotecario accede al módulo "Gestión de Registros".
+2.  La interfaz muestra una lista de registros existentes y las opciones para "Crear Nuevo", "Modificar" y "Eliminar".
+3.  **Alta:** El bibliotecario selecciona "Crear Nuevo". La interfaz muestra un formulario vacío. El bibliotecario introduce los datos del nuevo material (título, autor, ISBN, etc.) y confirma.
+4.  **Modificación:** El bibliotecario busca y selecciona un registro. La interfaz muestra los datos actuales en el formulario. El bibliotecario modifica los datos y confirma.
+5.  **Baja:** El bibliotecario busca y selecciona un registro. Pulsa "Eliminar" y confirma la acción.
+6.  La interfaz valida los datos ingresados (p.ej., campos obligatorios).
+7.  La interfaz envía la solicitud (crear, modificar o eliminar) al servidor.
+8.  El bibliotecario recibe un mensaje de confirmación o error.
+
+**Flujos alternativos:**
+* Si el bibliotecario introduce datos inválidos (p.ej., ISBN duplicado, título vacío), la interfaz mostrará un mensaje de error.
+* Si el bibliotecario intenta eliminar un material que tiene préstamos activos, la interfaz mostrará un mensaje de error específico.
+* Si la búsqueda de un registro no arroja resultados, se mostrará un mensaje informativo.
+
+---
+
+### 🖥️ Servidor
+
+**Requisitos funcionales del servidor:**
+* **RF1:** Recibir las solicitudes de alta, baja o modificación de registros desde el cliente.
+* **RF2:** Validar los datos recibidos (p.ej., unicidad de ISBN).
+* **RF3:** Ejecutar la operación correspondiente (INSERT, UPDATE, DELETE) en el repositorio de material bibliográfico.
+* **RF4:** Devolver una respuesta de éxito o error al cliente.
+
+**Flujo principal:**
+1.  El servidor recibe la solicitud de gestión (p.ej., "Crear Registro" con los datos del formulario).
+2.  Valida los datos (p.ej., que el ISBN no exista ya en la base de datos).
+3.  Procesa la operación contra el repositorio de material (crea el nuevo registro, actualiza el existente o lo elimina).
+4.  Genera una respuesta de éxito.
+5.  Envía la respuesta al cliente.
+
+**Flujos alternativos:**
+* Si la validación de los datos falla, el servidor devuelve un mensaje de error específico (p.ej., "ISBN ya registrado").
+* Si se intenta eliminar un material con préstamos activos, el servidor devuelve un error de lógica de negocio.
+* Si ocurre un error al acceder a la base de datos, se devuelve un mensaje de error genérico.
+
+---
+
+### 🔍 Análisis
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+**Cliente:**
+* **Bibliotecario (Actor):** Interactúa con el sistema para gestionar los registros.
+* **UI\_GestionMaterial (Boundary):** Interfaz donde el bibliotecario introduce los datos para el alta, baja o modificación.
+* **ControlGestionMaterial (Control):** Gestiona la lógica de validación de entrada y el envío de la solicitud.
+* **MaterialBibliografico (Entity):** Representa la información de los materiales que se están gestionando.
+<img width="685" height="171" alt="image" src="https://github.com/user-attachments/assets/9a63a8ef-a458-4e74-a197-6cfb313247ab" />
+
+
+**Servidor:**
+* **API\_GestionMaterial (Boundary):** Recibe la solicitud del cliente (POST, PUT, DELETE).
+* **ServicioGestionMaterial (Control):** Procesa la solicitud, aplica reglas de negocio (como la validación de préstamos) y coordina el acceso a datos.
+* **RepositorioDeMaterial (Entity):** Gestiona el acceso (CRUD) a los datos del material almacenado.
+<img width="579" height="147" alt="image" src="https://github.com/user-attachments/assets/1610ef88-3237-45db-917d-a11d6ed04c31" />
+
+
+---
+
+### 🎨 Diseño
+
+A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de registros bibliográficos.
+
+**Cliente – Gestión de Material**
+* **UI\_GestionMaterial:** Muestra el formulario de datos del material (título, autor, etc.), captura la entrada del bibliotecario y presenta los mensajes de confirmación o error.
+* **ControlGestionMaterial:** Valida la entrada (campos requeridos, formato ISBN) y gestiona el envío de la solicitud (Crear, Modificar, Eliminar) al servidor.
+* **MaterialBibliografico:** Clase (DTO) que representa los datos de un material que se envían al servidor o se reciben de él.
+<img width="597" height="607" alt="image" src="https://github.com/user-attachments/assets/76937566-de09-4da8-ab55-7b943b0a6acd" />
+
+**Servidor – Gestión de Material**
+* **API\_GestionMaterial:** Recibe las peticiones HTTP del cliente (p.ej., POST para crear, PUT para actualizar, DELETE para eliminar).
+* **ServicioGestionMaterial:** Contiene la lógica de negocio para crear, actualizar o eliminar registros, incluyendo validaciones (p.ej., no eliminar material con préstamos).
+* **RepositorioDeMaterial:** Accede a la base de datos para ejecutar las operaciones CUD (Crear, Actualizar, Borrar) sobre la tabla de material.
+<img width="764" height="408" alt="image" src="https://github.com/user-attachments/assets/dd1ddb08-9314-40cb-bbea-d21128f7b339" />
 
 
 
