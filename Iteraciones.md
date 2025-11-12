@@ -378,7 +378,8 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ## ✅ ITERACIÓN 4
 Realizado por: David Ruiz y Manuel Porrero (12/11/2025)
 
-## CDU 13 Gestión de registros bibliográficos
+| **CDU 13** | **Gestión de Material Bibliografico** | **1** |
+|:--------:|:--------------------------------------|:----:|
 
 ---
 
