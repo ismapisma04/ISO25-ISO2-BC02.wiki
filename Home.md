@@ -35,6 +35,7 @@
 | Microsoft Excel| Office 2025   |
 | Visual Paradigm| 17.2 |
 | Eclipse IDE | 4.38.0|
+| MySQL Workbench | 8.0.28|
 
 </div>
 
