@@ -34,6 +34,7 @@
 | Microsoft Word | Office 2025   |
 | Microsoft Excel| Office 2025   |
 | Visual Paradigm| 17.2 |
+| Eclipse IDE | 4.38.0|
 
 </div>
 
@@ -61,4 +62,5 @@
 | 📄 Documentos | 📱 Programa usado | 🔗 Enlace |
 | :-------------: | :-----------: | :------------: |
 | Hoja de planificación | Microsoft Excel | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx)|
+| Memoria del trabajo teórico parte 1| Microsoft Word| [Abrir archivo]()|
 
