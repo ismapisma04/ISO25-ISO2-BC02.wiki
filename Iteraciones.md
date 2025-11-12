@@ -7,6 +7,7 @@
 
 | 📄 **Sección de las iteraciones** |
 | :-----------------------------------------------------------------------------------------------------------------: |
+| [Iteración 0](#-iteración-0) |
 | [Iteración 1](#-iteración-1) |
 | [Iteración 2](#-iteración-2) |
 | [Iteración 3](#-iteración-3) |
