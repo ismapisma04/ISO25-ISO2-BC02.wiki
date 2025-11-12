@@ -12,7 +12,8 @@
 | [5º](#5º-acta) | Tutoría con el profesor | 06/11/2025 |
 | [6º](#6º-acta) | Distribución de puntos del trabajo que quedan | 09/11/2025 |
 | [7º](#7º-acta) | Comienzo de la realización del trabajo práctico | 10/11/2025 |
-| [8º](#8º-acta) | Creación de las branches del proyecto, del tablero kanban, finalización del control de versiones, y RAD e implementación de la iteración 1 | 11/11/2025 |
+| [8º](#8º-acta) | Creación de las branches del proyecto, del tablero kanban, finalización del control de versiones, y RAD e implementación de la iteraciones 1 y 3 | 11/11/2025 |
+| [9º](#9º-acta) | Finalización del trabajo teórico parte 1, edicion de la wiki, implementacion de la iteracion 1, y RAD de la iteraciones 2 y 4 | 12/11/2025 |
 </div>
 
 ---
@@ -121,7 +122,7 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 
 ## 8º Acta
 📅 **Fecha:** 11/11/2025  
-🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, avanzado el control de versiones, y RAD e implementación de la iteración 1  
+🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, avanzado el control de versiones, y RAD e implementación de la iteraciones 1 y 3
 👥 **Asistencia:** Todos los integrantes
 
 ### 📝 Detalles de la reunión
@@ -130,4 +131,13 @@ Por otro lado, Manuel Porrero Sierra y David Ruiz Sánchez estan realizando los 
 
 ***
 
+## 9º Acta
+📅 **Fecha:** 12/11/2025  
+🎯 **Título:** Finalización del trabajo teórico parte 1, edición de la wiki, implementacion de la iteracion 1, y RAD de la iteraciones 2 y 4   
+👥 **Asistencia:** Jesús Márquez Duque, Carlos Salgado Rojas, David Ruiz Sánchez, Manuel Porrero Sierra
+
+### 📝 Detalles de la reunión
+El 12 de noviembre de 2025, Carlos Salgado Rojas ha finalizado el trabajo teórico parte 1, Jesús Márquez Duque ha implementado la iteración 1 y ha editado la wiki, y David Ruiz Sánchez y Manuel Porrero Sierra han hecho el RAD de las iteraciones 2 y 4
+
+***
 
