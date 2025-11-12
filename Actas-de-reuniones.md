@@ -12,7 +12,7 @@
 | [5º](#5º-acta) | Tutoría con el profesor | 06/11/2025 |
 | [6º](#6º-acta) | Distribución de puntos del trabajo que quedan | 09/11/2025 |
 | [7º](#7º-acta) | Comienzo de la realización del trabajo práctico | 10/11/2025 |
-| [8º](#8º-acta) | Creación de las branches del proyecto, del tablero kanban, finalización del control de versiones, y RAD  de la iteración 1 | 11/11/2025 |
+| [8º](#8º-acta) | Creación de las branches del proyecto, del tablero kanban, finalización del control de versiones, y RAD e implementación de la iteración 1 | 11/11/2025 |
 </div>
 
 ---
@@ -121,7 +121,7 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 
 ## 8º Acta
 📅 **Fecha:** 11/11/2025  
-🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, avanzado el control de versiones, y RAD de la iteración 1  
+🎯 **Título:** Creación de las branches del proyecto, del tablero kanban, avanzado el control de versiones, y RAD e implementación de la iteración 1  
 👥 **Asistencia:** Todos los integrantes
 
 ### 📝 Detalles de la reunión
