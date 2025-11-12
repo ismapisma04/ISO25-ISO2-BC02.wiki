@@ -126,7 +126,7 @@ Tras comentarlo con el profesor de prácticas, a partir de ahora se abrirán y c
 
 ### 📝 Detalles de la reunión
 El 11 de noviembre de 2025, Carlos Salgado Rojas ha creado las branches necesarias para el proyecto y ha avanzado en el control de versiones, mientras que Ismael Serrano Usero ha creado el tablero kanban. Por otro lado, Jesús Márquez Duque ha avanzado en la wiki
-Por otro lado, Manuel Porrero Sierra y David Ruiz Sánchez estan realizando los requisitos, el análisis y el diseño de la iteración 1, mientras que Jesús Márquez Duque ha comenzado su implementacion 
+Por otro lado, Manuel Porrero Sierra y David Ruiz Sánchez estan realizando los requisitos, el análisis y el diseño de las iteraciones 1 y 3, mientras que Jesús Márquez Duque ha comenzado su implementacion 
 
 ***
 
