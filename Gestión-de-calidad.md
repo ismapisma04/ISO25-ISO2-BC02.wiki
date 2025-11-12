@@ -27,3 +27,16 @@ Para que sea portable, el proyecto ha de:
 Esta característica de calidad afecta a las siguientes fases de planificación de proyecto:
 - Implementación, ya que hay que implementar un sistema de cambios para que pueda ser reemplazado correctamente, lo que incrementa 1 hora de tiempo en esta fase como máximo, por caso de uso
 - Pruebas, ya que hay que probar si el programa puede ser usado por los clientes, y probar si es capaz de ser instalado en cada sistema operativo. Esta fase incrementara 2 horas de tiempo como máximo por caso de uso
+
+---
+
+## USABILIDAD
+Un proyecto para que sea usable, el proyecto ha de ser:
+- Debe ser reconocible, es decir que el usuario pueda identificar fácilmente para que sirve el sistema propuesto y como debe usarlo. Para que este sistema sea reconocible se debería usar una interfaz clara, coherente y sobre todo que sea entendible para que así el usuario saque las funciones principales sin problema alguno.
+- Debe proteger frente a errores del usuario, es decir, que el sistema evite algunos errores comunes o permita corregirlos de una manera fácil y entendible. Para ello, el proyecto puede incluir mensajes de confirmación antes de acciones críticas como el salir del programa cuando estás editando cualquier cosa.
+- Ser operable, que el usuario pueda utilizar el sistema sin dificultad y con eficiencia, respondiendo correctamente las acciones del usuario y garantizando una navegación fluida.
+
+Esta característica afecta a algunas fases de planificación del proyecto y suelen ser las siguientes:
+- Diseño, ya que hay que planificar la estructura visual y la disposición de los elementos en la interfaz, lo que incrementa al menos 2 horas de trabajo por caso de uso.
+- Implementación, ya que hay que desarrollar los elementos visuales, mensajes de ayuda y validaciones necesarias.
+- Pruebas, ya que hay que comprobar que la interfaz es intuitiva, que las validaciones funcionan correctamente y que el sistema es accesible para todos los usuarios.
