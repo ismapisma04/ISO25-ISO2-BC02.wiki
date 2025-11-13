@@ -271,11 +271,12 @@ A continuación se presentan los **Diagramas de Clase de Diseño** correspondien
 
 ### 👨‍💻 Implementacion
 
-Realizado por: Jesús Márquez Duque (12/11/2025)
+Realizado por: Jesús Márquez Duque (13/11/2025)
 
 Para realizar esta implementación, hemos creado un proyecto de lenguaje Java en Eclipse. Para ello, hemos divido los archivos en los correspondientes a:
 - **Cliente**: Los archivos de cliente se han guardado en las capas correspondientes a persistencia, dominio y agente, de tal forma que cada capa es un packages
 - **Servidor**: Los archivos de servidor se han guardado en las capas correspondientes a persistencia, dominio y agente, de tal forma que cada capa es un packages 
+Todo el código que se mostrará a continuación corresponderá a una clase de los diagramas de diseño
 
 ## ✅ ITERACIÓN 2
 
