@@ -34,7 +34,7 @@
 </div>
 
 ## ✅ ITERACIÓN 0
-# Enunciado: Gestión de Biblioteca Universitaria
+### Enunciado: Gestión de Biblioteca Universitaria
 
 El proyecto consiste en el desarrollo de un Sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
 
