@@ -286,7 +286,11 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | MaterialBibliográfico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Dominio/MaterialBibliografico.java) |
 | RepositorioDeMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Dominio/RepositorioDeMaterial.java) |
 | ServicioConsulta | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Agente/ServicioConsulta.java) |
-| API_ConsultaMaterial | [Abrir archivo]() |
+| API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Persistencia/API_ConsultaMaterial.java) |
+
+#### Clase UI_ConsultaMaterial.java
+
+<img width="874" height="444" alt="image" src="https://github.com/user-attachments/assets/faf93d97-b680-40e3-a4b6-2a7a4feaa78f" />
 
 
 
