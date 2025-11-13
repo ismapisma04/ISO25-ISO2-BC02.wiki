@@ -281,7 +281,14 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
-| UI_ConsultaMaterial | [Abrir archivo]()
+| UI_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Persistencia/UI_ConsultaMaterial.java) |
+| ControlConsultaMaterial | [Abrir archivo]() |
+| MaterialBibliográfico | [Abrir archivo]() |
+| RepositorioDeMaterial | [Abrir archivo]() |
+| ServicioConsulta | [Abrir archivo]() |
+| API_ConsultaMaterial | [Abrir archivo]() |
+
+
 
 ## ✅ ITERACIÓN 2
 
