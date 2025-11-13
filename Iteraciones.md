@@ -288,11 +288,32 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | ServicioConsulta | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Agente/ServicioConsulta.java) |
 | API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Persistencia/API_ConsultaMaterial.java) |
 
-#### Clase UI_ConsultaMaterial.java
+#### Clase UI_ConsultaMaterial
 
 <img width="874" height="444" alt="image" src="https://github.com/user-attachments/assets/faf93d97-b680-40e3-a4b6-2a7a4feaa78f" />
 
+#### Clase ControlConsultaMaterial
 
+<img width="922" height="227" alt="image" src="https://github.com/user-attachments/assets/c68e5276-89d2-4b20-a507-fbe4186368b9" />
+
+#### Clase MaterialBibliografico
+
+<img width="959" height="328" alt="image" src="https://github.com/user-attachments/assets/7f6fa4c9-907d-4d98-80f1-3969b480ffe2" />
+
+#### Clase RepositorioDeMaterial
+
+<img width="986" height="600" alt="image" src="https://github.com/user-attachments/assets/5cf97660-11d3-420e-bb67-8eb25deba30b" />
+<img width="979" height="415" alt="image" src="https://github.com/user-attachments/assets/63380862-16f1-41cf-b584-f91c86177430" />
+
+#### Clase ServicioConsulta
+
+<img width="1070" height="245" alt="image" src="https://github.com/user-attachments/assets/f35dcf24-dd32-47c4-acdc-196fb827bc65" />
+
+#### Clase API_ConsultaMaterial
+
+<img width="867" height="362" alt="image" src="https://github.com/user-attachments/assets/b5bcf367-2081-4b62-b0ea-658ce222438b" />
+
+***
 
 ## ✅ ITERACIÓN 2
 
