@@ -134,11 +134,17 @@ Por otro lado, Manuel Porrero Sierra y David Ruiz Sánchez estan realizando los 
 ## 9º Acta
 📅 **Fecha:** 12/11/2025  
 🎯 **Título:** Finalización del trabajo teórico parte 1, edición de la wiki, implementacion de la iteracion 1, y RAD de la iteración 4   
-👥 **Asistencia:** Jesús Márquez Duque, Carlos Salgado Rojas, Manuel Porrero Sierra
+👥 **Asistencia:** Jesús Márquez Duque, Carlos Salgado Rojas y Manuel Porrero Sierra
 
 ### 📝 Detalles de la reunión
 El 12 de noviembre de 2025, Carlos Salgado Rojas ha finalizado el trabajo teórico parte 1, aunque falta revisarlo, Jesús Márquez Duque ha implementado la iteración 1 y ha editado la wiki, y Manuel Porrero Sierra han hecho el RAD de la iteración 4
 
 ***
 
+## 10º Acta
+📅 **Fecha:** 13/11/2025  
+🎯 **Título:** Implementación de la iteración 3 y edición de la wiki    
+👥 **Asistencia:** Jesús Márquez Duque y Carlos Salgado Rojas
 
+### 📝 Detalles de la reunión
+El 13 de noviembre de 2025, Carlos Salgado Rojas ha implementado la iteración 3, y Jesús Márquez Duque ha editado la wiki
