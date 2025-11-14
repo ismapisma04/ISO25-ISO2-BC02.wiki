@@ -320,9 +320,10 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
----
+| **CDU 3** | **Acceso a recursos electronicos** | **2** |
+|:--------:|:--------------------------------------|:----:|
 
-# CDU 3 | Acceso a Recursos Electrónicos | 1
+---
 
 ---
 
@@ -366,7 +367,7 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
-# 🖥️ Servidor
+## 🖥️ Servidor
 
 ## Requisitos funcionales del servidor:
 
@@ -401,7 +402,7 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
-# 🔍 Análisis
+## 🔍 Análisis
 
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
@@ -417,7 +418,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ---
 
 ### Diagrama Cliente  
-*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/85b439a37de0dbc5341e1eb25c2d8ad8704ccdc6/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
@@ -430,7 +431,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ---
 
 ### Diagrama Servidor  
-*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/51258969d4324414c7e1a50643c9aa581a0432b1/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
@@ -449,7 +450,7 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 ---
 
 ### Diagrama Cliente (Diseño)  
-*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/c6ce2d73d8cf78570c36664e24e6b0b0a095920e/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
@@ -462,7 +463,7 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 ---
 
 ### Diagrama Servidor (Diseño)  
-*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/25e2a8d94cf82a3c84ad25cda37a0fc52e081169/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
