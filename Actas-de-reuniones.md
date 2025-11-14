@@ -15,6 +15,7 @@
 | [8º](#8º-acta) | Creación de las branches del proyecto, del tablero kanban, finalización del control de versiones, y RAD e implementación de la iteraciones 1 y 3 | 11/11/2025 |
 | [9º](#9º-acta) | Finalización del trabajo teórico parte 1, edicion de la wiki, implementacion de la iteracion 1, comienzo de las pruebas de la iteración 1 y RAD de la iteración 4 | 12/11/2025 |
 | [10º](#10º-acta) | Implementación de la iteración 3 y edición de la wiki | 13/11/2025 |
+| [11º](#11º-acta) | Revisión del trabajo teórico parte 1 y entrega |
 </div>
 
 ---
