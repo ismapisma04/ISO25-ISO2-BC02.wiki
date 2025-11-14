@@ -130,7 +130,7 @@ Realizaremos un informe de control de versiones para controlar la realización d
 
 | Archivo | Versión | Contenido |
 |:----------:|:----------:|:-----------:|
-| [Word Trabajo Teórico](#) | v1.0.0 | Trabajo teórico en Word |
+| [PDF Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/PLANIFICACI%C3%93N%20PUD%20TRABAJO%20TEORICO%201.pdf) | v1.0.0 | Trabajo teórico en Word |
 | [Excel Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx) | v1.0.0 | Planificación del trabajo teórico en Excel |
 | [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
 
