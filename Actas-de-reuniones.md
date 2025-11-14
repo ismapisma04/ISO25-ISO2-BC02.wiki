@@ -149,3 +149,13 @@ El 12 de noviembre de 2025, Carlos Salgado Rojas ha finalizado el trabajo teóri
 
 ### 📝 Detalles de la reunión
 El 13 de noviembre de 2025, Carlos Salgado Rojas ha implementado la iteración 3, y Jesús Márquez Duque ha editado la wiki
+
+***
+
+## 11º Acta
+📅 **Fecha:** 14/11/2025  
+🎯 **Título:** Revisión del trabajo teórico parte 1 y entrega    
+👥 **Asistencia:** Todos los integrantes
+
+### 📝 Detalles de la reunión
+El 14 de noviembre de 2025, hemos revisado el trabajo teórico parte 1, e Ismael Serrano Usero lo ha mandado
