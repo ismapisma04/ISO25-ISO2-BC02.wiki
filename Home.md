@@ -36,6 +36,7 @@
 | Visual Paradigm| 17.2 |
 | Eclipse IDE | 4.38.0|
 | MySQL Workbench | 8.0.28|
+| Adobe Acrobat Reader | 25.001.20756|
 
 </div>
 
@@ -63,5 +64,5 @@
 | 📄 Documentos | 📱 Programa usado | 🔗 Enlace |
 | :-------------: | :-----------: | :------------: |
 | Hoja de planificación | Microsoft Excel | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx)|
-| Memoria del trabajo teórico parte 1| Microsoft Word| [Abrir archivo]()|
+| Memoria del trabajo teórico parte 1| Adobe Acrobat Reader| [Abrir archivo]()|
 
