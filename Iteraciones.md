@@ -318,6 +318,157 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ## ✅ ITERACIÓN 2
 
 
+Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
+
+---
+
+# CDU 3 | Acceso a Recursos Electrónicos | 1
+
+---
+
+# 👤 Cliente
+
+## Requisitos funcionales del cliente:
+
+- **RF1:** El usuario podrá iniciar sesión mediante credenciales válidas para acceder a los recursos electrónicos.
+- **RF2:** El usuario podrá buscar recursos electrónicos existentes (ebooks, artículos, revistas, etc.).
+- **RF3:** El usuario podrá solicitar la visualización de un recurso concreto.
+- **RF4:** El sistema permitirá acceder al recurso electrónico si el usuario dispone de permisos.
+- **RF5:** El sistema mostrará mensajes de error en caso de credenciales incorrectas, falta de permisos o recurso no disponible.
+
+---
+
+## Flujo principal:
+
+1. El usuario accede al módulo “Acceso a Recursos Electrónicos”.
+2. La interfaz muestra un formulario de inicio de sesión.
+3. El usuario introduce sus credenciales y selecciona “Iniciar sesión”.
+4. La interfaz valida localmente los datos obligatorios y su formato.
+5. Se envían las credenciales al servidor.
+6. El servidor valida las credenciales y devuelve confirmación.
+7. La interfaz muestra la barra de búsqueda de recursos.
+8. El usuario introduce un término de búsqueda.
+9. El sistema muestra la lista de recursos electrónicos encontrados.
+10. El usuario selecciona un recurso concreto.
+11. La interfaz envía la solicitud de acceso al servidor.
+12. El servidor valida permisos y devuelve el recurso.
+13. El usuario visualiza el contenido del recurso electrónico.
+
+---
+
+## Flujos alternativos:
+
+1. Si el usuario introduce datos inválidos (email sin formato o contraseña vacía), se muestra un mensaje de error.
+2. Si las credenciales no coinciden con ningún usuario, el servidor devuelve “Credenciales incorrectas”.
+3. Si el usuario no tiene permisos para acceder al recurso, el servidor devuelve “Acceso denegado”.
+4. Si la búsqueda no encuentra resultados, se muestra un mensaje informativo.
+5. Si ocurre un error interno, se muestra un mensaje genérico de fallo.
+
+---
+
+# 🖥️ Servidor
+
+## Requisitos funcionales del servidor:
+
+- **RF1:** Validar las credenciales enviadas por el cliente.
+- **RF2:** Procesar la búsqueda de recursos electrónicos.
+- **RF3:** Verificar los permisos de acceso del usuario.
+- **RF4:** Proveer el recurso solicitado.
+- **RF5:** Registrar las operaciones de acceso realizadas por el usuario.
+
+---
+
+## Flujo principal:
+
+1. El servidor recibe la solicitud de autenticación.
+2. Valida las credenciales del usuario.
+3. Devuelve la confirmación o rechazo.
+4. Recibe la solicitud de búsqueda.
+5. Consulta en el repositorio los recursos que coinciden con la búsqueda.
+6. Envía la lista al cliente.
+7. Recibe la solicitud de acceso a un recurso.
+8. Comprueba permisos asociados al usuario.
+9. Devuelve el recurso electrónico.
+
+---
+
+## Flujos alternativos:
+
+1. Si las credenciales son incorrectas, devuelve un mensaje de error.
+2. Si no existen resultados para la búsqueda, devuelve una lista vacía.
+3. Si el usuario no tiene permisos, devuelve “Acceso no autorizado”.
+4. Si ocurre un error en la base de datos, devuelve un mensaje de error.
+
+---
+
+# 🔍 Análisis
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+---
+
+## Cliente:
+
+- **Usuario (Actor):** Interactúa con el sistema para iniciar sesión y acceder a recursos electrónicos.
+- **UI_AccesoRecursos (Boundary):** Interfaz donde el usuario se autentica, busca y accede a los recursos electrónicos.
+- **ControlAccesoRecursos (Control):** Valida las solicitudes del usuario, coordina la autenticación, la búsqueda y el acceso.
+- **RecursoElectronico (Entity):** Representa los datos de los recursos electrónicos almacenados en el sistema.
+
+---
+
+### Diagrama Cliente  
+*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+
+---
+
+## Servidor:
+
+- **API_AccesoRecursos (Boundary):** Recibe las solicitudes del cliente (inicio de sesión, búsqueda, petición de recurso).
+- **ServicioAccesoRecursos (Control):** Contiene la lógica de negocio responsable de validar credenciales, realizar la búsqueda y verificar permisos de acceso.
+- **RepositorioRecursos (Entity):** Encargado de acceder a los datos de los recursos electrónicos almacenados en el repositorio.
+
+---
+
+### Diagrama Servidor  
+*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+
+---
+
+# 🎨 Diseño
+
+A continuación se presentan las descripciones de los Diagramas de Clase de Diseño correspondientes al caso de uso Acceso a Recursos Electrónicos.
+
+---
+
+# Cliente – Acceso a Recursos Electrónicos
+
+- **UI_AccesoRecursos:** Muestra el formulario de inicio de sesión, permite la búsqueda de recursos y muestra el contenido o mensajes de error.
+- **ControlAccesoRecursos:** Gestiona la validación de credenciales, la búsqueda de recursos, la selección del recurso y la solicitud al servidor.
+- **RecursoElectronico:** Clase DTO que representa los datos del recurso electrónico que se envía o se recibe del servidor.
+
+---
+
+### Diagrama Cliente (Diseño)  
+*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+
+---
+
+# Servidor – Acceso a Recursos Electrónicos
+
+- **API_AccesoRecursos:** Recibe las peticiones HTTP del cliente (inicio de sesión, búsqueda y acceso a recurso).
+- **ServicioAccesoRecursos:** Implementa la lógica necesaria para validar, buscar y verificar permisos antes de devolver el recurso al usuario.
+- **RepositorioRecursos:** Accede a la base de datos para obtener los recursos electrónicos y verificar permisos.
+
+---
+
+### Diagrama Servidor (Diseño)  
+*(Insertar imagen aquí una vez creada en Visual Paradigm)*
+
+---
+
+# ✔️ Iteración finalizada
+
+
 
 ***
 
