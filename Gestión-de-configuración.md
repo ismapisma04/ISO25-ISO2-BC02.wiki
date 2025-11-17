@@ -76,7 +76,9 @@ Se deberá realizar un control de versiones mediante ramas (main, develop, featu
 ## CREACIÓN DE RAMAS
 
 Hemos hecho un conjunto de ramas feature para cada caso de uso que hemos definido, por lo que nos quedaria de esta manera:
+
 **Estudiantes**
+
 feature/server/CDU1-consulta-catalogo
 feature/client/CDU1-ui-consulta
 feature/server/CDU2-prestamos
@@ -91,6 +93,7 @@ feature/server/CDU6-grupos-estudio
 feature/client/CDU6-ui-grupos-estudio
 
 **Docentes e Investigadores**
+
 feature/server/CDU7-bibliografia-docencia-investigacion
 feature/client/CDU7-ui-bibliografia
 feature/server/CDU8-gestion-grupos-estudio
@@ -103,6 +106,7 @@ feature/server/CDU11-estudios-bibliometricos
 feature/client/CDU11-ui-bibliometricos
 
 **Personal bibliotecario**
+
 feature/server/CDU12-gestion-usuarios
 feature/client/CDU12-ui-usuarios
 feature/server/CDU13-registros-bibliograficos
@@ -115,6 +119,7 @@ feature/server/CDU16-informes-operativos
 feature/client/CDU16-ui-informes
 
 **Administradores del sistema**
+
 feature/server/CDU17-configuracion-sistema
 feature/client/CDU17-ui-configuracion
 feature/server/CDU18-gestion-roles-permisos
@@ -130,6 +135,7 @@ feature/server/CDU22-gestion-actualizaciones
 feature/client/CDU22-ui-actualizaciones
 
 **Cross-cutting / soporte (útiles para el proyecto)**
+
 feature/cross/notificaciones-vencimientos
 feature/cross/api-gateway-o-bff
 feature/cross/observabilidad-logs-metrics
