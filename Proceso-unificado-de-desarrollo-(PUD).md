@@ -26,7 +26,7 @@ Los supuestos que hemos definido son los siguientes:
 - Todos los trabajadores pueden trabajar en cualquier área.
 - La **línea base queda definida en la iteración 10**.
 
----
+***
 
 ## CASOS DE USO
 Tendremos los siguientes casos de uso, según el cliente:
@@ -61,7 +61,7 @@ Tendremos los siguientes casos de uso, según el cliente:
 - **CDU21**. Generación de estadísticas
 - **CDU22**. Gestión de actualizaciones
 
----
+***
 
 ## GRUPOS FUNCIONALES DE LOS CASOS DE USO
 
@@ -72,6 +72,45 @@ Tendremos los siguientes casos de uso, según el cliente:
 - En el CUD8 hemos unido las funcionalidades de Acceso a grupos de estudio por asignaturas o por temas de interés y la de Acceso a clubs de lectura generales y especializada.
 - En el CDU14 hemos unido las funcionalidades de Gestión de préstamos y devoluciones y la de Control de reservas y renovaciones.
 
----
+***
 
+## PRIORIDADES
 
+En base a nuestra asignación, explicaremos la asignación y relevancia de prioridades a cada uno de nuestros casos de uso (del nivel 1 como más prioritario al 6 como menos prioritario):
+- Prioridad 1: Son los casos de uso crítico, necesarios e imprescindibles para la primera versión del proyecto
+- Prioridad 2: Casos de uso importantes y que deben seguir a los críticos
+- Prioridad 3: Tienen importancia, pero se pueden realizar más adelante
+- Prioridad 4: Casos de uso con una prioridad media con poco impacto en el funcionamiento
+- Prioridad 5: Casos de uso poco relevantes que realizan funciones complementarias o de soporte
+- Prioridad 6: Últimos casos de uso a realizar, que aportan mejoras o funciones sociales al proyecto
+
+***
+
+## TABLA DE ESFUERZO 
+
+Tras realizar nuestros supuestos, hemos realizado la siguiente tabla de esfuerzo basándonos en la arquitectura cliente/servidor para cada uno de nuestros casos de uso, donde hemos decidido solapar al cliente y al servidor en una misma tabla, quedando así:
+
+| CDU   | Prioridad | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|:-------:|:-----------:|:------------:|:----------:|:--------:|:----------------:|:---------:|
+| CDU1  | 1         | 3          | 9        | 15     | 21             | 9       |
+| CDU2  | 1         | 6          | 9        | 15     | 21             | 9       |
+| CDU3  | 2         | 3          | 8        | 13     | 17             | 7       |
+| CDU4  | 4         | 2          | 5        | 8      | 11             | 4       |
+| CDU5  | 5         | 2          | 4        | 6      | 9              | 3       |
+| CDU6  | 6         | 3          | 3        | 5      | 7              | 3       |
+| CDU7  | 2         | 4          | 8        | 13     | 17             | 7       |
+| CDU8  | 5         | 4          | 4        | 6      | 9              | 3       |
+| CDU9  | 3         | 3          | 6        | 10     | 14             | 6       |
+| CDU10 | 3         | 2          | 6        | 10     | 14             | 6       |
+| CDU11 | 5         | 5          | 4        | 6      | 9              | 3       |
+| CDU12 | 1         | 5          | 9        | 15     | 21             | 9       |
+| CDU13 | 1         | 5          | 9        | 15     | 21             | 9       |
+| CDU14 | 2         | 5          | 8        | 13     | 17             | 7       |
+| CDU15 | 3         | 4          | 6        | 10     | 14             | 6       |
+| CDU16 | 3         | 6          | 9        | 10     | 14             | 6       |
+| CDU17 | 1         | 5          | 8        | 15     | 21             | 9       |
+| CDU18 | 2         | 4          | 5        | 13     | 17             | 7       |
+| CDU19 | 4         | 6          | 8        | 8      | 11             | 4       |
+| CDU20 | 2         | 6          | 6        | 13     | 17             | 7       |
+| CDU21 | 3         | 4          | 4        | 10     | 14             | 6       |
+| CDU22 | 5         | 5          | 4        | 6      | 9              | 3       |
