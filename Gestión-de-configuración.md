@@ -249,6 +249,24 @@ Realizaremos un informe de control de versiones para controlar la realización d
 | [Excel Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx) | v1.0.0 | Planificación del trabajo teórico en Excel |
 | [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
 
+El proyecto utiliza un sistema de versionado incremental basado en el esquema MAJOR.MINOR.PATCH, donde solo se modifica el número MINOR, ya que cada bloque de iteraciones completa un conjunto significativo de funcionalidades. De esta manera, cada grupo de iteraciones representa una versión más avanzada y completa del sistema.
+
+La versión 0.1.0 corresponde a it0, donde se realiza el inicio del proyecto, el análisis inicial y la especificación de requisitos. Aunque aún no existe implementación, esta fase marca la primera entrega formal del trabajo.
+
+Las iteraciones it1 a it5 forman la versión 0.2.0, ya que en ellas se desarrollan e implementan los casos de uso de prioridad alta relacionados con la gestión principal del sistema. Este bloque representa un avance notable respecto a la fase inicial.
+
+A continuación, las iteraciones it6 a it10 generan la versión 0.3.0. En este periodo se amplían las funcionalidades con los casos de uso de prioridad media, se refina la arquitectura y se consolidan aspectos fundamentales del diseño.
+
+Las iteraciones it11 a it15 corresponden a la versión 0.4.0, porque aquí comienza la fase de construcción del sistema. Se desarrolla la arquitectura cliente-servidor, se integran componentes y se realizan pruebas unitarias, lo que supone un incremento significativo de funcionalidad.
+
+En las iteraciones it16 y it17, que forman la versión 0.5.0, se llevan a cabo mejoras del rendimiento, optimización del código y ajustes en la interfaz.
+
+Estas mejoras hacen que el sistema avance hacia un estado más estable y cercano al producto final.
+
+Posteriormente, las iteraciones it18 a it21 producen la versión 0.6.0, ya que en este bloque se completan las funcionalidades restantes, se realizan validaciones y se prepara el sistema para su fase final.
+
+Finalmente, las iteraciones it22 y it23 conducen a la versión 1.0.0, que representa la entrega definitiva del proyecto. En esta fase se ejecutan las pruebas finales, se realizan los últimos ajustes y se lleva a cabo el despliegue del sistema listo para su uso.
+
 ***
 
 ## PLAN DE ERRORES
