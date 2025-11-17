@@ -90,6 +90,8 @@ En base a nuestra asignación, explicaremos la asignación y relevancia de prior
 
 Tras realizar nuestros supuestos, hemos realizado la siguiente tabla de esfuerzo basándonos en la arquitectura cliente/servidor para cada uno de nuestros casos de uso, donde hemos decidido solapar al cliente y al servidor en una misma tabla, quedando así:
 
+<div align="center">
+
 | CDU   | Prioridad | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |:-------:|:-----------:|:------------:|:----------:|:--------:|:----------------:|:---------:|
 | CDU1  | 1         | 3          | 9        | 15     | 21             | 9       |
@@ -114,3 +116,54 @@ Tras realizar nuestros supuestos, hemos realizado la siguiente tabla de esfuerzo
 | CDU20 | 2         | 6          | 6        | 13     | 17             | 7       |
 | CDU21 | 3         | 4          | 4        | 10     | 14             | 6       |
 | CDU22 | 5         | 5          | 4        | 6      | 9              | 3       |
+
+</div>
+
+***
+
+## TABLAS DE PLANIFICACIÓN
+
+Iteraciones 1 y 2: 
+
+<img width="934" height="323" alt="image" src="https://github.com/user-attachments/assets/cf985d3e-786f-4e75-a0ea-7cabcd11175e" />
+
+Iteraciones 3 y 4: 
+
+<img width="941" height="348" alt="image" src="https://github.com/user-attachments/assets/b838b8fd-1495-4529-a1a1-e9a5433e3d81" />
+
+Iteraciones 5 y 6: 
+
+<img width="945" height="355" alt="image" src="https://github.com/user-attachments/assets/8086b810-3295-407e-ba25-2baee6c97623" />
+
+Iteraciones 7 y 8: 
+
+<img width="948" height="349" alt="image" src="https://github.com/user-attachments/assets/f4afcef1-2cfa-417c-ae8f-73265caa313e" />
+
+Iteraciones 9 y 10: 
+
+<img width="953" height="327" alt="image" src="https://github.com/user-attachments/assets/ee83e51a-24f2-4437-b6ff-52bcd36650b2" />
+
+Iteraciones 11 y 12: 
+
+<img width="957" height="357" alt="image" src="https://github.com/user-attachments/assets/8081420a-667d-4dfc-960a-9404aacbede0" />
+
+Iteraciones 13 y 14: 
+
+<img width="958" height="363" alt="image" src="https://github.com/user-attachments/assets/b5c999b4-dab4-42d4-b978-177d4a6d9abe" />
+
+Iteraciones 15 y 16: 
+
+<img width="967" height="356" alt="image" src="https://github.com/user-attachments/assets/40db1f02-ec27-4be1-aa01-6862e0f78b55" />
+
+Iteraciones 17 y 18: 
+
+<img width="970" height="337" alt="image" src="https://github.com/user-attachments/assets/49aa493a-782a-41bf-a003-b6f0dad37633" />
+
+Iteraciones 19 y 20:
+
+<img width="969" height="362" alt="image" src="https://github.com/user-attachments/assets/e6795584-9d4a-4e67-9ea6-eefd8a88991f" />
+
+Iteraciones 21 y 22: 
+
+<img width="971" height="361" alt="image" src="https://github.com/user-attachments/assets/fbcaa46f-4cc3-4223-ac2a-edf9a0c40a0c" />
+
