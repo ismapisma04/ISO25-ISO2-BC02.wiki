@@ -80,64 +80,107 @@ Hemos hecho un conjunto de ramas feature para cada caso de uso que hemos definid
 **Estudiantes**
 
 feature/server/CDU1-consulta-catalogo
+
 feature/client/CDU1-ui-consulta
+
 feature/server/CDU2-prestamos
+
 feature/client/CDU2-ui-prestamos
+
 feature/server/CDU3-recursos-electronicos
+
 feature/client/CDU3-ui-recursos-electronicos
+
 feature/server/CDU4-solicitud-adquisiciones
+
 feature/client/CDU4-ui-solicitud-adquisiciones
+
 feature/server/CDU5-reserva-espacios-hardware
+
 feature/client/CDU5-ui-reserva-espacios-hardware
+
 feature/server/CDU6-grupos-estudio
+
 feature/client/CDU6-ui-grupos-estudio
+
 
 **Docentes e Investigadores**
 
 feature/server/CDU7-bibliografia-docencia-investigacion
+
 feature/client/CDU7-ui-bibliografia
+
 feature/server/CDU8-gestion-grupos-estudio
+
 feature/client/CDU8-ui-gestion-grupos
+
 feature/server/CDU9-estadisticas-uso
+
 feature/client/CDU9-ui-estadisticas
+
 feature/server/CDU10-acceso-recursos-restringidos
+
 feature/client/CDU10-ui-recursos-restringidos
+
 feature/server/CDU11-estudios-bibliometricos
+
 feature/client/CDU11-ui-bibliometricos
 
 **Personal bibliotecario**
 
 feature/server/CDU12-gestion-usuarios
+
 feature/client/CDU12-ui-usuarios
+
 feature/server/CDU13-registros-bibliograficos
+
 feature/client/CDU13-ui-registros
+
 feature/server/CDU14-gestion-reservas
+
 feature/client/CDU14-ui-reservas
+
 feature/server/CDU15-inventario-materiales
+
 feature/client/CDU15-ui-inventario
+
 feature/server/CDU16-informes-operativos
+
 feature/client/CDU16-ui-informes
 
 **Administradores del sistema**
 
 feature/server/CDU17-configuracion-sistema
+
 feature/client/CDU17-ui-configuracion
+
 feature/server/CDU18-gestion-roles-permisos
+
 feature/client/CDU18-ui-roles
+
 feature/server/CDU19-auditoria-actividades
+
 feature/client/CDU19-ui-auditoria
+
 feature/server/CDU20-integracion-sistemas-SSO
-# (si hay consola admin)
+#(si hay consola admin)
+
 feature/client/CDU20-ui-integracion
+
 feature/server/CDU21-estadisticas-globales
+
 feature/client/CDU21-ui-estadisticas-globales
+
 feature/server/CDU22-gestion-actualizaciones
+
 feature/client/CDU22-ui-actualizaciones
 
 **Cross-cutting / soporte (útiles para el proyecto)**
 
 feature/cross/notificaciones-vencimientos
+
 feature/cross/api-gateway-o-bff
+
 feature/cross/observabilidad-logs-metrics
 
 ## POLÍTICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS
