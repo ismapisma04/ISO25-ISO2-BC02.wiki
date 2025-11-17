@@ -60,3 +60,18 @@ Tendremos los siguientes casos de uso, según el cliente:
 - **CDU20**. Integración de sistemas
 - **CDU21**. Generación de estadísticas
 - **CDU22**. Gestión de actualizaciones
+
+---
+
+## GRUPOS FUNCIONALES DE LOS CASOS DE USO
+
+- En el CDU1 hemos unido las funcionalidades de Búsqueda y consulta de catálogo bibliográfico en general y la relevante por cada una de las asignaturas en las que el alumno está matriculado.
+- En el CUD2 hemos unido las funcionalidades de Reserva y renovación de préstamos de fondos bibliográficos y la de Gestión de historial de préstamos.
+- En el CDU5 hemos unido las funcionalidades de Petición de uso de espacios físicos y la de Petición de uso y préstamos de hardware.
+- En el CDU7 hemos unido las funcionalidades de Gestión de bibliografía recomendada para las asignaturas y la de Gestión de bibliografía y suscripciones para proyectos de investigación.
+- En el CUD8 hemos unido las funcionalidades de Acceso a grupos de estudio por asignaturas o por temas de interés y la de Acceso a clubs de lectura generales y especializada.
+- En el CDU14 hemos unido las funcionalidades de Gestión de préstamos y devoluciones y la de Control de reservas y renovaciones.
+
+---
+
+
