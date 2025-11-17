@@ -160,3 +160,16 @@ El 13 de noviembre de 2025, Carlos Salgado Rojas ha implementado la iteración 3
 
 ### 📝 Detalles de la reunión
 El 14 de noviembre de 2025, hemos revisado el trabajo teórico parte 1, e Ismael Serrano Usero lo ha mandado
+
+***
+
+## 12º Acta
+📅 **Fecha:** 17/11/2025  
+🎯 **Título:** Tutoría con el profesor de prácticas   
+👥 **Asistencia:** Ismael Serrano Usero, Jesús Márquez Duque y Carlos Salgado Rojas
+
+### 📝 Detalles de la reunión
+El 17 de noviembre de 2025 hemos realizado una tutoría con el profesor de prácticas Jared David Tadeo Guerrero Sosa, en la que se ha aclarado:
+- Las ramas de las prácticas
+- Como hacer los proyectos maven
+- Como realizar las pruebas
