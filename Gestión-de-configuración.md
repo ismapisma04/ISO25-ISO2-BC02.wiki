@@ -126,6 +126,7 @@ feature/server/CDU11-estudios-bibliometricos
 
 feature/client/CDU11-ui-bibliometricos
 
+
 **Personal bibliotecario**
 
 feature/server/CDU12-gestion-usuarios
@@ -147,6 +148,7 @@ feature/client/CDU15-ui-inventario
 feature/server/CDU16-informes-operativos
 
 feature/client/CDU16-ui-informes
+
 
 **Administradores del sistema**
 
@@ -174,6 +176,7 @@ feature/client/CDU21-ui-estadisticas-globales
 feature/server/CDU22-gestion-actualizaciones
 
 feature/client/CDU22-ui-actualizaciones
+
 
 **Cross-cutting / soporte (útiles para el proyecto)**
 
