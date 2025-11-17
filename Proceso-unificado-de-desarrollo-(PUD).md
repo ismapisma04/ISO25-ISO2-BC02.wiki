@@ -177,3 +177,19 @@ Tras realizar todos los cálculos, obtenemos los siguientes resultados de horas,
 
 
 <img width="140" height="232" alt="image" src="https://github.com/user-attachments/assets/0006ec11-adf3-4c61-9b4a-263ae41ade9d" />
+
+Teniendo en cuenta el supuesto de que el día de inicio del proyecto será el 16 de octubre, obtenemos la siguiente agenda resultante:
+
+<img width="811" height="353" alt="image" src="https://github.com/user-attachments/assets/70ff81fb-e5c5-4d70-8392-966a8000fc67" />
+
+<img width="821" height="369" alt="image" src="https://github.com/user-attachments/assets/bb104ce2-abec-4a21-9fc3-f0a77bb6731b" />
+
+<img width="828" height="366" alt="image" src="https://github.com/user-attachments/assets/3b8f3893-6147-4994-a877-d1f922fa5449" />
+
+<img width="823" height="364" alt="image" src="https://github.com/user-attachments/assets/b6b0ca9d-d3ab-44d8-884c-c237949a9a01" />
+
+<img width="786" height="346" alt="image" src="https://github.com/user-attachments/assets/2142a91e-ba61-48a8-8e4b-5f66f342b5b7" />
+
+<img width="788" height="398" alt="image" src="https://github.com/user-attachments/assets/b2337c80-fa7e-4c5b-874e-b8636ddd5fe7" />
+
+<img width="794" height="341" alt="image" src="https://github.com/user-attachments/assets/2de89e6b-2447-4271-a8a8-b98d766163dc" />
