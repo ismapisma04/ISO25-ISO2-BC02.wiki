@@ -239,16 +239,6 @@ Realizaremos un informe de control de versiones para controlar la realización d
 | **It5** | Servidor (v0.5.0) <br> Cliente (v0.5.0) | [Análisis It5](#) <br> [Diseño It5](#) | [Servidor (v0.5.0)](#) <br> [Cliente (v0.5.1)](#) | [Servidor (v0.5.0)](#) <br> [Cliente (v0.5.0)](#) |
 | **It6** | Servidor (v0.6.0) <br> Cliente (v0.6.0) | [Análisis It6](#) <br> [Diseño It6](#) | [Servidor (v0.6.0)](#) <br> [Cliente (v0.6.1)](#) | [Servidor (v0.6.0)](#) <br> [Cliente (v0.6.0)](#) |
 
-***
-
-## VERSIONES DE LA PLANIFICACIÓN Y DEL TRABAJO TEÓRICO
-
-| Archivo | Versión | Contenido |
-|:----------:|:----------:|:-----------:|
-| [PDF Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/PLANIFICACI%C3%93N%20PUD%20TRABAJO%20TEORICO%201.pdf) | v1.0.0 | Trabajo teórico en Word |
-| [Excel Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx) | v1.0.0 | Planificación del trabajo teórico en Excel |
-| [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
-
 El proyecto utiliza un sistema de versionado incremental basado en el esquema MAJOR.MINOR.PATCH, donde solo se modifica el número MINOR, ya que cada bloque de iteraciones completa un conjunto significativo de funcionalidades. De esta manera, cada grupo de iteraciones representa una versión más avanzada y completa del sistema.
 
 La versión 0.1.0 corresponde a it0, donde se realiza el inicio del proyecto, el análisis inicial y la especificación de requisitos. Aunque aún no existe implementación, esta fase marca la primera entrega formal del trabajo.
@@ -269,7 +259,15 @@ Finalmente, las iteraciones it22 y it23 conducen a la versión 1.0.0, que repres
 
 ***
 
-## PLAN DE ERRORES
+## VERSIONES DE LA PLANIFICACIÓN Y DEL TRABAJO TEÓRICO
+
+| Archivo | Versión | Contenido |
+|:----------:|:----------:|:-----------:|
+| [PDF Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/PLANIFICACI%C3%93N%20PUD%20TRABAJO%20TEORICO%201.pdf) | v1.0.0 | Trabajo teórico en Word |
+| [Excel Trabajo Teórico](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx) | v1.0.0 | Planificación del trabajo teórico en Excel |
+| [Excel Planificación Laboratorio](#) | v1.3.1 | Planificación del laboratorio en Excel |
+
+***
 
 
 
