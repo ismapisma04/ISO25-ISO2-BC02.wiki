@@ -125,47 +125,47 @@ Tras realizar nuestros supuestos, hemos realizado la siguiente tabla de esfuerzo
 
 Iteraciones 1 y 2: 
 
-<img width="934" height="323" alt="image" src="https://github.com/user-attachments/assets/cf985d3e-786f-4e75-a0ea-7cabcd11175e" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/cf985d3e-786f-4e75-a0ea-7cabcd11175e" />
 
 Iteraciones 3 y 4: 
 
-<img width="941" height="348" alt="image" src="https://github.com/user-attachments/assets/b838b8fd-1495-4529-a1a1-e9a5433e3d81" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b838b8fd-1495-4529-a1a1-e9a5433e3d81" />
 
 Iteraciones 5 y 6: 
 
-<img width="945" height="355" alt="image" src="https://github.com/user-attachments/assets/8086b810-3295-407e-ba25-2baee6c97623" />
+<img width="600" height="355" alt="image" src="https://github.com/user-attachments/assets/8086b810-3295-407e-ba25-2baee6c97623" />
 
 Iteraciones 7 y 8: 
 
-<img width="948" height="349" alt="image" src="https://github.com/user-attachments/assets/f4afcef1-2cfa-417c-ae8f-73265caa313e" />
+<img width="600" height="349" alt="image" src="https://github.com/user-attachments/assets/f4afcef1-2cfa-417c-ae8f-73265caa313e" />
 
 Iteraciones 9 y 10: 
 
-<img width="953" height="327" alt="image" src="https://github.com/user-attachments/assets/ee83e51a-24f2-4437-b6ff-52bcd36650b2" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/ee83e51a-24f2-4437-b6ff-52bcd36650b2" />
 
 Iteraciones 11 y 12: 
 
-<img width="957" height="357" alt="image" src="https://github.com/user-attachments/assets/8081420a-667d-4dfc-960a-9404aacbede0" />
+<img width="600" height="357" alt="image" src="https://github.com/user-attachments/assets/8081420a-667d-4dfc-960a-9404aacbede0" />
 
 Iteraciones 13 y 14: 
 
-<img width="958" height="363" alt="image" src="https://github.com/user-attachments/assets/b5c999b4-dab4-42d4-b978-177d4a6d9abe" />
+<img width="600" height="363" alt="image" src="https://github.com/user-attachments/assets/b5c999b4-dab4-42d4-b978-177d4a6d9abe" />
 
 Iteraciones 15 y 16: 
 
-<img width="967" height="356" alt="image" src="https://github.com/user-attachments/assets/40db1f02-ec27-4be1-aa01-6862e0f78b55" />
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/40db1f02-ec27-4be1-aa01-6862e0f78b55" />
 
 Iteraciones 17 y 18: 
 
-<img width="970" height="337" alt="image" src="https://github.com/user-attachments/assets/49aa493a-782a-41bf-a003-b6f0dad37633" />
+<img width="600" height="337" alt="image" src="https://github.com/user-attachments/assets/49aa493a-782a-41bf-a003-b6f0dad37633" />
 
 Iteraciones 19 y 20:
 
-<img width="969" height="362" alt="image" src="https://github.com/user-attachments/assets/e6795584-9d4a-4e67-9ea6-eefd8a88991f" />
+<img width="600" height="362" alt="image" src="https://github.com/user-attachments/assets/e6795584-9d4a-4e67-9ea6-eefd8a88991f" />
 
 Iteraciones 21 y 22: 
 
-<img width="971" height="361" alt="image" src="https://github.com/user-attachments/assets/fbcaa46f-4cc3-4223-ac2a-edf9a0c40a0c" />
+<img width="600" height="361" alt="image" src="https://github.com/user-attachments/assets/fbcaa46f-4cc3-4223-ac2a-edf9a0c40a0c" />
 
 ***
 
@@ -174,5 +174,6 @@ Iteraciones 21 y 22:
 Tras realizar todos los cálculos, obtenemos los siguientes resultados de horas, costes y días, necesarios para gestionar nuestro proyecto:
 
 <img width="900" height="90" alt="image" src="https://github.com/user-attachments/assets/2721badb-7c91-427b-abd5-5a3e1128bcef" />
+
 
 <img width="140" height="232" alt="image" src="https://github.com/user-attachments/assets/0006ec11-adf3-4c61-9b4a-263ae41ade9d" />
