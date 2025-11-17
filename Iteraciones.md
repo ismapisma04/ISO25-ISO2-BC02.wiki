@@ -325,21 +325,19 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
----
 
 ### 👤 Cliente
 
-## Requisitos funcionales del cliente:
+** Requisitos funcionales del cliente: **
 
-- **RF1:** El usuario podrá iniciar sesión mediante credenciales válidas para acceder a los recursos electrónicos.
-- **RF2:** El usuario podrá buscar recursos electrónicos existentes (ebooks, artículos, revistas, etc.).
-- **RF3:** El usuario podrá solicitar la visualización de un recurso concreto.
-- **RF4:** El sistema permitirá acceder al recurso electrónico si el usuario dispone de permisos.
-- **RF5:** El sistema mostrará mensajes de error en caso de credenciales incorrectas, falta de permisos o recurso no disponible.
+* **RF1:** El usuario podrá iniciar sesión mediante credenciales válidas para acceder a los recursos electrónicos.
+* **RF2:** El usuario podrá buscar recursos electrónicos existentes (ebooks, artículos, revistas, etc.).
+* **RF3:** El usuario podrá solicitar la visualización de un recurso concreto.
+* **RF4:** El sistema permitirá acceder al recurso electrónico si el usuario dispone de permisos.
+* **RF5:** El sistema mostrará mensajes de error en caso de credenciales incorrectas, falta de permisos o recurso no disponible.
 
----
 
-## Flujo principal:
+** Flujo principal: **
 
 1. El usuario accede al módulo “Acceso a Recursos Electrónicos”.
 2. La interfaz muestra un formulario de inicio de sesión.
@@ -357,7 +355,7 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
-## Flujos alternativos:
+** Flujos alternativos: **
 
 1. Si el usuario introduce datos inválidos (email sin formato o contraseña vacía), se muestra un mensaje de error.
 2. Si las credenciales no coinciden con ningún usuario, el servidor devuelve “Credenciales incorrectas”.
@@ -369,17 +367,17 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ### 🖥️ Servidor
 
-## Requisitos funcionales del servidor:
+** Requisitos funcionales del servidor: *
 
-- **RF1:** Validar las credenciales enviadas por el cliente.
-- **RF2:** Procesar la búsqueda de recursos electrónicos.
-- **RF3:** Verificar los permisos de acceso del usuario.
-- **RF4:** Proveer el recurso solicitado.
-- **RF5:** Registrar las operaciones de acceso realizadas por el usuario.
+* **RF1:** Validar las credenciales enviadas por el cliente.
+* **RF2:** Procesar la búsqueda de recursos electrónicos.
+* **RF3:** Verificar los permisos de acceso del usuario.
+* **RF4:** Proveer el recurso solicitado.
+* **RF5:** Registrar las operaciones de acceso realizadas por el usuario.
 
 ---
 
-## Flujo principal:
+** Flujo principal: * 
 
 1. El servidor recibe la solicitud de autenticación.
 2. Valida las credenciales del usuario.
@@ -391,9 +389,9 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 8. Comprueba permisos asociados al usuario.
 9. Devuelve el recurso electrónico.
 
----
 
-## Flujos alternativos:
+
+** Flujos alternativos: *
 
 1. Si las credenciales son incorrectas, devuelve un mensaje de error.
 2. Si no existen resultados para la búsqueda, devuelve una lista vacía.
@@ -408,29 +406,28 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 ---
 
-## Cliente:
-
-- **Usuario (Actor):** Interactúa con el sistema para iniciar sesión y acceder a recursos electrónicos.
-- **UI_AccesoRecursos (Boundary):** Interfaz donde el usuario se autentica, busca y accede a los recursos electrónicos.
-- **ControlAccesoRecursos (Control):** Valida las solicitudes del usuario, coordina la autenticación, la búsqueda y el acceso.
-- **RecursoElectronico (Entity):** Representa los datos de los recursos electrónicos almacenados en el sistema.
+** Cliente: *
+* **Usuario (Actor):** Interactúa con el sistema para iniciar sesión y acceder a recursos electrónicos.
+* **UI_AccesoRecursos (Boundary):** Interfaz donde el usuario se autentica, busca y accede a los recursos electrónicos.
+* **ControlAccesoRecursos (Control):** Valida las solicitudes del usuario, coordina la autenticación, la búsqueda y el acceso.
+* **RecursoElectronico (Entity):** Representa los datos de los recursos electrónicos almacenados en el sistema.
 
 ---
 
-### Diagrama Cliente  
+** Diagrama Cliente  *
 ![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/85b439a37de0dbc5341e1eb25c2d8ad8704ccdc6/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
-## Servidor:
+** Servidor: *
 
-- **API_AccesoRecursos (Boundary):** Recibe las solicitudes del cliente (inicio de sesión, búsqueda, petición de recurso).
-- **ServicioAccesoRecursos (Control):** Contiene la lógica de negocio responsable de validar credenciales, realizar la búsqueda y verificar permisos de acceso.
-- **RepositorioRecursos (Entity):** Encargado de acceder a los datos de los recursos electrónicos almacenados en el repositorio.
+* **API_AccesoRecursos (Boundary):** Recibe las solicitudes del cliente (inicio de sesión, búsqueda, petición de recurso).
+* **ServicioAccesoRecursos (Control):** Contiene la lógica de negocio responsable de validar credenciales, realizar la búsqueda y verificar permisos de acceso.
+* **RepositorioRecursos (Entity):** Encargado de acceder a los datos de los recursos electrónicos almacenados en el repositorio.
 
 ---
 
-### Diagrama Servidor  
+** Diagrama Servidor *
 ![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/51258969d4324414c7e1a50643c9aa581a0432b1/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
@@ -441,28 +438,28 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 
 ---
 
-# Cliente – Acceso a Recursos Electrónicos
+** Cliente – Acceso a Recursos Electrónicos**
 
-- **UI_AccesoRecursos:** Muestra el formulario de inicio de sesión, permite la búsqueda de recursos y muestra el contenido o mensajes de error.
-- **ControlAccesoRecursos:** Gestiona la validación de credenciales, la búsqueda de recursos, la selección del recurso y la solicitud al servidor.
-- **RecursoElectronico:** Clase DTO que representa los datos del recurso electrónico que se envía o se recibe del servidor.
+* **UI_AccesoRecursos:** Muestra el formulario de inicio de sesión, permite la búsqueda de recursos y muestra el contenido o mensajes de error.
+* **ControlAccesoRecursos:** Gestiona la validación de credenciales, la búsqueda de recursos, la selección del recurso y la solicitud al servidor.
+* **RecursoElectronico:** Clase DTO que representa los datos del recurso electrónico que se envía o se recibe del servidor.
 
 ---
 
-### Diagrama Cliente (Diseño)  
+** Diagrama Cliente (Diseño) * 
 ![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/c6ce2d73d8cf78570c36664e24e6b0b0a095920e/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
-# Servidor – Acceso a Recursos Electrónicos
+** Servidor – Acceso a Recursos Electrónicos **
 
-- **API_AccesoRecursos:** Recibe las peticiones HTTP del cliente (inicio de sesión, búsqueda y acceso a recurso).
-- **ServicioAccesoRecursos:** Implementa la lógica necesaria para validar, buscar y verificar permisos antes de devolver el recurso al usuario.
-- **RepositorioRecursos:** Accede a la base de datos para obtener los recursos electrónicos y verificar permisos.
+* **API_AccesoRecursos:** Recibe las peticiones HTTP del cliente (inicio de sesión, búsqueda y acceso a recurso).
+* **ServicioAccesoRecursos:** Implementa la lógica necesaria para validar, buscar y verificar permisos antes de devolver el recurso al usuario.
+* **RepositorioRecursos:** Accede a la base de datos para obtener los recursos electrónicos y verificar permisos.
 
 ---
 
-### Diagrama Servidor (Diseño)  
+** Diagrama Servidor (Diseño)  *
 ![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/25e2a8d94cf82a3c84ad25cda37a0fc52e081169/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
