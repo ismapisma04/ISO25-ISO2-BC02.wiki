@@ -66,3 +66,13 @@
 | Hoja de planificación | Microsoft Excel | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx)|
 | Memoria del trabajo teórico parte 1| Adobe Acrobat Reader| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/PLANIFICACI%C3%93N%20PUD%20TRABAJO%20TEORICO%201.pdf)|
 
+***
+
+## 🗃️  REPOSITORIOS DE LOS PROBLEMAS
+
+| 📝 Repositorio | 🔗 Enlace |
+| :-------------: |:-----------------:|
+| Problema 1 | [Abrir repositorio]() |
+| Problema 2 | [Abrir repositorio]() |
+| Problema 3 | [Abrir repositorio]() |
+
