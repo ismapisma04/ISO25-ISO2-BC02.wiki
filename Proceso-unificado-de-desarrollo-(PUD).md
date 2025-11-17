@@ -167,3 +167,12 @@ Iteraciones 21 y 22:
 
 <img width="971" height="361" alt="image" src="https://github.com/user-attachments/assets/fbcaa46f-4cc3-4223-ac2a-edf9a0c40a0c" />
 
+***
+
+## RESULTADOS FINALES
+
+Tras realizar todos los cálculos, obtenemos los siguientes resultados de horas, costes y días, necesarios para gestionar nuestro proyecto:
+
+<img width="900" height="90" alt="image" src="https://github.com/user-attachments/assets/2721badb-7c91-427b-abd5-5a3e1128bcef" />
+
+<img width="140" height="232" alt="image" src="https://github.com/user-attachments/assets/0006ec11-adf3-4c61-9b4a-263ae41ade9d" />
