@@ -186,6 +186,8 @@ feature/cross/api-gateway-o-bff
 
 feature/cross/observabilidad-logs-metrics
 
+***
+
 ## POLÍTICAS APLICABLES, DIRECTIVAS Y PROCEDIMIENTOS
 
 - Semantic versioning 2.0 (formato m.m.p): 
