@@ -327,7 +327,7 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
-# 👤 Cliente
+### 👤 Cliente
 
 ## Requisitos funcionales del cliente:
 
@@ -367,7 +367,7 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
-## 🖥️ Servidor
+### 🖥️ Servidor
 
 ## Requisitos funcionales del servidor:
 
@@ -402,7 +402,7 @@ Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
 
 ---
 
-## 🔍 Análisis
+### 🔍 Análisis
 
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
@@ -435,7 +435,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 ---
 
-# 🎨 Diseño
+### 🎨 Diseño
 
 A continuación se presentan las descripciones de los Diagramas de Clase de Diseño correspondientes al caso de uso Acceso a Recursos Electrónicos.
 
