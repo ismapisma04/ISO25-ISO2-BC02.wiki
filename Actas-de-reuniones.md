@@ -174,3 +174,4 @@ El 17 de noviembre de 2025 hemos realizado una tutoría con el profesor de prác
 - Las ramas de las prácticas
 - Como hacer los proyectos maven
 - Como realizar las pruebas
+- Como subir al git un proyecto maven
