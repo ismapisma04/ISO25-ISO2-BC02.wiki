@@ -474,7 +474,9 @@ Para la implementacion de la iteración 2, hemos creado en eclipse un proyecto m
 - **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estarán la clases RecursosElectronicosDAO y UsuarioDAO
 - **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionAccesoRecursosException, GestionUsuariosExcepction, ServicioAccesoRecursos y ServicioGestionUsuarios
 - **Presentacion:** Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaAccesoRecursos
-- **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal
+- **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_AccesoRecurosos
+- **Principal:** Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
+
 ***
 
 ## ✅ ITERACIÓN 3
