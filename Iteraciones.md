@@ -483,10 +483,10 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | :---: | :-----: |
 | RecursosElectronicos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Dominio/RecursosElectronicos.java) |
 | RecursosElectronicosDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/RecursosElectronicosDAO.java) |
-| UsuariosDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/UsuariosDAO.java) |
+| UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/UsuarioDAO.java) |
 | DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Persistencia/DBBroker.java) |
-| ControlAccesoRecursosException | [Abrir archivo]([Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java)) |
-| ServicioConsulta | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Agente/ServicioConsulta.java) |
+| GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java)) |
+| GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionUsuariosException.java) |
 | API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Persistencia/API_ConsultaMaterial.java) |
 
 
