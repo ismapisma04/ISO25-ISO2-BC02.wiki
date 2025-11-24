@@ -281,12 +281,12 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
-| UI_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/Cliente/Persistencia/UI_ConsultaMaterial.java) |
-| ControlConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/Cliente/Agente/ControlConsultaMaterial.java) |
+| UI_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/main/java/BC02_it1/UI_ConsultaMaterial.java) |
+| ControlConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/main/java/BC02_it1/ControlConsultaMaterial.java) |
 | MaterialBibliográfico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/Cliente/Dominio/MaterialBibliografico.java) |
 | RepositorioDeMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Dominio/RepositorioDeMaterial.java) |
 | ServicioConsulta | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Agente/ServicioConsulta.java) |
-| API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Persistencia/API_ConsultaMaterial.java) |
+| API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/main/java/BC02_it1/API_ConsultaMaterial.java) |
 
 #### Clase UI_ConsultaMaterial
 
