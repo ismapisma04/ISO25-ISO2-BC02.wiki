@@ -281,9 +281,9 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
-| UI_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Persistencia/UI_ConsultaMaterial.java) |
-| ControlConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Agente/ControlConsultaMaterial.java) |
-| MaterialBibliográfico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Dominio/MaterialBibliografico.java) |
+| UI_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/Cliente/Persistencia/UI_ConsultaMaterial.java) |
+| ControlConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/Cliente/Agente/ControlConsultaMaterial.java) |
+| MaterialBibliográfico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it1/src/Cliente/Dominio/MaterialBibliografico.java) |
 | RepositorioDeMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Dominio/RepositorioDeMaterial.java) |
 | ServicioConsulta | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Agente/ServicioConsulta.java) |
 | API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Persistencia/API_ConsultaMaterial.java) |
@@ -478,6 +478,16 @@ Para la implementacion de la iteración 2, hemos creado en eclipse un proyecto m
 - **Principal:** Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
 
 Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It2.vpp)
+
+| **Clase** | **Archivo** | 
+| :---: | :-----: |
+| RecursosElectronicos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/Dominio/RecursosElectronicos.java) |
+| ControlConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Agente/ControlConsultaMaterial.java) |
+| MaterialBibliográfico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Cliente/Dominio/MaterialBibliografico.java) |
+| RepositorioDeMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Dominio/RepositorioDeMaterial.java) |
+| ServicioConsulta | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Agente/ServicioConsulta.java) |
+| API_ConsultaMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Iteraciones/Iteracion1/src/Servidor/Persistencia/API_ConsultaMaterial.java) |
+
 
 ***
 
