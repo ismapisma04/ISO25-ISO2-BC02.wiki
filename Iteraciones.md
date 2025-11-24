@@ -464,10 +464,15 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 
 ---
 
-# ✔️ Iteración finalizada
+### 👨‍💻 Implementacion
 
+Realizado por: Jesús Márquez Duque (13/11/2025)
 
-
+Para la implementacion de la iteración 2, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
+- **Persistencia:** Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
+- **Dominio:** Esta carpeta guarda los atributos, getters, setters y toStrings de los objectos de la iteración que, en este caso, corresponde con la clase del diseño RecursosElectronicos. También esta la clase de la iteracion 3 UsuarioBiblioteca
+- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estarán la clases RecursosElectronicosDAO y UsuarioDAO
+- **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO
 ***
 
 ## ✅ ITERACIÓN 3
