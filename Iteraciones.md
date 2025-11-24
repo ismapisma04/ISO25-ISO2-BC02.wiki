@@ -664,6 +664,109 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ***
 
 ## ✅ ITERACIÓN 5
+Realizado por: David Ruiz y Manuel Porrero (24/11/2025)
+
+| **CDU 7** | **Gestión de bibliografía de asignaturas y proyectos de investigación** | **2** |
+|:--------:|:------------------------------------------------------------------------|:----:|
+
+---
+
+### 👤 Cliente
+
+**Requisitos funcionales del cliente:**
+* **RF1:** El docente/investigador podrá visualizar la bibliografía asociada a sus asignaturas o proyectos.
+* **RF2:** El docente/investigador podrá añadir nuevas referencias bibliográficas.
+* **RF3:** Podrá modificar referencias existentes.
+* **RF4:** Podrá eliminar referencias que ya no sean necesarias.
+* **RF5:** El sistema mostrará mensajes de confirmación o error según la operación realizada.
+
+**Flujo principal:**
+1. El docente accede al módulo “Gestión de bibliografía”.
+2. La interfaz muestra las asignaturas y proyectos disponibles.
+3. El docente selecciona una asignatura o proyecto.
+4. La interfaz muestra las referencias bibliográficas asociadas.
+5. **Alta:** El docente pulsa “Añadir referencia”, completa el formulario y confirma.
+6. **Modificación:** El docente selecciona una referencia existente y edita sus datos.
+7. **Baja:** El docente selecciona una referencia y confirma su eliminación.
+8. El cliente valida los campos obligatorios.
+9. El cliente envía la solicitud (alta, modificación o baja) al servidor.
+10. La interfaz muestra un mensaje de éxito o error.
+
+**Flujos alternativos:**
+* Si faltan campos obligatorios, se muestra un mensaje de error.
+* Si la referencia bibliográfica está duplicada, se informa al usuario.
+* Si el usuario selecciona una asignatura o proyecto sin referencias, se muestra un mensaje informativo.
+* Si ocurre un error interno, se muestra un mensaje de error genérico.
+
+---
+
+### 🖥️ Servidor
+
+**Requisitos funcionales del servidor:**
+* **RF1:** Recibir solicitudes para consultar, crear, modificar o eliminar referencias bibliográficas.
+* **RF2:** Validar los datos proporcionados por el cliente.
+* **RF3:** Verificar que la asignatura o proyecto pertenece al docente que realiza la operación.
+* **RF4:** Ejecutar las operaciones CRUD en el repositorio.
+* **RF5:** Enviar una respuesta indicando éxito o error.
+
+**Flujo principal:**
+1. El servidor recibe la solicitud (consultar, crear, modificar o eliminar).
+2. Verifica que la asignatura/proyecto corresponda al docente.
+3. Valida los datos de la referencia.
+4. Ejecuta la operación solicitada en el repositorio.
+5. Envía respuesta de éxito al cliente.
+
+**Flujos alternativos:**
+* Si los datos no son válidos, devuelve un mensaje de error concreto.
+* Si la referencia ya existe, devuelve error por duplicado.
+* Si el docente no tiene permisos, devuelve “No autorizado”.
+* Si ocurre un error interno, devuelve un mensaje genérico.
+
+---
+
+### 🔍 Análisis
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+**Cliente:**
+* **DocenteInvestigador (Actor):** Usuario que gestiona la bibliografía.
+* **UI_GestionBibliografia (Boundary):** Pantalla donde se visualizan, crean, editan o eliminan referencias.
+* **ControlGestionBibliografia (Control):** Gestiona la validación, selección de operaciones y envío de solicitudes al servidor.
+* **Bibliografia (Entity):** Representa una referencia bibliográfica asociada a una asignatura o proyecto.
+
+![Diagrama Analisis Cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/46114571fb0ba307a09eb84f614f67d92c3ea7b8/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+**Servidor:**
+* **API_GestionBibliografia (Boundary):** Recibe las solicitudes del cliente.
+* **ServicioGestionBibliografia (Control):** Aplica reglas de negocio para gestionar referencias.
+* **RepositorioBibliografia (Entity):** Realiza las operaciones CRUD sobre el conjunto de referencias almacenadas.
+
+![Diagrama Analisis Servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/68f8a7083e857c4f14fb817b87919ffaf3efba3c/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+---
+
+### 🎨 Diseño
+
+A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de bibliografía.
+
+**Cliente – Gestión de Bibliografía**
+* **InterfazGestionBibliografia:** Muestra la lista de referencias, los formularios de alta/modificación y los mensajes al usuario.
+* **ControlGestionBibliografia:** Gestiona las operaciones solicitadas por el docente (consulta, alta, modificación y baja), valida los datos y envía la información a la API del servidor.
+* **ReferenciaBibliograficaDTO:** Representa los datos de una referencia bibliográfica enviados entre cliente y servidor.
+
+![Diagrama Diseño Cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/e94d8a9fc53648ee7af0c51e0e0864d805968c94/Documentos/image.png)
+
+**Servidor – Gestión de Bibliografía**
+* **APIGestionBibliografia:** Expone los endpoints para consultar, crear, modificar y eliminar referencias.
+* **ServicioGestionBibliografia:** Contiene la lógica de negocio y coordina las operaciones sobre el repositorio.
+* **RepositorioBibliografia:** Gestiona el acceso y modificación de los datos de las referencias bibliográficas en el sistema.
+
+![Diagrama Diseño Servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/5d3f2792e2c2462dcac192a62a2c8f09a71cc59c/Documentos/image%20(1).png)
+
+---
+
+
+
 
 
 
