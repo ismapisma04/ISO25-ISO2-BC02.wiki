@@ -907,38 +907,38 @@ Si el ejemplar devuelto está atrasado, la interfaz informa sobre la multa pendi
 Si se intenta renovar un préstamo que ya tiene una reserva en cola, la interfaz muestra un mensaje de error específico.
 
 🖥️ Servidor
-Requisitos funcionales del servidor:
-RF1: Recibir las solicitudes de préstamo, devolución, reserva y renovación desde el cliente.
+**Requisitos funcionales del servidor:**
+* **RF1:** Recibir las solicitudes de préstamo, devolución, reserva y renovación desde el cliente.
 
-RF2: Validar las reglas de negocio (ej., el usuario no tiene multas pendientes que impidan el préstamo).
+* **RF2:** Validar las reglas de negocio (ej., el usuario no tiene multas pendientes que impidan el préstamo).
 
-RF3: Ejecutar la operación de creación o actualización correspondiente en los repositorios de préstamos y reservas.
+* **RF3:** Ejecutar la operación de creación o actualización correspondiente en los repositorios de préstamos y reservas.
 
-RF4: Generar y aplicar las reglas de multas por retraso al procesar una devolución.
+* **RF4:** Generar y aplicar las reglas de multas por retraso al procesar una devolución.
 
-RF5: Devolver una respuesta de éxito o error al cliente.
+* **RF5:** Devolver una respuesta de éxito o error al cliente.
 
-Flujo principal:
-El servidor recibe la solicitud de gestión (p.ej., "Registrar Préstamo" con el DTO).
+*Flujo principal:*
+1. El servidor recibe la solicitud de gestión (p.ej., "Registrar Préstamo" con el DTO).
 
-Valida las reglas de negocio (p.ej., verifica si el usuario está al día y el ejemplar existe).
+2. Valida las reglas de negocio (p.ej., verifica si el usuario está al día y el ejemplar existe).
 
-Procesa la operación:
+3. Procesa la operación.
 
-Préstamo: Crea un nuevo registro en el repositorio de préstamos.
+4. Préstamo: Crea un nuevo registro en el repositorio de préstamos.
 
-Devolución: Actualiza el estado del registro de préstamo a "Finalizado" y comprueba si el ejemplar estaba reservado.
+5. Devolución: Actualiza el estado del registro de préstamo a "Finalizado" y comprueba si el ejemplar estaba reservado.
 
-Genera una respuesta de éxito.
+6. Genera una respuesta de éxito.
 
-Envía la respuesta al cliente.
+7. Envía la respuesta al cliente.
 
-Flujos alternativos:
-Si la validación de reglas falla (ej., se intenta prestar a un usuario sancionado), el servidor devuelve un mensaje de error.
+**Flujos alternativos:**
+* Si la validación de reglas falla (ej., se intenta prestar a un usuario sancionado), el servidor devuelve un mensaje de error.
 
-Si ocurre un error al acceder a la base de datos, se devuelve un mensaje de error.
+* Si ocurre un error al acceder a la base de datos, se devuelve un mensaje de error.
 
-Si al registrar una devolución se detecta un retraso, se calcula la multa y se actualiza el registro del usuario.
+* Si al registrar una devolución se detecta un retraso, se calcula la multa y se actualiza el registro del usuario.
 
 🔍 Análisis
 Se han elaborado los Diagramas de Clases de Análisis (Robustez), los cuales incluyen la siguiente lógica:
