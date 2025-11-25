@@ -492,6 +492,67 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
 | API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
 | App | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
+
+#### Clase DBBrocker
+
+<img width="889" height="832" alt="image" src="https://github.com/user-attachments/assets/694f48fd-dcd5-473a-83c5-4795f3c1e427" />
+<img width="832" height="697" alt="image" src="https://github.com/user-attachments/assets/4214bad3-4add-4fe1-a7a8-745b063d7d7d" />
+
+#### Clase RecursosElectronicos
+
+<img width="858" height="799" alt="image" src="https://github.com/user-attachments/assets/30bfa948-749a-4e50-b95d-0dd1a20606db" />
+<img width="1075" height="165" alt="image" src="https://github.com/user-attachments/assets/f241d7a0-e071-485e-8ca2-bd8bf2507549" />
+
+#### Clase UsuarioBiblioteca
+
+<img width="714" height="766" alt="image" src="https://github.com/user-attachments/assets/3ed13106-4d73-491c-a3db-090c0ffac505" />
+<img width="610" height="817" alt="image" src="https://github.com/user-attachments/assets/c7f4bff9-10ae-482b-bf48-86391b0e4dbc" />
+
+#### Clase RecursosElectronicosDAO
+
+<img width="831" height="824" alt="image" src="https://github.com/user-attachments/assets/e1d0e712-f915-48a5-a28f-b9fc247b351c" />
+<img width="727" height="527" alt="image" src="https://github.com/user-attachments/assets/c7c661cc-1d9b-498f-927c-772e7d9b6945" />
+
+#### Clase UsuarioDAO
+
+<img width="1141" height="799" alt="image" src="https://github.com/user-attachments/assets/e3199799-3a3c-460a-85ca-567748004499" />
+<img width="721" height="821" alt="image" src="https://github.com/user-attachments/assets/e4238a9a-f5ce-46e3-ac2d-562915a7c345" />
+<img width="219" height="97" alt="image" src="https://github.com/user-attachments/assets/434be3f7-4c0c-401a-9746-73de0fcad62b" />
+
+#### Clase GestionAccesoRecursosException
+
+<img width="581" height="148" alt="image" src="https://github.com/user-attachments/assets/9394828d-0ef3-49c1-b4f1-c43edb05dc0c" />
+
+#### Clase GestionUsuariosException
+
+<img width="517" height="177" alt="image" src="https://github.com/user-attachments/assets/91f55af6-a624-4142-bb48-678335ee0f51" />
+
+#### Clase ServicioAccesoRecursos
+
+<img width="918" height="818" alt="image" src="https://github.com/user-attachments/assets/cb40f6e1-fb59-4906-925c-d849a4c5b3a1" />
+<img width="857" height="639" alt="image" src="https://github.com/user-attachments/assets/d53ba1f1-0714-4725-a9d9-f8048a5665ae" />
+
+#### Clase ServicioGestionUsuarios
+
+<img width="770" height="721" alt="image" src="https://github.com/user-attachments/assets/27de6e99-b52f-4ef9-8d40-3641e977a2d1" />
+<img width="799" height="668" alt="image" src="https://github.com/user-attachments/assets/6a4fdb56-e71c-4922-b184-ba226bd65d94" />
+<img width="822" height="600" alt="image" src="https://github.com/user-attachments/assets/b536e8e4-cfb3-4aa1-9401-f0e992f0e326" />
+
+#### Clase VentanaAccesoRecursos
+
+<img width="893" height="701" alt="image" src="https://github.com/user-attachments/assets/7c64137a-01a5-4329-9fb3-886fc6459c08" />
+<img width="752" height="737" alt="image" src="https://github.com/user-attachments/assets/3c45c36e-e69b-4814-a820-ec0e4697a25a" />
+<img width="872" height="144" alt="image" src="https://github.com/user-attachments/assets/13ac578d-b4cb-4661-872f-86e61b041c7b" />
+
+#### Clase API_AccesoRecursos
+
+<img width="949" height="821" alt="image" src="https://github.com/user-attachments/assets/1c2d5f11-e867-46d1-9f09-6e531d450ea3" />
+<img width="766" height="322" alt="image" src="https://github.com/user-attachments/assets/d5f29c40-d68a-40f5-b430-44265ff9c5ce" />
+
+#### Clase App
+
+<img width="978" height="701" alt="image" src="https://github.com/user-attachments/assets/14b9bce2-8500-4561-8933-7b6f7d0a676c" />
+
 ***
 
 ## ✅ ITERACIÓN 3
@@ -682,7 +743,6 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 * **ServicioGestionMaterial:** Contiene la lógica de negocio para crear, actualizar o eliminar registros, incluyendo validaciones (p.ej., no eliminar material con préstamos).
 * **RepositorioDeMaterial:** Accede a la base de datos para ejecutar las operaciones CUD (Crear, Actualizar, Borrar) sobre la tabla de material.
 <img width="764" height="408" alt="image" src="https://github.com/user-attachments/assets/dd1ddb08-9314-40cb-bbea-d21128f7b339" />
-
 
 
 ***
