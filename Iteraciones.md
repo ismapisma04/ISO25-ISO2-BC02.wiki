@@ -906,7 +906,7 @@ Realizado por: David Ruiz y Manuel Porrero (25/11/2025)
 * **RF4:** Generar y aplicar las reglas de multas por retraso al procesar una devolución.
 * **RF5:** Devolver una respuesta de éxito o error al cliente.
 
-*Flujo principal:*
+**Flujo principal:**
 1. El servidor recibe la solicitud de gestión (p.ej., "Registrar Préstamo" con el DTO).
 2. Valida las reglas de negocio (p.ej., verifica si el usuario está al día y el ejemplar existe).
 3. Procesa la operación.
@@ -931,7 +931,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 * **ServicioGestionPrestamos (Control)**: Gestiona la lógica de envío de la solicitud al servidor.
 * **Prestamo (Entity)**: Representa la información del préstamo que se está creando o cerrando.
 * **Reserva (Entity)**: Representa la información de la reserva que se está gestionando.
-<img width="713" height="285" alt="image" src="https://github.com/user-attachments/assets/7023d519-e212-49ec-948c-3923f52b9716" />
+<img width="543" height="235" alt="image" src="https://github.com/user-attachments/assets/b6e70330-c099-4433-a6e9-15a7dc58f66a" />
 
 **Servidor:**
 * **API_Circulacion (Boundary)**: Recibe la solicitud del cliente (p.ej., POST /prestamos, PUT /devoluciones).
