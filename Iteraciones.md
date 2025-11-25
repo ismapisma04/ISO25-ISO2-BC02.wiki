@@ -487,7 +487,8 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Persistencia/DBBroker.java) |
 | GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java) |
 | GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionUsuariosException.java) |
-| ServicioAccesoRecursos | [Abrir archivo]() |
+| ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioAccesoRecursos.java) |
+| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioGestionUsuarios.java) |
 
 
 ***
