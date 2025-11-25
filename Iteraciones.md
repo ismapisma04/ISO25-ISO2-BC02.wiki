@@ -414,7 +414,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 ---
 
-** Diagrama Cliente **
+**Diagrama Cliente**
 ![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/85b439a37de0dbc5341e1eb25c2d8ad8704ccdc6/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
@@ -438,7 +438,7 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 
 ---
 
-** Cliente – Acceso a Recursos Electrónicos**
+**Cliente – Acceso a Recursos Electrónicos**
 
 * **UI_AccesoRecursos:** Muestra el formulario de inicio de sesión, permite la búsqueda de recursos y muestra el contenido o mensajes de error.
 * **ControlAccesoRecursos:** Gestiona la validación de credenciales, la búsqueda de recursos, la selección del recurso y la solicitud al servidor.
@@ -446,12 +446,12 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 
 ---
 
-** Diagrama Cliente (Diseño) * 
+**Diagrama Cliente (Diseño)** 
 ![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/c6ce2d73d8cf78570c36664e24e6b0b0a095920e/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
 
-** Servidor – Acceso a Recursos Electrónicos **
+**Servidor – Acceso a Recursos Electrónicos**
 
 * **API_AccesoRecursos:** Recibe las peticiones HTTP del cliente (inicio de sesión, búsqueda y acceso a recurso).
 * **ServicioAccesoRecursos:** Implementa la lógica necesaria para validar, buscar y verificar permisos antes de devolver el recurso al usuario.
@@ -459,7 +459,7 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 
 ---
 
-** Diagrama Servidor (Diseño)  *
+**Diagrama Servidor (Diseño)**
 ![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/25e2a8d94cf82a3c84ad25cda37a0fc52e081169/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
 
 ---
@@ -490,7 +490,7 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioAccesoRecursos.java) |
 | ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioGestionUsuarios.java) |
 | VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
-
+| API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos)|
 ***
 
 ## ✅ ITERACIÓN 3
