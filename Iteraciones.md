@@ -869,9 +869,131 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ***
 
 ## ✅ ITERACIÓN 8
-</div>
+Realizado por: David Ruiz y Manuel Porrero (25/11/2025)
+
+| **CDU 14** | **Gestión de reservas** | **2** |
+|:--------:|:------------------------------------------------------------------------|:----:|
+
+---
+
+👤 Cliente
+Requisitos funcionales del cliente:
+RF1: El bibliotecario podrá visualizar una interfaz para realizar préstamos y registrar devoluciones.
+
+RF2: El bibliotecario podrá introducir el ID de usuario y el ID del ejemplar para registrar un nuevo préstamo.
+
+RF3: El bibliotecario podrá solicitar la renovación de un préstamo activo de un usuario (para un ejemplar específico).
+
+RF4: El bibliotecario podrá gestionar la reserva de un ejemplar para un usuario.
+
+RF5: La interfaz mostrará mensajes de error si se intenta prestar un libro no disponible o renovar un préstamo ya reservado.
+
+Flujo principal:
+El bibliotecario accede al módulo "Gestión de Circulación". La interfaz muestra las opciones "Prestar", "Devolver" y "Gestionar Reservas/Renovaciones".
+
+Préstamo: El bibliotecario introduce/escanea el ID de usuario y el ID del ejemplar. Pulsa "Prestar". La interfaz envía la solicitud al servidor.
+
+Devolución: El bibliotecario introduce/escanea el ID del ejemplar. Pulsa "Devolver". La interfaz envía la solicitud al servidor.
+
+Renovación: El bibliotecario busca el préstamo. Pulsa "Renovar" y confirma.
+
+El bibliotecario recibe un mensaje de confirmación o error del servidor.
+
+Flujos alternativos:
+Si el ejemplar a prestar no está disponible, la interfaz muestra un mensaje de error.
+
+Si el ejemplar devuelto está atrasado, la interfaz informa sobre la multa pendiente.
+
+Si se intenta renovar un préstamo que ya tiene una reserva en cola, la interfaz muestra un mensaje de error específico.
+
+🖥️ Servidor
+Requisitos funcionales del servidor:
+RF1: Recibir las solicitudes de préstamo, devolución, reserva y renovación desde el cliente.
+
+RF2: Validar las reglas de negocio (ej., el usuario no tiene multas pendientes que impidan el préstamo).
+
+RF3: Ejecutar la operación de creación o actualización correspondiente en los repositorios de préstamos y reservas.
+
+RF4: Generar y aplicar las reglas de multas por retraso al procesar una devolución.
+
+RF5: Devolver una respuesta de éxito o error al cliente.
+
+Flujo principal:
+El servidor recibe la solicitud de gestión (p.ej., "Registrar Préstamo" con el DTO).
+
+Valida las reglas de negocio (p.ej., verifica si el usuario está al día y el ejemplar existe).
+
+Procesa la operación:
+
+Préstamo: Crea un nuevo registro en el repositorio de préstamos.
+
+Devolución: Actualiza el estado del registro de préstamo a "Finalizado" y comprueba si el ejemplar estaba reservado.
+
+Genera una respuesta de éxito.
+
+Envía la respuesta al cliente.
+
+Flujos alternativos:
+Si la validación de reglas falla (ej., se intenta prestar a un usuario sancionado), el servidor devuelve un mensaje de error.
+
+Si ocurre un error al acceder a la base de datos, se devuelve un mensaje de error.
+
+Si al registrar una devolución se detecta un retraso, se calcula la multa y se actualiza el registro del usuario.
+
+🔍 Análisis
+Se han elaborado los Diagramas de Clases de Análisis (Robustez), los cuales incluyen la siguiente lógica:
+
+Cliente:
+Bibliotecario (Actor): Interactúa con el sistema para gestionar préstamos y reservas.
+
+VistaCirculacion (Boundary): Interfaz donde el bibliotecario inicia las operaciones.
+
+ServicioGestionPrestamos (Control): Gestiona la lógica de envío de la solicitud al servidor.
+
+Prestamo (Entity): Representa la información del préstamo que se está creando o cerrando.
+
+Reserva (Entity): Representa la información de la reserva que se está gestionando.
+<img width="713" height="285" alt="image" src="https://github.com/user-attachments/assets/7023d519-e212-49ec-948c-3923f52b9716" />
+
+Servidor:
+API_Circulacion (Boundary): Recibe la solicitud del cliente (p.ej., POST /prestamos, PUT /devoluciones).
+
+NucleoLogicaPrestamos (Control): Procesa la solicitud, aplica las reglas de negocio (fechas, multas, reservas) y coordina el acceso a datos.
+
+RepositorioPrestamos (Control): Gestiona el acceso (CRUD) a los datos de préstamos almacenados.
+
+RepositorioReservas (Control): Gestiona el acceso (CRUD) a los datos de reservas almacenadas.
+<img width="720" height="272" alt="image" src="https://github.com/user-attachments/assets/1c15231c-d92d-4435-a638-7a53f3dcbd75" />
+
+🎨 Diseño
+A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de Reservas.
+
+Cliente – Gestión de Circulación
+VistaCirculacion: Muestra los campos para ID de usuario/ejemplar, captura la entrada del bibliotecario y presenta los mensajes.
+
+ClienteServicioCirculacion: Clase encargada de empaquetar la solicitud y los datos (vía DTO) y enviarlos a la API_Circulacion del servidor.
+
+PrestamoDTO/ReservaDTO: Clases (DTO) que representan los datos mínimos necesarios para crear un préstamo o una reserva.
+<img width="728" height="479" alt="image" src="https://github.com/user-attachments/assets/3ebf3aa9-0843-430c-a2e5-a846ddcf02ff" />
 
 
+Servidor – Gestión de Circulación
+API_Circulacion: Recibe las peticiones HTTP del cliente y las traduce a llamadas al servicio principal (NucleoLogicaPrestamos).
+
+NucleoLogicaPrestamos: Contiene la lógica de negocio para:
+
+Prestar: Verificar la disponibilidad del ejemplar y el estado del usuario.
+
+Devolver: Registrar el final del préstamo y calcular el estado de la reserva.
+
+Renovar: Extender el plazo del préstamo si RepositorioReservas confirma que no hay cola.
+
+RepositorioPrestamos: Accede a la base de datos para ejecutar las operaciones CUD sobre la tabla de préstamos.
+
+RepositorioReservas: Accede a la base de datos para ejecutar operaciones sobre las reservas pendientes.
+
+Prestamo/Reserva: Entidades de Dominio que contienen la lógica interna (ej., Prestamo::extenderPlazo()).
+<img width="755" height="754" alt="image" src="https://github.com/user-attachments/assets/4342e706-589a-4dba-ab23-038fae732559" />
 
 ***
 
