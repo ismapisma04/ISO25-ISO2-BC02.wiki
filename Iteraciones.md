@@ -926,18 +926,18 @@ Realizado por: David Ruiz y Manuel Porrero (25/11/2025)
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **Cliente:**
-* **Bibliotecario (Actor)**: Interactúa con el sistema para gestionar préstamos y reservas.
-* **VistaCirculacion (Boundary)**: Interfaz donde el bibliotecario inicia las operaciones.
-* **ServicioGestionPrestamos (Control)**: Gestiona la lógica de envío de la solicitud al servidor.
-* **Prestamo (Entity)**: Representa la información del préstamo que se está creando o cerrando.
-* **Reserva (Entity)**: Representa la información de la reserva que se está gestionando.
+* **Personal Bibliotecario (Actor)**: Interactúa con el sistema para gestionar préstamos y reservas.
+* **UI_Prestamos (Boundary)**: Interfaz donde el bibliotecario inicia las operaciones.
+* **VerificadorReglas (Control):** Gestiona la validación de la entrada del bibliotecario (p.ej., formato de códigos) antes de enviar la solicitud.
+* **ClienteServicioPrestamos (Control):** Realiza la comunicación con el servidor, empaquetando y enviando las solicitudes de préstamo, devolución o reserva.
 <img width="543" height="235" alt="image" src="https://github.com/user-attachments/assets/b6e70330-c099-4433-a6e9-15a7dc58f66a" />
 
 **Servidor:**
-* **API_Circulacion (Boundary)**: Recibe la solicitud del cliente (p.ej., POST /prestamos, PUT /devoluciones).
+* **API_Prestamos (Boundary)**: Punto de entrada que recibe las solicitudes del cliente (p.ej., para registrar un préstamo o una devolución).
 * **NucleoLogicaPrestamos (Control)**: Procesa la solicitud, aplica las reglas de negocio (fechas, multas, reservas) y coordina el acceso a datos.
-* **RepositorioPrestamos (Control):** Gestiona el acceso (CRUD) a los datos de préstamos almacenados.
-* **RepositorioReservas (Control):** Gestiona el acceso (CRUD) a los datos de reservas almacenadas.
+* **AccesoDatosPrestamo (Control):** Encargado de realizar las operaciones de persistencia (CRUD) sobre los registros de préstamos activos y finalizados.
+* **Prestamo (Entity):** Representa el registro de un préstamo específico (quién tiene qué libro, fechas, estado).
+* Reserva (Entity):** Representa una solicitud de reserva de un libro o ejemplar (quién lo quiere, desde cuándo).
 <img width="720" height="272" alt="image" src="https://github.com/user-attachments/assets/1c15231c-d92d-4435-a638-7a53f3dcbd75" />
 
 ---
@@ -946,22 +946,19 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de Reservas.
 
 **Cliente – Gestión de Prestamos**
-* **VistaCirculacion:** Muestra los campos para ID de usuario/ejemplar, captura la entrada del bibliotecario y presenta los mensajes.
-* **ClienteServicioCirculacion:** Clase encargada de empaquetar la solicitud y los datos (vía DTO) y enviarlos a la API_Circulacion del servidor.
-* **PrestamoDTO/ReservaDTO:** Clases (DTO) que representan los datos mínimos necesarios para crear un préstamo o una reserva.
+* **IU_Prestamos:** Muestra los campos para ID de usuario/ejemplar, captura la entrada del bibliotecario y presenta los mensajes.
+* **ClienteServicioPrestamos:** Clase encargada de empaquetar la solicitud y los datos (vía DTO) y enviarlos a la API_Prestamos del servidor.
+* **PrestamoDTO:** Clases (DTO) que representan los datos mínimos necesarios para crear un préstamo o una reserva.
 <img width="728" height="479" alt="image" src="https://github.com/user-attachments/assets/3ebf3aa9-0843-430c-a2e5-a846ddcf02ff" />
 
 
 **Servidor – Gestión de Prestamos**
-* **API_Prestamos:** Recibe las peticiones HTTP del cliente y las traduce a llamadas al servicio principal (NucleoLogicaPrestamos).
-* **NucleoLogicaPrestamos:** Contiene la lógica de negocio para:
-* **Prestar:** Verificar la disponibilidad del ejemplar y el estado del usuario.
-* **Devolver:** Registrar el final del préstamo y calcular el estado de la reserva.
-* **Renovar:** Extender el plazo del préstamo si RepositorioReservas confirma que no hay cola.
+* **API_Prestamos:** Recibe las peticiones HTTP del cliente y las traduce a llamadas al servicio principal.
+* **NucleoLogicaPrestamos:** Contiene la lógica de negocio.
 * **RepositorioPrestamos:** Accede a la base de datos para ejecutar las operaciones CUD sobre la tabla de préstamos.
 * **RepositorioReservas:** Accede a la base de datos para ejecutar operaciones sobre las reservas pendientes.
 * **Prestamo/Reserva:** Entidades de Dominio que contienen la lógica interna (ej., Prestamo::extenderPlazo()).
-<img width="755" height="754" alt="image" src="https://github.com/user-attachments/assets/4342e706-589a-4dba-ab23-038fae732559" />
+<img width="776" height="752" alt="image" src="https://github.com/user-attachments/assets/55ab5717-147e-4511-85b5-34c05671de40" />
 
 ***
 
