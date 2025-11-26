@@ -657,27 +657,24 @@ Realizado por: Carlos Salgado Rojas (13/11/2025)
 Para la implementacion de la iteración 3, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
 - **Persistencia:** Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
 - **Dominio:** Esta carpeta guarda los atributos, getters, setters y toStrings de los objectos de la iteración que, en este caso, corresponde con la clase del diseño UsuarioBiblioteca
-- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estarán la clases RecursosElectronicosDAO y UsuarioDAO
-- **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionAccesoRecursosException, GestionUsuariosExcepction, ServicioAccesoRecursos y ServicioGestionUsuarios
-- **Presentacion:** Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaAccesoRecursos
-- **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_AccesoRecurosos
-- **Principal:** Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
+- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estará la clase UsuarioDAO
+- **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionUsuariosExcepction y ServicioGestionUsuarios
+- **Presentacion:** Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaGestionUsuarios
+- **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_GestionarUsuarios
+- **Aplicacion:** Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
 
-Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It2.vpp)
+Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 3](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It3.vpp)
 
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
-| RecursosElectronicos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Dominio/RecursosElectronicos.java) |
-| RecursosElectronicosDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/RecursosElectronicosDAO.java) |
+| UsuarioBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/Dominio/RecursosElectronicos.java) |
 | UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/UsuarioDAO.java) |
 | DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Persistencia/DBBroker.java) |
-| GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java) |
 | GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionUsuariosException.java) |
-| ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioAccesoRecursos.java) |
 | ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioGestionUsuarios.java) |
-| VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
-| API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
-| App | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
+| VentanaGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
+| API_GestionarUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
+| MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
 
 
 ***
