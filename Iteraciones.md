@@ -676,6 +676,44 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | API_GestionarUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionarUsuarios.java)|
 | MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
 
+#### Clase DBBroker
+
+<img width="1023" height="834" alt="image" src="https://github.com/user-attachments/assets/a7fb48ca-57b0-4a2e-99fe-a7a736bba5c1" />
+<img width="750" height="741" alt="image" src="https://github.com/user-attachments/assets/7aff5251-d4fc-4d0c-b454-faf94298e80a" />
+<img width="702" height="289" alt="image" src="https://github.com/user-attachments/assets/8b83f48c-498a-4f24-b2f5-8696cd07de9c" />
+
+#### Clase UsuarioBiblioteca
+
+<img width="686" height="770" alt="image" src="https://github.com/user-attachments/assets/48c22ca3-a869-42a7-a351-84060e3da32d" />
+<img width="616" height="822" alt="image" src="https://github.com/user-attachments/assets/371e6630-8833-4b3c-9d42-f66d014c503b" />
+
+#### Clase UsuarioDAO
+
+<img width="907" height="688" alt="image" src="https://github.com/user-attachments/assets/f3cd14f4-435c-40a8-bb84-da7bfb3f57e5" />
+<img width="1089" height="564" alt="image" src="https://github.com/user-attachments/assets/05947bdd-62fc-48e5-b759-abb9f67200f2" />
+<img width="693" height="469" alt="image" src="https://github.com/user-attachments/assets/96e05060-5a27-4290-94bb-1ceff0267bc4" />
+
+#### Clase GestionUsuariosException
+
+<img width="507" height="178" alt="image" src="https://github.com/user-attachments/assets/32e3550e-9522-4e47-821a-678997de73d3" />
+
+#### Clase ServicioGestionUsuarios
+
+<img width="762" height="731" alt="image" src="https://github.com/user-attachments/assets/3478d72b-a628-4b2e-ae09-83b04e15369e" />
+<img width="773" height="662" alt="image" src="https://github.com/user-attachments/assets/cde8e88b-d0f8-4c54-b08c-afd8c8947366" />
+<img width="840" height="605" alt="image" src="https://github.com/user-attachments/assets/160e25db-b3f7-40e0-baa3-a95c4126bce0" />
+
+#### Clase VentanaGestionUsuarios
+
+
+
+#### Clase API_GestionarUsuarios
+
+<img width="806" height="802" alt="image" src="https://github.com/user-attachments/assets/c25b7de2-793c-4811-91fa-399b73506c30" />
+
+#### Clase MainBiblioteca
+
+
 
 ***
 
