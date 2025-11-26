@@ -671,10 +671,10 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/dao/UsuarioDAO.java) |
 | DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/persistencia/DBBroker.java) |
 | GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/servicio/GestionUsuariosException.java) |
-| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionUsuarios.java |
-| VentanaGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
-| API_GestionarUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
-| MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
+| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionUsuarios.java) |
+| VentanaGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/presentacion/VentanaGestionUsuarios.java) |
+| API_GestionarUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionarUsuarios.java)|
+| MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
 
 
 ***
