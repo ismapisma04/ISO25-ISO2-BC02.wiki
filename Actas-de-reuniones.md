@@ -19,6 +19,7 @@
 | [12º](#12º-acta) | Tutoría con el profesor de prácticas | 17/11/2025 |
 | [13º](#13º-acta) | Planificación del segundo trabajo de teoría y prácticas | 17/11/2025 |
 | [14º](#14º-acta) | Implementación de la iteración 4 | 18/11/2025 |
+| [15º](#15º-acta) | Implementación de la iteración 2 | 19/11/2025 |
 </div>
 
 ***
@@ -198,3 +199,12 @@ El 17 de noviembre de 2025 hemos planificado el segundo trabajo de teoría y pr�
 ### 📝 Detalles de la reunión
 El 18 de noviembre de 2025 Carlos Salgado Rojas ha implementado la iteración 4
 
+***
+
+## 15º Acta
+📅 **Fecha:** 19/11/2025  
+🎯 **Título:** Implementación de la iteración 2     
+👥 **Asistencia:** Jesús Márquez Duque
+
+### 📝 Detalles de la reunión
+El 19 de noviembre de 2025 Jesús Márquez Duque ha implementado la iteración 2
