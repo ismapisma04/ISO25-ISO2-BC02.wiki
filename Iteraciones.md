@@ -827,14 +827,14 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
-| MaterialBibliografico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/dominio/UsuarioBiblioteca.java) |
-| MaterialDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/dao/UsuarioDAO.java) |
-| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/persistencia/DBBroker.java) |
-| GestionMaterialException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/servicio/GestionUsuariosException.java) |
-| ServicioGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionUsuarios.java) |
-| VentanaGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/presentacion/VentanaGestionUsuarios.java) |
-| API_GestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionarUsuarios.java)|
-| MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it3/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
+| MaterialBibliografico | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dominio/MaterialBibliografico.java) |
+| MaterialDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dao/MaterialDAO.java) |
+| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/persistencia/DBBroker.java) |
+| GestionMaterialException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/GestionMaterialException.java) |
+| ServicioGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionMaterial.java) |
+| VentanaGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/presentacion/VantanaGestionMaterial.java) |
+| API_GestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionMaterial.java)|
+| MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
 
 ***
 
