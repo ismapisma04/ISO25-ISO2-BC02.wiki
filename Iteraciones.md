@@ -466,7 +466,7 @@ A continuación se presentan las descripciones de los Diagramas de Clase de Dise
 
 ### 👨‍💻 Implementacion
 
-Realizado por: Jesús Márquez Duque (13/11/2025)
+Realizado por: Jesús Márquez Duque (19/11/2025)
 
 Para la implementacion de la iteración 2, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
 - **Persistencia:** Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
