@@ -832,7 +832,7 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/persistencia/DBBroker.java) |
 | GestionMaterialException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/GestionMaterialException.java) |
 | ServicioGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionMaterial.java) |
-| VentanaGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/presentacion/VantanaGestionMaterial.java) |
+| VentanaGestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/presentacion/VentanaGestionMaterial.java) |
 | API_GestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionMaterial.java)|
 | MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
 
