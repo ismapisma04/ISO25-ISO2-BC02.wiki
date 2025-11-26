@@ -165,7 +165,7 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 
 ## ✅ ITERACIÓN 1
 
-Realizado por: **David Ruiz y Manuel Porrero  (11/11/2025)**
+Realizado por: David Ruiz Sanchez y Manuel Porrero Sierra (11/11/2025)
 
 | **CDU 1** | **Consultar material bibliográfico** | **1** |
 |:--------:|:--------------------------------------|:----:|
@@ -318,7 +318,7 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ## ✅ ITERACIÓN 2
 
 
-Realizado por: David Ruiz y Manuel Porrero (14/11/2025)
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
 
 | **CDU 3** | **Acceso a recursos electronicos** | **2** |
 |:--------:|:--------------------------------------|:----:|
@@ -557,7 +557,7 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 3
 
-Realizado por: David Ruiz y Manuel Porrero (11/11/2025)
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 | **CDU 12** | **Gestión de Usuarios** | **1** |
 |:--------:|:--------------------------------------|:----:|
@@ -718,7 +718,7 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ***
 
 ## ✅ ITERACIÓN 4
-Realizado por: David Ruiz y Manuel Porrero (12/11/2025)
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
 
 | **CDU 13** | **Gestión de Material Bibliografico** | **1** |
 |:--------:|:--------------------------------------|:----:|
@@ -814,7 +814,7 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ***
 
 ## ✅ ITERACIÓN 5
-Realizado por: David Ruiz y Manuel Porrero (24/11/2025)
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
 
 | **CDU 7** | **Gestión de bibliografía de asignaturas y proyectos de investigación** | **2** |
 |:--------:|:------------------------------------------------------------------------|:----:|
@@ -935,7 +935,7 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ***
 
 ## ✅ ITERACIÓN 8
-Realizado por: David Ruiz y Manuel Porrero (25/11/2025)
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (25/11/2025)
 
 | **CDU 14** | **Gestión de reservas** | **2** |
 |:--------:|:------------------------------------------------------------------------|:----:|
