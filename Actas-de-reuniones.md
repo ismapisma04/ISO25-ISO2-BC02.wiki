@@ -17,9 +17,10 @@
 | [10º](#10º-acta) | Implementación de la iteración 3 y edición de la wiki | 13/11/2025 |
 | [11º](#11º-acta) | Revisión del trabajo teórico parte 1 y entrega | 14/11/2025 |
 | [12º](#12º-acta) | Tutoría con el profesor de prácticas | 17/11/2025 |
+| [13º](#13º-acta) | Planificación del segundo trabajo de teoría y prácticas | 17/11/2025 |
 </div>
 
----
+***
 
 ## 1º Acta
 📅 **Fecha:** 15/10/2025  
@@ -31,7 +32,7 @@
 En esta reunión iniciamos el análisis del enunciado del proyecto.  
 Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar los **modelos de caso de uso**.
 
----
+***
 
 ## 2º Acta
 📅 **Fecha:** 25/10/2025  
@@ -42,7 +43,7 @@ Se realizaron el **análisis inicial** y los **supuestos**, además de comenzar 
 
 Se completó el **modelo de casos de uso**, continuando el trabajo anterior.
 
----
+***
 
 ## 3º Acta
 📅 **Fecha:** 29/10/2025  
@@ -55,7 +56,7 @@ Durante esta sesión:
 - Se **finalizó la planificación** del proyecto.
 - Se **inició la elaboración de la agenda** detallada.
 
----
+***
 
 ## 4º Acta
 📅 **Fecha:** 04/11/2025  
@@ -70,7 +71,7 @@ Durante esta sesión:
   - Organización de ramas,
   - Flujo de trabajo colaborativo.
 
----
+***
 
 ## 5º Acta
 📅 **Fecha:** 06/11/2025  
@@ -78,11 +79,10 @@ Durante esta sesión:
 👥 **Asistencia:** Ainhoa Sánchez Esteban, Ismael Serrano Usero, Jesús Marquez Duque y David Ruiz Sanchez
 
 ### 📝 Detalles de la reunión
-- El grupo se reunió con el profesor Moisés Rodriguez Monje para aclarar dudas sobre el trabajo teórico y
+El grupo se reunió con el profesor Moisés Rodriguez Monje para aclarar dudas sobre el trabajo teórico y
 mostrarle los avances realizados.
 
-
----
+***
 
 ## 6º Acta
 📅 **Fecha:** 09/11/2025  
@@ -97,7 +97,8 @@ mostrarle los avances realizados.
 
 Además, Ainhoa Sanchez Esteban ha podido hoy revisar que todos los puntos del plan de gestión de configuración estan puestos, algo que ya está correcto y que ha añadido a la wiki, ha indicado los casos de uso que se han unificado y por que, y ha indicado los roles de cada integrante del grupo, mientras que Jesús Márquez Duque ha avanzado parte de la gestión de calidad, añadiendo la característica de fiabilidad al proyecto
 
----
+***
+
 ## 7º Acta
 📅 **Fecha:** 10/11/2025  
 🎯 **Título:** Comienzo de la realización del trabajo práctico  
@@ -166,7 +167,7 @@ El 14 de noviembre de 2025, hemos revisado el trabajo teórico parte 1, e Ismael
 
 ## 12º Acta
 📅 **Fecha:** 17/11/2025  
-🎯 **Título:** Tutoría con el profesor de prácticas   
+🎯 **Título:** Tutoría con el profesor de prácticas     
 👥 **Asistencia:** Ismael Serrano Usero, Jesús Márquez Duque y Carlos Salgado Rojas
 
 ### 📝 Detalles de la reunión
@@ -175,3 +176,13 @@ El 17 de noviembre de 2025 hemos realizado una tutoría con el profesor de prác
 - Como hacer los proyectos maven
 - Como realizar las pruebas
 - Como subir al git un proyecto maven
+
+***
+
+## 13º Acta
+📅 **Fecha:** 17/11/2025  
+🎯 **Título:** Planificación del segundo trabajo de teoría y prácticas     
+👥 **Asistencia:** Todos los integrantes
+
+### 📝 Detalles de la reunión
+El 17 de noviembre de 2025 hemos planificado el segundo trabajo de teoría y prácticas
