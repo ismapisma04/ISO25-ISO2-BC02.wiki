@@ -53,6 +53,7 @@
 | 3. [Gestión de configuración](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n) |
 | 4. [Gestión de calidad](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-calidad) |
 | 5. [Iteraciones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteraciones) |
+| 6. [Problemas](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas) |
 </div>
 
 ***
