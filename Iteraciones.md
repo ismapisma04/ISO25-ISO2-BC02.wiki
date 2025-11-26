@@ -836,6 +836,44 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | API_GestionMaterial | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionMaterial.java)|
 | MainBiblioteca | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
 
+#### Clase MaterialBibliografico
+
+<img width="784" height="802" alt="image" src="https://github.com/user-attachments/assets/5f3a3564-5858-473f-8b38-64a60fd4265f" />
+<img width="537" height="823" alt="image" src="https://github.com/user-attachments/assets/358fb7aa-76f4-49b9-9dbf-33069751dcdd" />
+
+#### Clase MaterialDAO
+
+<img width="969" height="670" alt="image" src="https://github.com/user-attachments/assets/42d3f353-4d79-44c6-ab88-c7b1d3b9b37e" />
+<img width="799" height="697" alt="image" src="https://github.com/user-attachments/assets/3da05f36-4945-4f82-a1f6-1f864c73a906" />
+<img width="731" height="477" alt="image" src="https://github.com/user-attachments/assets/1ce9dd2e-54e0-4c0b-b50e-60e26190b465" />
+
+#### Clase DBBroker
+
+<img width="1019" height="599" alt="image" src="https://github.com/user-attachments/assets/608f6229-bd8d-4cc4-84a3-a0872f221e53" />
+<img width="827" height="380" alt="image" src="https://github.com/user-attachments/assets/f12d22b2-0e41-44b7-9ce9-abcf3b19d4f6" />
+<img width="692" height="821" alt="image" src="https://github.com/user-attachments/assets/a2c39ff0-4e37-48fe-9f3e-1865485b4ffd" />
+
+#### Clase GestionMaterialException
+
+<img width="513" height="163" alt="image" src="https://github.com/user-attachments/assets/e8d218a1-5f5f-4ff8-b131-8ae44de04523" />
+
+#### Clase ServicioGestionMaterial
+
+<img width="803" height="749" alt="image" src="https://github.com/user-attachments/assets/df799d34-5d41-4357-ae21-608bf7e35542" />
+<img width="863" height="663" alt="image" src="https://github.com/user-attachments/assets/6656e973-c8fe-4142-b4aa-f8ee66452646" />
+<img width="867" height="558" alt="image" src="https://github.com/user-attachments/assets/42d28346-3502-46c4-b58b-37cf090e6310" />
+
+#### Clase VentanaGestionMaterial
+
+
+
+#### Clase API_GestionMaterial
+
+<img width="865" height="745" alt="image" src="https://github.com/user-attachments/assets/6bcd142c-7747-45ec-8a8b-4a73542e8b87" />
+
+#### Clase MainBiblioteca
+
+
 ***
 
 ## ✅ ITERACIÓN 5
