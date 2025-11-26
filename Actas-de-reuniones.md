@@ -20,6 +20,8 @@
 | [13º](#13º-acta) | Planificación del segundo trabajo de teoría y prácticas | 17/11/2025 |
 | [14º](#14º-acta) | Implementación de la iteración 4 | 18/11/2025 |
 | [15º](#15º-acta) | Implementación de la iteración 2 | 19/11/2025 |
+| [16º](#16º-acta) | RAD de las iteraciones 5 y 6, y comienzo de las pruebas de las iteraciones 3 y 4 | 24/11/2025 |
+| [17º](#17º-acta) | Comienzo de la implementación del problema 3 | 26/11/2025 |
 </div>
 
 ***
@@ -208,3 +210,25 @@ El 18 de noviembre de 2025 Carlos Salgado Rojas ha implementado la iteración 4
 
 ### 📝 Detalles de la reunión
 El 19 de noviembre de 2025 Jesús Márquez Duque ha implementado la iteración 2
+
+***
+
+## 16º Acta
+📅 **Fecha:** 24/11/2025  
+🎯 **Título:** RAD de las iteraciones 5 y 6, y comienzo de las pruebas de las iteraciones 3 y 4    
+👥 **Asistencia:** Ismael Serrano Usero y David Ruiz Sánchez
+
+### 📝 Detalles de la reunión
+El 24 de noviembre de 2025 Ismael Serrano Usero ha comenzado las pruebas de las iteraciones 3 y 4, y David Ruiz Sánchez ha realizado el RAD de la iteracion 5, y ha comenzado la RAD de la iteración 6
+
+***
+
+## 17º Acta
+📅 **Fecha:** 26/11/2025  
+🎯 **Título:** Comienzo de la implementación del problema 3    
+👥 **Asistencia:** Jesús Márquez Duque y Carlos Salgado Rojas
+
+### 📝 Detalles de la reunión
+El 26 de noviembre de 2025 Jesús Márquez Duque y Carlos Salgado Rojas han comenzado con la implementacion del problema 3 del segundo trabajo de teoría y prácticas, creando el repositorio del problema 3 para ello
+
+***
