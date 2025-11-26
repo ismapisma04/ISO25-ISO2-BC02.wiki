@@ -186,3 +186,14 @@ El 17 de noviembre de 2025 hemos realizado una tutoría con el profesor de prác
 
 ### 📝 Detalles de la reunión
 El 17 de noviembre de 2025 hemos planificado el segundo trabajo de teoría y prácticas
+
+***
+
+## 14º Acta
+📅 **Fecha:** 18/11/2025  
+🎯 **Título:** Implementacion de la iteracion 4     
+👥 **Asistencia:** Carlos Salgado Rojas
+
+### 📝 Detalles de la reunión
+El 18 de noviembre de 2025 Carlos Salgado Rojas ha implementado la iteracion 4
+
