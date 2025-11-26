@@ -21,7 +21,7 @@
 | [14º](#14º-acta) | Implementación de la iteración 4 | 18/11/2025 |
 | [15º](#15º-acta) | Implementación de la iteración 2 | 19/11/2025 |
 | [16º](#16º-acta) | RAD de las iteraciones 5 y 6, y comienzo de las pruebas de las iteraciones 3 y 4 | 24/11/2025 |
-| [17º](#17º-acta) | RAD de la iteracion 8 | 25/11/2025 |
+| [17º](#17º-acta) | RAD de la iteración 8 | 25/11/2025 |
 | [18º](#18º-acta) | Comienzo de la implementación del problema 3 | 26/11/2025 |
 </div>
 
