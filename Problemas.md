@@ -12,8 +12,6 @@ En este segundo trabajo de teoría y práctica de ISO 2, vamos ha realizar tres 
 
 ![Imagen de WhatsApp 2025-11-17 a las 16 16 01_b95ddaec](https://github.com/user-attachments/assets/6b375bf3-cc05-4ecd-98d7-dd3796ea6933)
 
-***
-
 <div align="center">
 
 | Problema |
