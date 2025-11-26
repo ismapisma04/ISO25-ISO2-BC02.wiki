@@ -20,7 +20,7 @@ En este segundo trabajo de teoría y práctica de ISO 2, vamos ha realizar tres 
 | :------: |
 | [Problema 1](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas#%EF%B8%8F-problema-1) |
 | [Problema 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas#%EF%B8%8F-problema-2) |
-| [Problema 3]() |
+| [Problema 3](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas#%EF%B8%8F-problema-3) |
 
 </div>
 
