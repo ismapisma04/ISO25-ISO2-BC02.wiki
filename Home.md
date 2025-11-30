@@ -75,5 +75,5 @@
 | :-------------: |:-----------------:|
 | Problema 1 | [Abrir repositorio]() |
 | Problema 2 | [Abrir repositorio]() |
-| Problema 3 | [Abrir repositorio](https://github.com/Yisuscrack210/Problema-3-ISO-II) |
+| Problema 3 | [Abrir repositorio](https://github.com/Yisuscrack210/ISO2-2025-BC02-Testing-P3) |
 
