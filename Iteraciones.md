@@ -317,7 +317,8 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 2
 
-
+| **CDU 2** | **Gestión de préstamos y devoluciones** | **1** |
+|:--------:|:--------------------------------------|:----:|
 
 ***
 
@@ -643,6 +644,9 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ***
 
 ## ✅ ITERACIÓN 5
+
+| **CDU 17** | **Configuración de parámetros del sistema** | **1** |
+|:--------:|:--------------------------------------|:----:|
 
 ---
 
