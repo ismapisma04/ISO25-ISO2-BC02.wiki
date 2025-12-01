@@ -165,14 +165,15 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 
 ## ✅ ITERACIÓN 1
 
-Realizado por: David Ruiz Sanchez y Manuel Porrero Sierra (11/11/2025)
 
 | **CDU 1** | **Consultar material bibliográfico** | **1** |
 |:--------:|:--------------------------------------|:----:|
 
 ---
 
-## 👤 Cliente
+### Requisitos
+
+#### 👤 Cliente
 
 **Requisitos funcionales del cliente:**
 
@@ -197,7 +198,7 @@ Realizado por: David Ruiz Sanchez y Manuel Porrero Sierra (11/11/2025)
 
 ---
 
-## 🖥️ Servidor
+#### 🖥️ Servidor
 
 **Requisitos funcionales del servidor:**
 
@@ -221,11 +222,11 @@ Realizado por: David Ruiz Sanchez y Manuel Porrero Sierra (11/11/2025)
 
 ---
 
-## 🔍 Análisis
+### 🔍 Análisis
 
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
-### Cliente:
+#### Cliente:
 
 - **Usuario:** Interactúa con el sistema y realiza la consulta.
 - **UI_ConsultaMaterial (Boundary):** Interfaz donde el usuario introduce la información de búsqueda.
@@ -234,7 +235,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 ![Daigrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/8795ee0f07965d9f40d64e5a5b4d1aa05caec036/image.png)
 
-### Servidor:
+#### Servidor:
 
 - **API_ConsultaMaterial (Boundary):** Recibe la solicitud del cliente.
 - **ServicioConsulta (Control):** Procesa la solicitud y coordina el acceso a datos.
@@ -243,7 +244,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ![Diadrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/08fd7f1884d51ed92453476821e1af8f145e33d6/image.png)
 
 ***
-## 🎨 Diseño
+### 🎨 Diseño
 
 A continuación se presentan los **Diagramas de Clase de Diseño** correspondientes al caso de uso **Consultar Material Bibliográfico**.
 
