@@ -318,240 +318,6 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ## ✅ ITERACIÓN 2
 
 
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
-
-| **CDU 3** | **Acceso a recursos electronicos** | **2** |
-|:--------:|:--------------------------------------|:----:|
-
----
-
-
-### 👤 Cliente
-
-**Requisitos funcionales del cliente:**
-
-* **RF1:** El usuario podrá iniciar sesión mediante credenciales válidas para acceder a los recursos electrónicos.
-* **RF2:** El usuario podrá buscar recursos electrónicos existentes (ebooks, artículos, revistas, etc.).
-* **RF3:** El usuario podrá solicitar la visualización de un recurso concreto.
-* **RF4:** El sistema permitirá acceder al recurso electrónico si el usuario dispone de permisos.
-* **RF5:** El sistema mostrará mensajes de error en caso de credenciales incorrectas, falta de permisos o recurso no disponible.
-
-
-**Flujo principal:**
-
-1. El usuario accede al módulo “Acceso a Recursos Electrónicos”.
-2. La interfaz muestra un formulario de inicio de sesión.
-3. El usuario introduce sus credenciales y selecciona “Iniciar sesión”.
-4. La interfaz valida localmente los datos obligatorios y su formato.
-5. Se envían las credenciales al servidor.
-6. El servidor valida las credenciales y devuelve confirmación.
-7. La interfaz muestra la barra de búsqueda de recursos.
-8. El usuario introduce un término de búsqueda.
-9. El sistema muestra la lista de recursos electrónicos encontrados.
-10. El usuario selecciona un recurso concreto.
-11. La interfaz envía la solicitud de acceso al servidor.
-12. El servidor valida permisos y devuelve el recurso.
-13. El usuario visualiza el contenido del recurso electrónico.
-
----
-
-**Flujos alternativos:**
-
-1. Si el usuario introduce datos inválidos (email sin formato o contraseña vacía), se muestra un mensaje de error.
-2. Si las credenciales no coinciden con ningún usuario, el servidor devuelve “Credenciales incorrectas”.
-3. Si el usuario no tiene permisos para acceder al recurso, el servidor devuelve “Acceso denegado”.
-4. Si la búsqueda no encuentra resultados, se muestra un mensaje informativo.
-5. Si ocurre un error interno, se muestra un mensaje genérico de fallo.
-
----
-
-### 🖥️ Servidor
-
-**Requisitos funcionales del servidor:**
-
-* **RF1:** Validar las credenciales enviadas por el cliente.
-* **RF2:** Procesar la búsqueda de recursos electrónicos.
-* **RF3:** Verificar los permisos de acceso del usuario.
-* **RF4:** Proveer el recurso solicitado.
-* **RF5:** Registrar las operaciones de acceso realizadas por el usuario.
-
----
-
-**Flujo principal:** 
-
-1. El servidor recibe la solicitud de autenticación.
-2. Valida las credenciales del usuario.
-3. Devuelve la confirmación o rechazo.
-4. Recibe la solicitud de búsqueda.
-5. Consulta en el repositorio los recursos que coinciden con la búsqueda.
-6. Envía la lista al cliente.
-7. Recibe la solicitud de acceso a un recurso.
-8. Comprueba permisos asociados al usuario.
-9. Devuelve el recurso electrónico.
-
-
-
-**Flujos alternativos:**
-
-1. Si las credenciales son incorrectas, devuelve un mensaje de error.
-2. Si no existen resultados para la búsqueda, devuelve una lista vacía.
-3. Si el usuario no tiene permisos, devuelve “Acceso no autorizado”.
-4. Si ocurre un error en la base de datos, devuelve un mensaje de error.
-
----
-
-### 🔍 Análisis
-
-Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
-
----
-
-**Cliente:**
-* **Usuario (Actor):** Interactúa con el sistema para iniciar sesión y acceder a recursos electrónicos.
-* **UI_AccesoRecursos (Boundary):** Interfaz donde el usuario se autentica, busca y accede a los recursos electrónicos.
-* **ControlAccesoRecursos (Control):** Valida las solicitudes del usuario, coordina la autenticación, la búsqueda y el acceso.
-* **RecursoElectronico (Entity):** Representa los datos de los recursos electrónicos almacenados en el sistema.
-
----
-
-**Diagrama Cliente**
-![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/85b439a37de0dbc5341e1eb25c2d8ad8704ccdc6/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
-
----
-
-**Servidor:**
-
-* **API_AccesoRecursos (Boundary):** Recibe las solicitudes del cliente (inicio de sesión, búsqueda, petición de recurso).
-* **ServicioAccesoRecursos (Control):** Contiene la lógica de negocio responsable de validar credenciales, realizar la búsqueda y verificar permisos de acceso.
-* **RepositorioRecursos (Entity):** Encargado de acceder a los datos de los recursos electrónicos almacenados en el repositorio.
-
----
-
-**Diagrama Servidor**
-![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/51258969d4324414c7e1a50643c9aa581a0432b1/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
-
----
-
-### 🎨 Diseño
-
-A continuación se presentan las descripciones de los Diagramas de Clase de Diseño correspondientes al caso de uso Acceso a Recursos Electrónicos.
-
----
-
-**Cliente – Acceso a Recursos Electrónicos**
-
-* **UI_AccesoRecursos:** Muestra el formulario de inicio de sesión, permite la búsqueda de recursos y muestra el contenido o mensajes de error.
-* **ControlAccesoRecursos:** Gestiona la validación de credenciales, la búsqueda de recursos, la selección del recurso y la solicitud al servidor.
-* **RecursoElectronico:** Clase DTO que representa los datos del recurso electrónico que se envía o se recibe del servidor.
-
----
-
-**Diagrama Cliente (Diseño)** 
-![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/c6ce2d73d8cf78570c36664e24e6b0b0a095920e/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
-
----
-
-**Servidor – Acceso a Recursos Electrónicos**
-
-* **API_AccesoRecursos:** Recibe las peticiones HTTP del cliente (inicio de sesión, búsqueda y acceso a recurso).
-* **ServicioAccesoRecursos:** Implementa la lógica necesaria para validar, buscar y verificar permisos antes de devolver el recurso al usuario.
-* **RepositorioRecursos:** Accede a la base de datos para obtener los recursos electrónicos y verificar permisos.
-
----
-
-**Diagrama Servidor (Diseño)**
-![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/25e2a8d94cf82a3c84ad25cda37a0fc52e081169/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
-
----
-
-### 👨‍💻 Implementacion
-
-Realizado por: Jesús Márquez Duque (19/11/2025)
-
-Para la implementacion de la iteración 2, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
-- **Persistencia:** Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
-- **Dominio:** Esta carpeta guarda los atributos, getters, setters y toStrings de los objectos de la iteración que, en este caso, corresponde con la clase del diseño RecursosElectronicos. También esta la clase de la iteracion 3 UsuarioBiblioteca
-- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estarán la clases RecursosElectronicosDAO y UsuarioDAO
-- **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionAccesoRecursosException, GestionUsuariosExcepction, ServicioAccesoRecursos y ServicioGestionUsuarios
-- **Presentacion:** Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaAccesoRecursos
-- **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_AccesoRecurosos
-- **Principal:** Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
-
-Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It2.vpp)
-
-| **Clase** | **Archivo** | 
-| :---: | :-----: |
-| RecursosElectronicos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Dominio/RecursosElectronicos.java) |
-| RecursosElectronicosDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/RecursosElectronicosDAO.java) |
-| UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/UsuarioDAO.java) |
-| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Persistencia/DBBroker.java) |
-| GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java) |
-| GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionUsuariosException.java) |
-| ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioAccesoRecursos.java) |
-| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioGestionUsuarios.java) |
-| VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
-| API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
-| App | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
-
-#### Clase DBBrocker
-
-<img width="889" height="832" alt="image" src="https://github.com/user-attachments/assets/694f48fd-dcd5-473a-83c5-4795f3c1e427" />
-<img width="832" height="697" alt="image" src="https://github.com/user-attachments/assets/4214bad3-4add-4fe1-a7a8-745b063d7d7d" />
-
-#### Clase RecursosElectronicos
-
-<img width="858" height="799" alt="image" src="https://github.com/user-attachments/assets/30bfa948-749a-4e50-b95d-0dd1a20606db" />
-<img width="1075" height="165" alt="image" src="https://github.com/user-attachments/assets/f241d7a0-e071-485e-8ca2-bd8bf2507549" />
-
-#### Clase UsuarioBiblioteca
-
-<img width="714" height="766" alt="image" src="https://github.com/user-attachments/assets/3ed13106-4d73-491c-a3db-090c0ffac505" />
-<img width="610" height="817" alt="image" src="https://github.com/user-attachments/assets/c7f4bff9-10ae-482b-bf48-86391b0e4dbc" />
-
-#### Clase RecursosElectronicosDAO
-
-<img width="831" height="824" alt="image" src="https://github.com/user-attachments/assets/e1d0e712-f915-48a5-a28f-b9fc247b351c" />
-<img width="727" height="527" alt="image" src="https://github.com/user-attachments/assets/c7c661cc-1d9b-498f-927c-772e7d9b6945" />
-
-#### Clase UsuarioDAO
-
-<img width="1141" height="799" alt="image" src="https://github.com/user-attachments/assets/e3199799-3a3c-460a-85ca-567748004499" />
-<img width="721" height="821" alt="image" src="https://github.com/user-attachments/assets/e4238a9a-f5ce-46e3-ac2d-562915a7c345" />
-<img width="219" height="97" alt="image" src="https://github.com/user-attachments/assets/434be3f7-4c0c-401a-9746-73de0fcad62b" />
-
-#### Clase GestionAccesoRecursosException
-
-<img width="581" height="148" alt="image" src="https://github.com/user-attachments/assets/9394828d-0ef3-49c1-b4f1-c43edb05dc0c" />
-
-#### Clase GestionUsuariosException
-
-<img width="517" height="177" alt="image" src="https://github.com/user-attachments/assets/91f55af6-a624-4142-bb48-678335ee0f51" />
-
-#### Clase ServicioAccesoRecursos
-
-<img width="918" height="818" alt="image" src="https://github.com/user-attachments/assets/cb40f6e1-fb59-4906-925c-d849a4c5b3a1" />
-<img width="857" height="639" alt="image" src="https://github.com/user-attachments/assets/d53ba1f1-0714-4725-a9d9-f8048a5665ae" />
-
-#### Clase ServicioGestionUsuarios
-
-<img width="770" height="721" alt="image" src="https://github.com/user-attachments/assets/27de6e99-b52f-4ef9-8d40-3641e977a2d1" />
-<img width="799" height="668" alt="image" src="https://github.com/user-attachments/assets/6a4fdb56-e71c-4922-b184-ba226bd65d94" />
-<img width="822" height="600" alt="image" src="https://github.com/user-attachments/assets/b536e8e4-cfb3-4aa1-9401-f0e992f0e326" />
-
-#### Clase VentanaAccesoRecursos
-
-<img width="893" height="701" alt="image" src="https://github.com/user-attachments/assets/7c64137a-01a5-4329-9fb3-886fc6459c08" />
-<img width="752" height="737" alt="image" src="https://github.com/user-attachments/assets/3c45c36e-e69b-4814-a820-ec0e4697a25a" />
-<img width="872" height="144" alt="image" src="https://github.com/user-attachments/assets/13ac578d-b4cb-4661-872f-86e61b041c7b" />
-
-#### Clase API_AccesoRecursos
-
-<img width="949" height="821" alt="image" src="https://github.com/user-attachments/assets/1c2d5f11-e867-46d1-9f09-6e531d450ea3" />
-<img width="766" height="322" alt="image" src="https://github.com/user-attachments/assets/d5f29c40-d68a-40f5-b430-44265ff9c5ce" />
-
-#### Clase App
-
-<img width="978" height="701" alt="image" src="https://github.com/user-attachments/assets/14b9bce2-8500-4561-8933-7b6f7d0a676c" />
 
 ***
 
@@ -877,6 +643,258 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ***
 
 ## ✅ ITERACIÓN 5
+
+---
+
+
+
+
+
+
+***
+
+## ✅ ITERACIÓN 6
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
+
+| **CDU 3** | **Acceso a recursos electronicos** | **2** |
+|:--------:|:--------------------------------------|:----:|
+
+---
+
+
+### 👤 Cliente
+
+**Requisitos funcionales del cliente:**
+
+* **RF1:** El usuario podrá iniciar sesión mediante credenciales válidas para acceder a los recursos electrónicos.
+* **RF2:** El usuario podrá buscar recursos electrónicos existentes (ebooks, artículos, revistas, etc.).
+* **RF3:** El usuario podrá solicitar la visualización de un recurso concreto.
+* **RF4:** El sistema permitirá acceder al recurso electrónico si el usuario dispone de permisos.
+* **RF5:** El sistema mostrará mensajes de error en caso de credenciales incorrectas, falta de permisos o recurso no disponible.
+
+
+**Flujo principal:**
+
+1. El usuario accede al módulo “Acceso a Recursos Electrónicos”.
+2. La interfaz muestra un formulario de inicio de sesión.
+3. El usuario introduce sus credenciales y selecciona “Iniciar sesión”.
+4. La interfaz valida localmente los datos obligatorios y su formato.
+5. Se envían las credenciales al servidor.
+6. El servidor valida las credenciales y devuelve confirmación.
+7. La interfaz muestra la barra de búsqueda de recursos.
+8. El usuario introduce un término de búsqueda.
+9. El sistema muestra la lista de recursos electrónicos encontrados.
+10. El usuario selecciona un recurso concreto.
+11. La interfaz envía la solicitud de acceso al servidor.
+12. El servidor valida permisos y devuelve el recurso.
+13. El usuario visualiza el contenido del recurso electrónico.
+
+---
+
+**Flujos alternativos:**
+
+1. Si el usuario introduce datos inválidos (email sin formato o contraseña vacía), se muestra un mensaje de error.
+2. Si las credenciales no coinciden con ningún usuario, el servidor devuelve “Credenciales incorrectas”.
+3. Si el usuario no tiene permisos para acceder al recurso, el servidor devuelve “Acceso denegado”.
+4. Si la búsqueda no encuentra resultados, se muestra un mensaje informativo.
+5. Si ocurre un error interno, se muestra un mensaje genérico de fallo.
+
+---
+
+### 🖥️ Servidor
+
+**Requisitos funcionales del servidor:**
+
+* **RF1:** Validar las credenciales enviadas por el cliente.
+* **RF2:** Procesar la búsqueda de recursos electrónicos.
+* **RF3:** Verificar los permisos de acceso del usuario.
+* **RF4:** Proveer el recurso solicitado.
+* **RF5:** Registrar las operaciones de acceso realizadas por el usuario.
+
+---
+
+**Flujo principal:** 
+
+1. El servidor recibe la solicitud de autenticación.
+2. Valida las credenciales del usuario.
+3. Devuelve la confirmación o rechazo.
+4. Recibe la solicitud de búsqueda.
+5. Consulta en el repositorio los recursos que coinciden con la búsqueda.
+6. Envía la lista al cliente.
+7. Recibe la solicitud de acceso a un recurso.
+8. Comprueba permisos asociados al usuario.
+9. Devuelve el recurso electrónico.
+
+
+
+**Flujos alternativos:**
+
+1. Si las credenciales son incorrectas, devuelve un mensaje de error.
+2. Si no existen resultados para la búsqueda, devuelve una lista vacía.
+3. Si el usuario no tiene permisos, devuelve “Acceso no autorizado”.
+4. Si ocurre un error en la base de datos, devuelve un mensaje de error.
+
+---
+
+### 🔍 Análisis
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+---
+
+**Cliente:**
+* **Usuario (Actor):** Interactúa con el sistema para iniciar sesión y acceder a recursos electrónicos.
+* **UI_AccesoRecursos (Boundary):** Interfaz donde el usuario se autentica, busca y accede a los recursos electrónicos.
+* **ControlAccesoRecursos (Control):** Valida las solicitudes del usuario, coordina la autenticación, la búsqueda y el acceso.
+* **RecursoElectronico (Entity):** Representa los datos de los recursos electrónicos almacenados en el sistema.
+
+---
+
+**Diagrama Cliente**
+![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/85b439a37de0dbc5341e1eb25c2d8ad8704ccdc6/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+---
+
+**Servidor:**
+
+* **API_AccesoRecursos (Boundary):** Recibe las solicitudes del cliente (inicio de sesión, búsqueda, petición de recurso).
+* **ServicioAccesoRecursos (Control):** Contiene la lógica de negocio responsable de validar credenciales, realizar la búsqueda y verificar permisos de acceso.
+* **RepositorioRecursos (Entity):** Encargado de acceder a los datos de los recursos electrónicos almacenados en el repositorio.
+
+---
+
+**Diagrama Servidor**
+![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/51258969d4324414c7e1a50643c9aa581a0432b1/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+---
+
+### 🎨 Diseño
+
+A continuación se presentan las descripciones de los Diagramas de Clase de Diseño correspondientes al caso de uso Acceso a Recursos Electrónicos.
+
+---
+
+**Cliente – Acceso a Recursos Electrónicos**
+
+* **UI_AccesoRecursos:** Muestra el formulario de inicio de sesión, permite la búsqueda de recursos y muestra el contenido o mensajes de error.
+* **ControlAccesoRecursos:** Gestiona la validación de credenciales, la búsqueda de recursos, la selección del recurso y la solicitud al servidor.
+* **RecursoElectronico:** Clase DTO que representa los datos del recurso electrónico que se envía o se recibe del servidor.
+
+---
+
+**Diagrama Cliente (Diseño)** 
+![Diagrama cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/c6ce2d73d8cf78570c36664e24e6b0b0a095920e/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+---
+
+**Servidor – Acceso a Recursos Electrónicos**
+
+* **API_AccesoRecursos:** Recibe las peticiones HTTP del cliente (inicio de sesión, búsqueda y acceso a recurso).
+* **ServicioAccesoRecursos:** Implementa la lógica necesaria para validar, buscar y verificar permisos antes de devolver el recurso al usuario.
+* **RepositorioRecursos:** Accede a la base de datos para obtener los recursos electrónicos y verificar permisos.
+
+---
+
+**Diagrama Servidor (Diseño)**
+![Diagrama servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/25e2a8d94cf82a3c84ad25cda37a0fc52e081169/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+---
+
+### 👨‍💻 Implementacion
+
+Realizado por: Jesús Márquez Duque (19/11/2025)
+
+Para la implementacion de la iteración 2, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
+- **Persistencia:** Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
+- **Dominio:** Esta carpeta guarda los atributos, getters, setters y toStrings de los objectos de la iteración que, en este caso, corresponde con la clase del diseño RecursosElectronicos. También esta la clase de la iteracion 3 UsuarioBiblioteca
+- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estarán la clases RecursosElectronicosDAO y UsuarioDAO
+- **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionAccesoRecursosException, GestionUsuariosExcepction, ServicioAccesoRecursos y ServicioGestionUsuarios
+- **Presentacion:** Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaAccesoRecursos
+- **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_AccesoRecurosos
+- **Principal:** Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
+
+Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It2.vpp)
+
+| **Clase** | **Archivo** | 
+| :---: | :-----: |
+| RecursosElectronicos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Dominio/RecursosElectronicos.java) |
+| RecursosElectronicosDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/RecursosElectronicosDAO.java) |
+| UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/UsuarioDAO.java) |
+| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Persistencia/DBBroker.java) |
+| GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java) |
+| GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionUsuariosException.java) |
+| ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioAccesoRecursos.java) |
+| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioGestionUsuarios.java) |
+| VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
+| API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
+| App | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
+
+#### Clase DBBrocker
+
+<img width="889" height="832" alt="image" src="https://github.com/user-attachments/assets/694f48fd-dcd5-473a-83c5-4795f3c1e427" />
+<img width="832" height="697" alt="image" src="https://github.com/user-attachments/assets/4214bad3-4add-4fe1-a7a8-745b063d7d7d" />
+
+#### Clase RecursosElectronicos
+
+<img width="858" height="799" alt="image" src="https://github.com/user-attachments/assets/30bfa948-749a-4e50-b95d-0dd1a20606db" />
+<img width="1075" height="165" alt="image" src="https://github.com/user-attachments/assets/f241d7a0-e071-485e-8ca2-bd8bf2507549" />
+
+#### Clase UsuarioBiblioteca
+
+<img width="714" height="766" alt="image" src="https://github.com/user-attachments/assets/3ed13106-4d73-491c-a3db-090c0ffac505" />
+<img width="610" height="817" alt="image" src="https://github.com/user-attachments/assets/c7f4bff9-10ae-482b-bf48-86391b0e4dbc" />
+
+#### Clase RecursosElectronicosDAO
+
+<img width="831" height="824" alt="image" src="https://github.com/user-attachments/assets/e1d0e712-f915-48a5-a28f-b9fc247b351c" />
+<img width="727" height="527" alt="image" src="https://github.com/user-attachments/assets/c7c661cc-1d9b-498f-927c-772e7d9b6945" />
+
+#### Clase UsuarioDAO
+
+<img width="1141" height="799" alt="image" src="https://github.com/user-attachments/assets/e3199799-3a3c-460a-85ca-567748004499" />
+<img width="721" height="821" alt="image" src="https://github.com/user-attachments/assets/e4238a9a-f5ce-46e3-ac2d-562915a7c345" />
+<img width="219" height="97" alt="image" src="https://github.com/user-attachments/assets/434be3f7-4c0c-401a-9746-73de0fcad62b" />
+
+#### Clase GestionAccesoRecursosException
+
+<img width="581" height="148" alt="image" src="https://github.com/user-attachments/assets/9394828d-0ef3-49c1-b4f1-c43edb05dc0c" />
+
+#### Clase GestionUsuariosException
+
+<img width="517" height="177" alt="image" src="https://github.com/user-attachments/assets/91f55af6-a624-4142-bb48-678335ee0f51" />
+
+#### Clase ServicioAccesoRecursos
+
+<img width="918" height="818" alt="image" src="https://github.com/user-attachments/assets/cb40f6e1-fb59-4906-925c-d849a4c5b3a1" />
+<img width="857" height="639" alt="image" src="https://github.com/user-attachments/assets/d53ba1f1-0714-4725-a9d9-f8048a5665ae" />
+
+#### Clase ServicioGestionUsuarios
+
+<img width="770" height="721" alt="image" src="https://github.com/user-attachments/assets/27de6e99-b52f-4ef9-8d40-3641e977a2d1" />
+<img width="799" height="668" alt="image" src="https://github.com/user-attachments/assets/6a4fdb56-e71c-4922-b184-ba226bd65d94" />
+<img width="822" height="600" alt="image" src="https://github.com/user-attachments/assets/b536e8e4-cfb3-4aa1-9401-f0e992f0e326" />
+
+#### Clase VentanaAccesoRecursos
+
+<img width="893" height="701" alt="image" src="https://github.com/user-attachments/assets/7c64137a-01a5-4329-9fb3-886fc6459c08" />
+<img width="752" height="737" alt="image" src="https://github.com/user-attachments/assets/3c45c36e-e69b-4814-a820-ec0e4697a25a" />
+<img width="872" height="144" alt="image" src="https://github.com/user-attachments/assets/13ac578d-b4cb-4661-872f-86e61b041c7b" />
+
+#### Clase API_AccesoRecursos
+
+<img width="949" height="821" alt="image" src="https://github.com/user-attachments/assets/1c2d5f11-e867-46d1-9f09-6e531d450ea3" />
+<img width="766" height="322" alt="image" src="https://github.com/user-attachments/assets/d5f29c40-d68a-40f5-b430-44265ff9c5ce" />
+
+#### Clase App
+
+<img width="978" height="701" alt="image" src="https://github.com/user-attachments/assets/14b9bce2-8500-4561-8933-7b6f7d0a676c" />
+
+
+***
+
+## ✅ ITERACIÓN 7
+
 Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
 
 | **CDU 7** | **Gestión de bibliografía de asignaturas y proyectos de investigación** | **2** |
@@ -975,24 +993,6 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 * **RepositorioBibliografia:** Gestiona el acceso y modificación de los datos de las referencias bibliográficas en el sistema.
 
 ![Diagrama Diseño Servidor](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/5d3f2792e2c2462dcac192a62a2c8f09a71cc59c/Documentos/image%20(1).png)
-
----
-
-
-
-
-
-
-***
-
-## ✅ ITERACIÓN 6
-
-
-
-***
-
-## ✅ ITERACIÓN 7
-
 
 
 ***
