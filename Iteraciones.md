@@ -850,15 +850,15 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | :---: | :-----: |
 | RecursosElectronicos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Dominio/RecursosElectronicos.java) |
 | RecursosElectronicosDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/RecursosElectronicosDAO.java) |
-| UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/DAO/UsuarioDAO.java) |
-| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Persistencia/DBBroker.java) |
-| GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionAccesoRecursosException.java) |
-| GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/GestionUsuariosException.java) |
-| ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioAccesoRecursos.java) |
-| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Servicio/ServicioGestionUsuarios.java) |
-| VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Presentación/VentanaAccesoRecursos.java) |
-| API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/API/API_AccesoRecursos.java)|
-| App | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it2/src/main/java/Principal/App.java)|
+| UsuarioDAO| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/DAO/UsuarioDAO.java) |
+| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Persistencia/DBBroker.java) |
+| GestionAccesoRecursosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Servicio/GestionAccesoRecursosException.java) |
+| GestionUsuariosException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Servicio/GestionUsuariosException.java) |
+| ServicioAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Servicio/ServicioAccesoRecursos.java) |
+| ServicioGestionUsuarios | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Servicio/ServicioGestionUsuarios.java) |
+| VentanaAccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Presentación/VentanaAccesoRecursos.java) |
+| API_AccesoRecursos | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/API/API_AccesoRecursos.java)|
+| App | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it6/src/main/java/Principal/App.java)|
 
 #### Clase DBBrocker
 
