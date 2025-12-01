@@ -171,7 +171,9 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 
 ---
 
-### Requisitos
+### 🛠 Requisitos
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 #### 👤 Cliente
 
@@ -224,6 +226,8 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 
 ### 🔍 Análisis
 
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 #### Cliente:
@@ -245,6 +249,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 ***
 ### 🎨 Diseño
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 A continuación se presentan los **Diagramas de Clase de Diseño** correspondientes al caso de uso **Consultar Material Bibliográfico**.
 
@@ -325,14 +331,17 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 3
 
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 | **CDU 12** | **Gestión de Usuarios** | **1** |
 |:--------:|:--------------------------------------|:----:|
 
 ---
 
-### 👤 Cliente
+### 🛠 Requisitos
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
+
+#### 👤 Cliente
 
 **Requisitos funcionales del cliente:**
 * **RF1:** El bibliotecario podrá visualizar una interfaz para la gestión de usuarios (alta, baja y modificación).
@@ -358,7 +367,7 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 ---
 
-### 🖥️ Servidor
+#### 🖥️ Servidor
 
 **Requisitos funcionales del servidor:**
 * **RF1:** Recibir las solicitudes de alta, baja o modificación de usuarios desde el cliente.
@@ -382,6 +391,8 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 ### 🔍 Análisis
 
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **Cliente:**
@@ -402,6 +413,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ---
 
 ### 🎨 Diseño
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (11/11/2025)
 
 A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de usuarios.
 
@@ -486,14 +499,17 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 ***
 
 ## ✅ ITERACIÓN 4
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
 
 | **CDU 13** | **Gestión de Material Bibliografico** | **1** |
 |:--------:|:--------------------------------------|:----:|
 
 ---
 
-### 👤 Cliente
+## 🛠 Requisitos
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
+
+#### 👤 Cliente
 
 **Requisitos funcionales del cliente:**
 * **RF1:** El bibliotecario podrá visualizar una interfaz para la gestión de registros bibliográficos (alta, baja y modificación).
@@ -519,7 +535,7 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
 
 ---
 
-### 🖥️ Servidor
+#### 🖥️ Servidor
 
 **Requisitos funcionales del servidor:**
 * **RF1:** Recibir las solicitudes de alta, baja o modificación de registros desde el cliente.
@@ -543,6 +559,8 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
 
 ### 🔍 Análisis
 
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **Cliente:**
@@ -563,6 +581,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ---
 
 ### 🎨 Diseño
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (12/11/2025)
 
 A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de registros bibliográficos.
 
@@ -660,15 +680,16 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 6
 
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
-
 | **CDU 3** | **Acceso a recursos electronicos** | **2** |
 |:--------:|:--------------------------------------|:----:|
 
 ---
 
+### 🛠 Requisitos
 
-### 👤 Cliente
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
+
+#### 👤 Cliente
 
 **Requisitos funcionales del cliente:**
 
@@ -707,7 +728,7 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
 
 ---
 
-### 🖥️ Servidor
+#### 🖥️ Servidor
 
 **Requisitos funcionales del servidor:**
 
@@ -744,6 +765,8 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
 
 ### 🔍 Análisis
 
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 ---
@@ -775,6 +798,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ---
 
 ### 🎨 Diseño
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (14/11/2025)
 
 A continuación se presentan las descripciones de los Diagramas de Clase de Diseño correspondientes al caso de uso Acceso a Recursos Electrónicos.
 
@@ -900,14 +925,16 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 7
 
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
-
 | **CDU 7** | **Gestión de bibliografía de asignaturas y proyectos de investigación** | **2** |
 |:--------:|:------------------------------------------------------------------------|:----:|
 
 ---
 
-### 👤 Cliente
+### 🛠 Requisitos
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
+
+#### 👤 Cliente
 
 **Requisitos funcionales del cliente:**
 * **RF1:** El docente/investigador podrá visualizar la bibliografía asociada a sus asignaturas o proyectos.
@@ -936,7 +963,7 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
 
 ---
 
-### 🖥️ Servidor
+#### 🖥️ Servidor
 
 **Requisitos funcionales del servidor:**
 * **RF1:** Recibir solicitudes para consultar, crear, modificar o eliminar referencias bibliográficas.
@@ -962,6 +989,8 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
 
 ### 🔍 Análisis
 
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **Cliente:**
@@ -983,6 +1012,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 ### 🎨 Diseño
 
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
+
 A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de bibliografía.
 
 **Cliente – Gestión de Bibliografía**
@@ -1003,14 +1034,17 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 ***
 
 ## ✅ ITERACIÓN 8
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (25/11/2025)
 
 | **CDU 14** | **Gestión de reservas** | **2** |
 |:--------:|:------------------------------------------------------------------------|:----:|
 
 ---
 
-### 👤 Cliente
+### 🛠 Requisitos
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
+
+#### 👤 Cliente
 **Requisitos funcionales del cliente:**
 * **RF1:** El bibliotecario podrá visualizar una interfaz para realizar préstamos y registrar devoluciones.
 * **RF2:** El bibliotecario podrá introducir el ID de usuario y el ID del ejemplar para registrar un nuevo préstamo.
@@ -1032,7 +1066,7 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (25/11/2025)
 
 ---
 
-### 🖥️ Servidor
+#### 🖥️ Servidor
 **Requisitos funcionales del servidor:**
 * **RF1:** Recibir las solicitudes de préstamo, devolución, reserva y renovación desde el cliente.
 * **RF2:** Validar las reglas de negocio (ej., el usuario no tiene multas pendientes que impidan el préstamo).
@@ -1057,6 +1091,9 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (25/11/2025)
 ---
 
 ### 🔍 Análisis
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **Cliente:**
@@ -1077,6 +1114,9 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 ---
 
 ### 🎨 Diseño
+
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
+
 A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de Reservas.
 
 **Cliente – Gestión de Prestamos**
