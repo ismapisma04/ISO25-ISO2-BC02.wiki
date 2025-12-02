@@ -243,3 +243,12 @@ El 24 de noviembre de 2025 Manuel Porrero Sierra y David Ruiz Sánchez han reali
 El 26 de noviembre de 2025 Jesús Márquez Duque y Carlos Salgado Rojas han comenzado con la implementacion del problema 3 del segundo trabajo de teoría y prácticas, creando el repositorio del problema 3 para ello
 
 ***
+## 19º Acta
+📅 **Fecha:** 02/12/2025  
+🎯 **Título:** Implementaciones de problemas   
+👥 **Asistencia:** Jesús Márquez Duque, David Ruíz Sánchez y Ainhoa Sánchez Esteban
+
+### 📝 Detalles de la reunión
+En la reunión del dia 2/12 David y Jesús han continuado implementando el problema 1 y 3 respectivamente y Ainhoa ha implementado completamente el problema 2
+
+***
