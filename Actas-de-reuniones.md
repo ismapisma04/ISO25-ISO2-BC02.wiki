@@ -23,7 +23,7 @@
 | [16º](#16º-acta) | RAD de las iteraciones 5 y 6, y comienzo de las pruebas de las iteraciones 3 y 4 | 24/11/2025 |
 | [17º](#17º-acta) | RAD de la iteración 8 | 25/11/2025 |
 | [18º](#18º-acta) | Comienzo de la implementación del problema 3 | 26/11/2025 |
-| [19º](#19º-acta) | Implementaciones de problemas | 02/12/2025 |
+| [19º](#19º-acta) | Implementaciones de problemas 1, 2 y 3 | 02/12/2025 |
 </div>
 
 ***
@@ -244,12 +244,13 @@ El 24 de noviembre de 2025 Manuel Porrero Sierra y David Ruiz Sánchez han reali
 El 26 de noviembre de 2025 Jesús Márquez Duque y Carlos Salgado Rojas han comenzado con la implementacion del problema 3 del segundo trabajo de teoría y prácticas, creando el repositorio del problema 3 para ello
 
 ***
+
 ## 19º Acta
 📅 **Fecha:** 02/12/2025  
-🎯 **Título:** Implementaciones de problemas   
+🎯 **Título:** Implementaciones de problemas 1, 2 y 3  
 👥 **Asistencia:** Jesús Márquez Duque, David Ruíz Sánchez y Ainhoa Sánchez Esteban
 
 ### 📝 Detalles de la reunión
-En la reunión del dia 2/12 David y Jesús han continuado implementando el problema 1 y 3 respectivamente y Ainhoa ha implementado completamente el problema 2
+En la reunión del dia 2 de dicembre de 2025, David Ruiz Sánchez y Jesús Márquez Duque han continuado implementando el problema 1 y 3 respectivamente y Ainhoa Sánchez Esteban ha implementado completamente el problema 2
 
 ***
