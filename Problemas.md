@@ -14,7 +14,7 @@ En este segundo trabajo de teoría y práctica de ISO 2, vamos ha realizar tres 
 
 <div align="center">
 
-| Problema |
+| Repositorio del problema |
 | :------: |
 | [Problema 1](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas#%EF%B8%8F-problema-1) |
 | [Problema 2](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas#%EF%B8%8F-problema-2) |
@@ -33,7 +33,20 @@ Se trata de escribir y probar un método que, aceptando un objeto de tipo fecha 
 - No acople las clases de dominio con interfaz de usuario (p.ej. no genere salidas por pantalla en las clases de la lógica de dominio)
 
 ### **Implementación**
+Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (06/12/2025)
 
+Para realizar la implementación del problema 1, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado tres clases:
+- **Clase Fecha:**  Esta clase contiene los distintos atributos y operaciones necesarias para saber si el año introducido es bisiesto o no
+
+<img width="832" height="493" alt="image" src="https://github.com/user-attachments/assets/52ad9b23-41ec-46a4-b1ff-dacdbc158ae7" />
+
+- **Clase Consola:** Esta clase contiene el control de excepciones del programa, así como los escáneres que obtienen el año introducido
+
+<img width="1042" height="834" alt="image" src="https://github.com/user-attachments/assets/a84a05eb-2b3c-48d6-8541-56d7d546205f" />
+
+- **Clase main:** Esta es la clase principal del programa
+
+<img width="711" height="646" alt="image" src="https://github.com/user-attachments/assets/4dabdeb0-8a2a-4d2a-a848-c5224c8d1ac5" />
 
 ### **Diseño de casos de prueba**
 
