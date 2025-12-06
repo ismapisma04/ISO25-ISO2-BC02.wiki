@@ -264,4 +264,6 @@ En la reunión del dia 2 de dicembre de 2025, David Ruiz Sánchez y Jesús Márq
 
 ### 📝 Detalles de la reunión
 En la reunión del dia 6 de diciembre de 2025, se han implementados los tres problemas de la parte 2 del trabajo teórico y de prácticas, añadiéndose dichas implementaciones a la parte de la wiki correspondiente. Además, tras hablar con Jared David Tadeo Guerrero Sosa por correo sobre la realización de las iteraciones, hemos añadido el siguiente supuesto a la parte correspondiente de la wiki:
+- La fecha límite para terminar nuestro trabajo será el 19/12/2025
 
+***
