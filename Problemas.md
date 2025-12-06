@@ -36,7 +36,7 @@ Se trata de escribir y probar un método que, aceptando un objeto de tipo fecha 
 Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (06/12/2025)
 
 Para realizar la implementación del problema 1, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado tres clases:
-- **Clase Fecha:**  Esta clase contiene los distintos atributos y operaciones necesarias para saber si el año introducido es bisiesto o no
+- **Clase Fecha:**  Esta clase contiene los atributos, getters, setters y funciones necesarias para saber si el año introducido es bisiesto o no
 
 <img width="832" height="493" alt="image" src="https://github.com/user-attachments/assets/52ad9b23-41ec-46a4-b1ff-dacdbc158ae7" />
 
@@ -69,7 +69,20 @@ Se requiere diseñar un algoritmo que, a partir de los datos de viajes de un cli
 Se supone que no puede haber ambigüedades en el tipo de oferta que se le puede ofrecer a un determinado cliente. Si las encontrara, escriba las suposiciones y excepciones que considere más adecuadas.
 
 ### **Implementación**
+Realizado por: Ainhoa Sánchez Esteban e Ismael Serrano Usero (02/12/2025)
 
+Para realizar la implementación del problema 2, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado dos clases:
+- **Clase Cliente:** Esta clase contiene los atributos, getters y setters necesarios para determinar la mejor tarifa para viajar
+
+<img width="1098" height="742" alt="image" src="https://github.com/user-attachments/assets/8e4f9ba8-621a-4eb5-bcea-218309d81b61" />
+<img width="557" height="794" alt="image" src="https://github.com/user-attachments/assets/5db15442-9c30-4fa4-bcfe-b960f42433f0" />
+<img width="1056" height="129" alt="image" src="https://github.com/user-attachments/assets/8870b013-ed9e-4d1c-bd6a-17a528704951" />
+
+- **Clase determinarTarifa:** Esta clase contiene la funcion con las operaciones necesarias para determinar la mejor tarifa para viajar, y la función principal
+
+<img width="1089" height="658" alt="image" src="https://github.com/user-attachments/assets/679b0039-c030-455f-9615-08c09eadbb8c" />
+<img width="1103" height="593" alt="image" src="https://github.com/user-attachments/assets/f4ffcfcd-5aa0-4f93-b9bd-c2db71c25741" />
+<img width="1138" height="563" alt="image" src="https://github.com/user-attachments/assets/e9bdf971-1bae-4f00-9c2c-a51dd9eb23ea" />
 
 ### **Diseño de casos de prueba**
 
