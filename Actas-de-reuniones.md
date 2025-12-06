@@ -24,6 +24,8 @@
 | [17º](#17º-acta) | RAD de la iteración 8 | 25/11/2025 |
 | [18º](#18º-acta) | Comienzo de la implementación del problema 3 | 26/11/2025 |
 | [19º](#19º-acta) | Implementaciones de problemas 1, 2 y 3 | 02/12/2025 |
+| [20º](#20º-acta) | Implementacion de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto | 06/12/2025 |
+
 </div>
 
 ***
@@ -254,3 +256,12 @@ El 26 de noviembre de 2025 Jesús Márquez Duque y Carlos Salgado Rojas han come
 En la reunión del dia 2 de dicembre de 2025, David Ruiz Sánchez y Jesús Márquez Duque han continuado implementando el problema 1 y 3 respectivamente y Ainhoa Sánchez Esteban ha implementado completamente el problema 2
 
 ***
+
+## 20º Acta
+📅 **Fecha:** 06/12/2025  
+🎯 **Título:** Implementacion de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto 
+👥 **Asistencia:** Todos los integrantes
+
+### 📝 Detalles de la reunión
+En la reunión del dia 6 de diciembre de 2025, se han implementados los tres problemas de la parte 2 del trabajo teórico y de prácticas, añadiéndose dichas implementaciones a la parte de la wiki correspondiente. Además, tras hablar con Jared David Tadeo Guerrero Sosa por correo sobre la realización de las iteraciones, hemos añadido el siguiente supuesto a la parte correspondiente de la wiki:
+
