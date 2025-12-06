@@ -105,7 +105,30 @@ Una empresa de aventuras quiere que desarrollemos una aplicación que genere una
 - Si la temperatura meteorológica es mayor que 30 grados, y no llueve, la recomendación es irse a la playa o a la piscina. La piscina no puede superar el aforo permitido.
 
 ### **Implementación**
+Realizado por: Jesús Márquez Duque y Carlos Salgado Rojas (01/12/2025)
 
+Para realizar la implementación del problema 3, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado cinco clases:
+- **Clase Usuario:** Esta clase contiene los atributos, getters y setters relacionados con el usuario
+
+<img width="608" height="708" alt="image" src="https://github.com/user-attachments/assets/9a5dd3e4-80ef-42dc-a31a-f7bc3375d3a1" />
+
+- **Clase Instalaciones:**  Esta clase contiene los atributos, getters y setters relacionados con las instalaciones
+
+<img width="390" height="468" alt="image" src="https://github.com/user-attachments/assets/58dcfc56-500c-4b18-b1d4-2eb876221228" />
+
+- **Clase Clima:** Esta clase contiene los atributos, getters y setters relacionados con el clima
+
+<img width="953" height="762" alt="image" src="https://github.com/user-attachments/assets/78175815-2faf-4615-b5f6-a8a6bf17d108" />
+<img width="461" height="628" alt="image" src="https://github.com/user-attachments/assets/7b6bc0a3-4c27-43fc-a294-8b706a517f32" />
+
+- **Clase Recomendacion:** Esta clase realiza las operaciones necesarias para elegir la mejor recomendacion para el usuario
+
+<img width="1238" height="757" alt="image" src="https://github.com/user-attachments/assets/f1ec7b4f-97cb-4fa2-88da-89428cc11bef" />
+<img width="1075" height="389" alt="image" src="https://github.com/user-attachments/assets/244b40c9-4f2b-415d-a90b-63c49d405a41" />
+
+- *Clase main:** Esta es la clase principal del programa
+
+<img width="478" height="199" alt="image" src="https://github.com/user-attachments/assets/b7e0bbb5-8629-4235-ba92-22193310b062" />
 
 ### **Diseño de casos de prueba**
 
