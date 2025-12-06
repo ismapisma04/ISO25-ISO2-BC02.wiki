@@ -25,7 +25,7 @@ Los supuestos que hemos definido son los siguientes:
 - Se usará **solapamiento** entre iteraciones de elaboración y construcción.
 - Todos los trabajadores pueden trabajar en cualquier área.
 - La **línea base queda definida en la iteración 10**.
-- La fecha límite para terminar nuestro trabajo será el **19 de diciembre de 2025**.
+- La fecha límite para terminar nuestro trabajo será el **19/12/2025**.
 
 ***
 
