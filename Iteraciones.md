@@ -401,7 +401,7 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 **Servidor – Gestión de Préstamos**
 * **API_Prestamos:** Controlador REST que expone los endpoints para prestar y devolver.
 * **NucleoLogicaPrestamos:** Clase de servicio que coordina el flujo: verifica disponibilidad y llama al repositorio para persistir los cambios.
-* **RepositorioPrestamo:** Repositorio que contiene las consultas a la base de datos (guardar, buscarActivoPorEjemplar, actualizar).
+* **RepositorioPrestamo:** Repositorio que contiene las consultas a la base de datos (guardar, buscarPorEjemplar, actualizar).
 * **Prestamo:** Entidad de dominio que mapea la tabla de préstamos en la base de datos.
 <img width="777" height="749" alt="image" src="https://github.com/user-attachments/assets/19000cd9-3b21-4b68-9d66-5a7950a4af67" />
 
