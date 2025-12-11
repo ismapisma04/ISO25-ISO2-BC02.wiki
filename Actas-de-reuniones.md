@@ -23,8 +23,8 @@
 | [16º](#16º-acta) | RAD de las iteraciones 5 y 6, y comienzo de las pruebas de las iteraciones 3 y 4 | 24/11/2025 |
 | [17º](#17º-acta) | RAD de la iteración 8 | 25/11/2025 |
 | [18º](#18º-acta) | Comienzo de la implementación del problema 3 | 26/11/2025 |
-| [19º](#19º-acta) | Implementaciones de problemas 1, 2 y 3 | 02/12/2025 |
-| [20º](#20º-acta) | Implementacion de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto | 06/12/2025 |
+| [19º](#19º-acta) | Continuación de las implementaciones de problemas 1, 2 y 3, , y cambio de algunas iteraciones | 02/12/2025 |
+| [20º](#20º-acta) | Finalización de las implementaciones de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto | 06/12/2025 |
 
 </div>
 
@@ -249,17 +249,17 @@ El 26 de noviembre de 2025 Jesús Márquez Duque y Carlos Salgado Rojas han come
 
 ## 19º Acta
 📅 **Fecha:** 02/12/2025  
-🎯 **Título:** Implementaciones de problemas 1, 2 y 3  
+🎯 **Título:** Continuación de las implementaciones de problemas 1, 2 y 3, y cambio de algunas iteraciones  
 👥 **Asistencia:** Jesús Márquez Duque, David Ruíz Sánchez y Ainhoa Sánchez Esteban
 
 ### 📝 Detalles de la reunión
-En la reunión del dia 2 de dicembre de 2025, David Ruiz Sánchez y Jesús Márquez Duque han continuado implementando el problema 1 y 3 respectivamente y Ainhoa Sánchez Esteban ha implementado completamente el problema 2
+En la reunión del día 2 de dicembre de 2025, David Ruiz Sánchez y Jesús Márquez Duque han continuado implementando el problema 1 y 3 respectivamente y Ainhoa Sánchez Esteban ha implementado completamente el problema 2. Además, Jesús Márquez Duque ha cambiado, tanto en la wiki, como en el eclipse, las iteraciones 2 y 5, por las iteraciones 6 y 7 respectivamente. Esto es debido a que dichas iteraciones mapeaban casos de uso de prioridad 2
 
 ***
 
 ## 20º Acta
 📅 **Fecha:** 06/12/2025  
-🎯 **Título:** Implementacion de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto 
+🎯 **Título:** Finalización de las implementaciones de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto         
 👥 **Asistencia:** Todos los integrantes
 
 ### 📝 Detalles de la reunión
@@ -267,3 +267,4 @@ En la reunión del dia 6 de diciembre de 2025, se han implementados los tres pro
 - La fecha límite para terminar nuestro trabajo será el 19/12/2025
 
 ***
+
