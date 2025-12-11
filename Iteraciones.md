@@ -344,8 +344,8 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 6.  El bibliotecario recibe un mensaje de confirmación ("Préstamo registrado con éxito").
 
 **Flujos alternativos:**
-*Error de validación: Si el VerificadorReglas detecta un campo vacío o formato inválido, la interfaz muestra un error inmediatamente sin contactar al servidor.
-*Error del servidor: Si el servidor responde que el libro no está disponible, la interfaz muestra el mensaje de error correspondiente al usuario.
+* Error de validación: Si el VerificadorReglas detecta un campo vacío o formato inválido, la interfaz muestra un error inmediatamente sin contactar al servidor.
+* Error del servidor: Si el servidor responde que el libro no está disponible, la interfaz muestra el mensaje de error correspondiente al usuario.
 
 ---
 
@@ -365,7 +365,7 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 5.  El servidor envía una confirmación al cliente.
 
 **Flujos alternativos:**
-*Devolución: El servidor recibe el ID del ejemplar, busca el préstamo activo asociado mediante AccesoDatosPrestamo, actualiza su fecha de fin a la fecha actual y guarda los cambios.
+* Devolución: El servidor recibe el ID del ejemplar, busca el préstamo activo asociado mediante AccesoDatosPrestamo, actualiza su fecha de fin a la fecha actual y guarda los cambios.
 
 ---
 
