@@ -327,6 +327,85 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 | **CDU 2** | **Gestión de préstamos y devoluciones** | **1** |
 |:--------:|:--------------------------------------|:----:|
 
+#### 👤 Cliente
+**Requisitos funcionales del cliente:**
+* **RF1:** El bibliotecario podrá visualizar la interfaz de gestión de préstamos (UI_Prestamos).
+* **RF2:** El bibliotecario podrá introducir el ID de usuario y el ID del ejemplar para registrar un nuevo préstamo.
+* **RF3:** El bibliotecario podrá introducir el ID del ejemplar para registrar una devolución.
+* **RF4:** La interfaz validará localmente el formato de los datos (VerificadorReglas) antes de permitir el envío.
+* **RF5:** La interfaz enviará la solicitud de alta (préstamo) o cierre (devolución) al servidor mediante el servicio de cliente.
+
+**Flujo principal:**
+1.  El bibliotecario accede a la interfaz UI_Prestamos.
+2.  Introduce el idUsuario y el idEjemplar en los campos correspondientes.
+3.  Pulsa el botón "Prestar".
+4.  La interfaz delega la validación al VerificadorReglas. Si el formato es correcto, continúa.
+5.  La interfaz llama a ClienteServicioPrestamos para enviar los datos al servidor.
+6.  El bibliotecario recibe un mensaje de confirmación ("Préstamo registrado con éxito").
+
+**Flujos alternativos:**
+*Error de validación: Si el VerificadorReglas detecta un campo vacío o formato inválido, la interfaz muestra un error inmediatamente sin contactar al servidor.
+*Error del servidor: Si el servidor responde que el libro no está disponible, la interfaz muestra el mensaje de error correspondiente al usuario.
+
+---
+
+##### 🖥️ Servidor
+
+**Requisitos funcionales del servidor:**
+* **RF1:** Recibir las solicitudes HTTP de Préstamo (POST) y Devolución (PUT) a través de la API_Prestamos.
+* **RF2:** Validar las reglas de negocio en el núcleo lógico (NucleoLogicaPrestamos): verificar disponibilidad del ejemplar y estado del usuario.
+* **RF3:** Ejecutar la operación de persistencia (AccesoDatosPrestamo): guardar un nuevo préstamo o actualizar la fecha de fin de uno existente.
+* **RF4:** Devolver una respuesta HTTP de éxito (200 OK) o error (400/500) al cliente.
+
+**Flujo principal:**
+1.  El servidor recibe la petición en API_Prestamos.
+2.  La API transfiere los datos al NucleoLogicaPrestamos.
+3.  El núcleo verifica la disponibilidad llamando a AccesoDatosPrestamo.
+4.  Si está disponible, se crea la entidad Prestamo y se ordena su guardado en la base de datos.
+5.  El servidor envía una confirmación al cliente.
+
+**Flujos alternativos:**
+*Devolución: El servidor recibe el ID del ejemplar, busca el préstamo activo asociado mediante AccesoDatosPrestamo, actualiza su fecha de fin a la fecha actual y guarda los cambios.
+
+---
+
+#### 🔍 Análisis
+Se han elaborado los Diagramas de Clases de Análisis (Robustez), los cuales incluyen las siguientes clases:
+
+**Cliente:**
+* **Personal Bibliotecario (Actor):** Usuario que opera el sistema e inicia los préstamos o devoluciones.
+* **UI_Prestamos (Boundary):** Interfaz donde el bibliotecario introduce los datos y visualiza los mensajes.
+* **VerificadorReglas (Control):** Gestiona la lógica de validación local (formatos de texto) para evitar envíos erróneos.
+* **ClienteServicioPrestamos (Control):** Gestiona la comunicación de red, empaquetando los datos y enviándolos a la API del servidor.
+<img width="572" height="252" alt="image" src="https://github.com/user-attachments/assets/87c29015-bcc7-4bc1-b06c-a29a82716788" />
+
+**Servidor:**
+* **API_Prestamos (Boundary):** Punto de entrada del servidor. Recibe las peticiones del cliente y devuelve las respuestas.
+* **NucleoLogicaPrestamos (Control):** Servicio principal. Aplica las reglas de negocio (disponibilidad, cálculo de fechas).
+* **AccesoDatosPrestamo (Control):** Gestiona el acceso a la base de datos para leer y escribir registros de préstamos.
+* **Prestamo (Entity):** Representa la información del préstamo (fechas, estado, usuario y libro asociado).
+<img width="703" height="99" alt="image" src="https://github.com/user-attachments/assets/c64ee0bb-e4b1-448c-b0ca-a81af679a309" />
+
+---
+
+#### 🎨 Diseño
+A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de Préstamos y Devoluciones.
+
+**Cliente – Gestión de Préstamos**
+* **UI_Prestamos:** Clase de interfaz gráfica que captura los eventos del usuario (clicks) y orquesta la llamada a la validación y al servicio.
+* **VerificadorReglas:** Clase auxiliar que valida que los IDs de usuario y ejemplar cumplan con el formato esperado.
+* **ClienteServicioPrestamos:** Clase encargada de realizar las peticiones HTTP al endpoint del servidor utilizando objetos de transferencia.
+* **PrestamoDTO:** Objeto de Transferencia de Datos (DTO) que encapsula el idUsuario y idEjemplar para su envío por la red.
+<img width="737" height="446" alt="image" src="https://github.com/user-attachments/assets/86829706-90d5-439b-8c71-4db4cb4ad55b" />
+
+**Servidor – Gestión de Préstamos**
+* **API_Prestamos:** Controlador REST que expone los endpoints para prestar y devolver.
+* **NucleoLogicaPrestamos:** Clase de servicio que coordina el flujo: verifica disponibilidad y llama al repositorio para persistir los cambios.
+* **RepositorioPrestamo:** Repositorio que contiene las consultas a la base de datos (guardar, buscarActivoPorEjemplar, actualizar).
+* **Prestamo:** Entidad de dominio que mapea la tabla de préstamos en la base de datos.
+<img width="777" height="749" alt="image" src="https://github.com/user-attachments/assets/19000cd9-3b21-4b68-9d66-5a7950a4af67" />
+
+
 ***
 
 ## ✅ ITERACIÓN 3
