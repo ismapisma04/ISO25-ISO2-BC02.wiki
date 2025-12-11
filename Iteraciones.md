@@ -1125,47 +1125,39 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
 
 #### 👤 Cliente
 **Requisitos funcionales del cliente:**
-* **RF1:** El bibliotecario podrá visualizar una interfaz para realizar préstamos y registrar devoluciones.
-* **RF2:** El bibliotecario podrá introducir el ID de usuario y el ID del ejemplar para registrar un nuevo préstamo.
-* **RF3:** El bibliotecario podrá solicitar la renovación de un préstamo activo de un usuario (para un ejemplar específico).
-* **RF4:** El bibliotecario podrá gestionar la reserva de un ejemplar para un usuario.
-* **RF5:** La interfaz mostrará mensajes de error si se intenta prestar un libro no disponible o renovar un préstamo ya reservado.
+* **RF1:** El bibliotecario podrá visualizar la interfaz de gestión de reservas (UI_Reservas).
+* **RF2:** El bibliotecario podrá introducir el ID de usuario y el ID del ejemplar para crear una reserva.
+* **RF3:** El bibliotecario podrá cancelar una reserva existente.
+* **RF4:** La interfaz validará localmente el formato de los datos (VerificadorReservas) antes de enviarlos.
+* **RF5:** La interfaz enviará la solicitud al servidor mediante el ClienteServicioReservas.
 
 **Flujo principal:**
-1. El bibliotecario accede al módulo "Gestión de Prestamos". La interfaz muestra las opciones "Prestar", "Devolver" y "Gestionar Reservas/Renovaciones".
-2. Préstamo: El bibliotecario introduce/escanea el ID de usuario y el ID del ejemplar. Pulsa "Prestar". La interfaz envía la solicitud al servidor.
-3. Devolución: El bibliotecario introduce/escanea el ID del ejemplar. Pulsa "Devolver". La interfaz envía la solicitud al servidor.
-4. Renovación: El bibliotecario busca el préstamo. Pulsa "Renovar" y confirma.
-5. El bibliotecario recibe un mensaje de confirmación o error del servidor.
+1. El bibliotecario accede a la interfaz UI_Reservas.
+2. Introduce el idUsuario y el idEjemplar.
+3. Pulsa el botón "Reservar".
+4. La interfaz delega la validación al VerificadorReservas.
+5. Si es correcto, llama a ClienteServicioReservas para enviar el ReservaDTO al servidor.
+6. El bibliotecario recibe un mensaje de confirmación ("Reserva creada posición #1").
 
 **Flujos alternativos:**
-* Si el ejemplar a prestar no está disponible, la interfaz muestra un mensaje de error.
-* Si el ejemplar devuelto está atrasado, la interfaz informa sobre la multa pendiente.
-* Si se intenta renovar un préstamo que ya tiene una reserva en cola, la interfaz muestra un mensaje de error específico.
+* Error de validación: Si el formato de los datos es incorrecto, se muestra un error local.
+* Error de disponibilidad: Si el libro no está prestado (está disponible), el servidor rechazará la reserva (porque se debería prestar, no reservar) y se mostrará un error.
 
 ---
 
 #### 🖥️ Servidor
 **Requisitos funcionales del servidor:**
-* **RF1:** Recibir las solicitudes de préstamo, devolución, reserva y renovación desde el cliente.
-* **RF2:** Validar las reglas de negocio (ej., el usuario no tiene multas pendientes que impidan el préstamo).
-* **RF3:** Ejecutar la operación de creación o actualización correspondiente en los repositorios de préstamos y reservas.
-* **RF4:** Generar y aplicar las reglas de multas por retraso al procesar una devolución.
-* **RF5:** Devolver una respuesta de éxito o error al cliente.
+* **RF1:** Recibir las solicitudes desde el cliente.
+* **RF2:** verificar que el libro admite reservas.
+* **RF3:** Guardar la nueva reserva en la cola.
+* **RF4:** Devolver una respuesta de éxito o error al cliente.
 
 **Flujo principal:**
-1. El servidor recibe la solicitud de gestión (p.ej., "Registrar Préstamo" con el DTO).
-2. Valida las reglas de negocio (p.ej., verifica si el usuario está al día y el ejemplar existe).
-3. Procesa la operación.
-4. Préstamo: Crea un nuevo registro en el repositorio de préstamos.
-5. Devolución: Actualiza el estado del registro de préstamo a "Finalizado" y comprueba si el ejemplar estaba reservado.
-6. Genera una respuesta de éxito.
-7. Envía la respuesta al cliente.
-
-**Flujos alternativos:**
-* Si la validación de reglas falla (ej., se intenta prestar a un usuario sancionado), el servidor devuelve un mensaje de error.
-* Si ocurre un error al acceder a la base de datos, se devuelve un mensaje de error.
-* Si al registrar una devolución se detecta un retraso, se calcula la multa y se actualiza el registro del usuario.
+1. El servidor recibe la petición en API_Reservas.
+2. La API transfiere los datos al NucleoLogicaReservas.
+3. El núcleo verifica las reglas y crea la entidad Reserva.
+4. Llama a AccesoDatosReserva para guardarla en la base de datos.
+5. El servidor envía una confirmación al cliente.
 
 ---
 
@@ -1176,42 +1168,40 @@ Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **Cliente:**
-* **Personal Bibliotecario (Actor)**: Interactúa con el sistema para gestionar préstamos y reservas.
-* **UI_Prestamos (Boundary)**: Interfaz donde el bibliotecario inicia las operaciones.
-* **VerificadorReglas (Control):** Gestiona la validación de la entrada del bibliotecario (p.ej., formato de códigos) antes de enviar la solicitud.
-* **ClienteServicioPrestamos (Control):** Realiza la comunicación con el servidor, empaquetando y enviando las solicitudes de préstamo, devolución o reserva.
-<img width="543" height="235" alt="image" src="https://github.com/user-attachments/assets/b6e70330-c099-4433-a6e9-15a7dc58f66a" />
+* **Personal Bibliotecario (Actor)**: Interactúa con el sistema para gestionar las reservas.
+* **UI_Reservas (Boundary)**: Interfaz de captura de datos para reservas.
+* **VerificadorReglas (Control):** Valida localmente el formato de los datos.
+* **ClienteServicioReservas (Control):** Gestiona la comunicación con la API de reservas.
+<img width="564" height="201" alt="image" src="https://github.com/user-attachments/assets/fd6b03cd-3b2b-4e24-992d-3befd48c22c4" />
 
 **Servidor:**
-* **API_Prestamos (Boundary)**: Punto de entrada que recibe las solicitudes del cliente (p.ej., para registrar un préstamo o una devolución).
-* **NucleoLogicaPrestamos (Control)**: Procesa la solicitud, aplica las reglas de negocio (fechas, multas, reservas) y coordina el acceso a datos.
-* **AccesoDatosPrestamo (Control):** Encargado de realizar las operaciones de persistencia (CRUD) sobre los registros de préstamos activos y finalizados.
-* **Prestamo (Entity):** Representa el registro de un préstamo específico (quién tiene qué libro, fechas, estado).
-* Reserva (Entity):** Representa una solicitud de reserva de un libro o ejemplar (quién lo quiere, desde cuándo).
-<img width="720" height="272" alt="image" src="https://github.com/user-attachments/assets/1c15231c-d92d-4435-a638-7a53f3dcbd75" />
+* **API_Reservas (Boundary)**: Punto de entrada del servidor para reservas.
+* **NucleoLogicaReservas (Control)**: Servicio principal que gestiona la lógica de colas y reservas.
+* **AccesoDatosReservas (Control):** Gestiona el acceso a la base de datos de reservas.
+* **Reserva (Entity):** Representa la información de la reserva.
+<img width="696" height="110" alt="image" src="https://github.com/user-attachments/assets/cda759e8-f051-439d-8f90-96beadc68699" />
 
 ---
 
 ### 🎨 Diseño
 
-Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (24/11/2025)
-
 A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso Gestión de Reservas.
 
-**Cliente – Gestión de Prestamos**
-* **IU_Prestamos:** Muestra los campos para ID de usuario/ejemplar, captura la entrada del bibliotecario y presenta los mensajes.
-* **ClienteServicioPrestamos:** Clase encargada de empaquetar la solicitud y los datos (vía DTO) y enviarlos a la API_Prestamos del servidor.
-* **PrestamoDTO:** Clases (DTO) que representan los datos mínimos necesarios para crear un préstamo o una reserva.
-<img width="728" height="479" alt="image" src="https://github.com/user-attachments/assets/3ebf3aa9-0843-430c-a2e5-a846ddcf02ff" />
+**Cliente – Gestión de Reservas**
+* **IU_Reservas:** Interfaz gráfica para gestionar altas y bajas de reservas.
+* **VerificadorReservas:** Clase auxiliar para validar formatos.
+* **ClienteServicioReservas:** Cliente HTTP encargado de enviar los datos al servidor.
+* **ReservaDTO:** Objeto de transferencia que encapsula los datos de la reserva.
+<img width="748" height="327" alt="image" src="https://github.com/user-attachments/assets/b2eb3477-b667-4937-ac75-501055154332" />
 
 
-**Servidor – Gestión de Prestamos**
-* **API_Prestamos:** Recibe las peticiones HTTP del cliente y las traduce a llamadas al servicio principal.
-* **NucleoLogicaPrestamos:** Contiene la lógica de negocio.
-* **RepositorioPrestamos:** Accede a la base de datos para ejecutar las operaciones CUD sobre la tabla de préstamos.
-* **RepositorioReservas:** Accede a la base de datos para ejecutar operaciones sobre las reservas pendientes.
-* **Prestamo/Reserva:** Entidades de Dominio que contienen la lógica interna (ej., Prestamo::extenderPlazo()).
-<img width="776" height="752" alt="image" src="https://github.com/user-attachments/assets/55ab5717-147e-4511-85b5-34c05671de40" />
+**Servidor – Gestión de Reservas**
+* **API_Reservas:** Recibe las peticiones HTTP del cliente y las traduce a llamadas al servicio principal.
+* **NucleoLogicaReservas:** Lógica de negocio para gestionar la creación de reservas y verificación de condiciones.
+* **AccesoDatosReserva:** Repositorio para persistir las reservas en la base de datos.
+* **Reserva:** Entidad que representa una reserva en el sistema.
+<img width="753" height="541" alt="image" src="https://github.com/user-attachments/assets/f9561fd7-e106-4a9b-86be-8c95a54cf09c" />
+
 
 ***
 
