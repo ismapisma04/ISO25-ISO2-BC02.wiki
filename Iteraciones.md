@@ -815,7 +815,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 * **ServicioConfigParametros (Control):** Aplica reglas de negocio y coordina la actualización.
 * **RepositorioParametros (Entity):** Gestiona el acceso a datos de configuración.
 
-<img width="700" alt="CDU17_Analisis_Servidor" src="PON_AQUI_EL_LINK_DE_LA_IMAGEN_SERVIDOR" />
+<img width="1036" height="174" alt="image" src="https://github.com/user-attachments/assets/2df45f14-c658-42b8-b85e-02db510f551d" />
 
 ---
 
@@ -828,14 +828,14 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 * **ControlConfigParametros:** Valida los valores (rango/formato) y gestiona el envío de la solicitud de actualización al servidor.
 * **ParametrosSistemaDTO:** Objeto (DTO) con los datos de configuración que se envían al servidor o se reciben desde él.
 
-<img width="700" alt="CDU17_Diseño_Cliente" src="PON_AQUI_EL_LINK_DE_DISENO_CLIENTE" />
+<img width="1291" height="474" alt="image" src="https://github.com/user-attachments/assets/fbba963e-f541-40bd-b30a-a9a998455b1f" />
 
 **Servidor – Configuración de Parámetros**
 * **API\_ConfiguracionParametros:** Expone los endpoints para consultar/actualizar parámetros.
 * **ServicioConfigParametros:** Contiene la lógica de negocio (validaciones, consistencia y aplicación de cambios).
 * **RepositorioParametros:** Actualiza/consulta la persistencia de los parámetros del sistema.
 
-<img width="700" alt="CDU17_Diseño_Servidor" src="PON_AQUI_EL_LINK_DE_DISENO_SERVIDOR" />
+<img width="1072" height="672" alt="image" src="https://github.com/user-attachments/assets/5c0644f2-c2e0-44f7-bb6c-b35a514f41d2" />
 
 ---
 
