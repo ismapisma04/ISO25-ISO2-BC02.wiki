@@ -745,8 +745,97 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 5
 
+## ✅ ITERACIÓN 5
+Realizado por: (David Ruiz Sanchez y Manuel Porrero Sierra (18/12/2025)
+
 | **CDU 17** | **Configuración de parámetros del sistema** | **1** |
-|:--------:|:--------------------------------------|:----:|
+|:---------:|:--------------------------------------------|:----:|
+
+---
+
+### 👤 Cliente
+
+**Requisitos funcionales del cliente:**
+* **RF1:** El administrador podrá acceder a una interfaz de configuración del sistema.
+* **RF2:** El administrador podrá visualizar los parámetros actuales (p.ej., límites, tiempos, reglas del sistema).
+* **RF3:** El administrador podrá modificar parámetros del sistema mediante un formulario.
+* **RF4:** El administrador podrá guardar los cambios realizados.
+* **RF5:** El sistema mostrará confirmación de éxito o mensajes de error ante datos inválidos.
+
+**Flujo principal:**
+1. El administrador accede al módulo **"Configuración del sistema"**.
+2. La interfaz muestra los parámetros actuales.
+3. El administrador modifica uno o varios parámetros.
+4. La interfaz valida los datos (formato, rangos, campos obligatorios).
+5. La interfaz envía la solicitud de actualización al servidor.
+6. El administrador recibe un mensaje de confirmación.
+
+**Flujos alternativos:**
+* Si el administrador introduce valores inválidos (fuera de rango o formato incorrecto), la interfaz muestra un mensaje de error y no permite guardar.
+* Si ocurre un fallo de comunicación con el servidor, la interfaz muestra un error y permite reintentar.
+* Si el servidor rechaza la operación por validación, se muestra el mensaje devuelto.
+
+---
+
+### 🖥️ Servidor
+
+**Requisitos funcionales del servidor:**
+* **RF1:** Recibir solicitudes de actualización de parámetros desde el cliente.
+* **RF2:** Validar los datos recibidos (rango, consistencia, formato).
+* **RF3:** Persistir los cambios en el repositorio de configuración.
+* **RF4:** Devolver una respuesta de éxito o error al cliente.
+
+**Flujo principal:**
+1. El servidor recibe la solicitud con los parámetros actualizados.
+2. Valida los parámetros (reglas de negocio y restricciones).
+3. Actualiza los datos en el repositorio.
+4. Devuelve una respuesta de éxito.
+5. Envía la respuesta al cliente.
+
+**Flujos alternativos:**
+* Si la validación falla, devuelve un error específico (p.ej., “valor fuera de rango”).
+* Si ocurre un error al acceder a la base de datos, devuelve un error genérico.
+* Si la operación no puede completarse, devuelve un error de sistema.
+
+---
+
+### 🔍 Análisis
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+**Cliente:**
+* **AdministradorSistema (Actor):** Interactúa con el sistema para configurar parámetros.
+* **UI\_ConfiguracionParametros (Boundary):** Interfaz donde se visualizan y modifican los parámetros.
+* **ControlConfigParametros (Control):** Gestiona la validación de entrada y el envío de la solicitud.
+* **ParametrosSistema (Entity):** Representa los parámetros del sistema que se consultan y actualizan.
+![Diagrama de analisis cliente](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/29d24ef71e20c374ebb710de71e28f8ef9b6119a/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/image.png)
+
+**Servidor:**
+* **API\_ConfiguracionParametros (Boundary):** Recibe la solicitud del cliente (p.ej., PUT/POST).
+* **ServicioConfigParametros (Control):** Aplica reglas de negocio y coordina la actualización.
+* **RepositorioParametros (Entity):** Gestiona el acceso a datos de configuración.
+
+<img width="700" alt="CDU17_Analisis_Servidor" src="PON_AQUI_EL_LINK_DE_LA_IMAGEN_SERVIDOR" />
+
+---
+
+### 🎨 Diseño
+
+A continuación se presentan las descripciones para los Diagramas de Clase de Diseño correspondientes al caso de uso **Configuración de parámetros del sistema**.
+
+**Cliente – Configuración de Parámetros**
+* **UI\_ConfiguracionParametros:** Muestra los parámetros actuales, permite editarlos y presenta mensajes de confirmación o error.
+* **ControlConfigParametros:** Valida los valores (rango/formato) y gestiona el envío de la solicitud de actualización al servidor.
+* **ParametrosSistemaDTO:** Objeto (DTO) con los datos de configuración que se envían al servidor o se reciben desde él.
+
+<img width="700" alt="CDU17_Diseño_Cliente" src="PON_AQUI_EL_LINK_DE_DISENO_CLIENTE" />
+
+**Servidor – Configuración de Parámetros**
+* **API\_ConfiguracionParametros:** Expone los endpoints para consultar/actualizar parámetros.
+* **ServicioConfigParametros:** Contiene la lógica de negocio (validaciones, consistencia y aplicación de cambios).
+* **RepositorioParametros:** Actualiza/consulta la persistencia de los parámetros del sistema.
+
+<img width="700" alt="CDU17_Diseño_Servidor" src="PON_AQUI_EL_LINK_DE_DISENO_SERVIDOR" />
 
 ---
 
