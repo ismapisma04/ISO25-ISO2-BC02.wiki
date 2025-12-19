@@ -3050,3 +3050,12 @@ Analizamos la siguiente decisión: SI (Temp > 15) Y (Temp < 25) Y (Humedad < 60)
 Observamos que la combinatoria total (960 casos) es imposible de comprobar manualmente. Con la técnica Pairwise podemos reducir este número a menos de 20 casos, llegando así a una predicción del resultado con una alta probabilidad de detección de errores.
 Sin embargo, para sistemas críticos Pairwise no basta. Al realizar un análisis MC/DC se ha podido comprobar que bien son necesarios ciertos casos concretos (como el caso de 'Nublado' aislado) para poder probar si la lógica de negocio tiene redundancias o condiciones muertas.
 Con respecto a la implementación como se usa < y > en vez de <= y >=, complica el testing ya que se deben crear casos de prueba de 'Valores Límite' para detectar los huecos funcionales donde el programa no devuelve ninguna recomendación
+
+### Pruebas de cobertura
+
+Realizado por: Ismael Serrano Usero y Ainhoa Sánchez Esteban
+
+<img width="880" height="513" alt="image" src="https://github.com/user-attachments/assets/49b79dbd-2ddb-4588-ad1b-9ab550a410e0" />
+<img width="565" height="482" alt="image" src="https://github.com/user-attachments/assets/64453b42-750b-4450-a89a-e0349027f97a" />
+<img width="1002" height="484" alt="image" src="https://github.com/user-attachments/assets/fa90e6d9-8719-4933-a947-fe48d39cec60" />
+<img width="1132" height="509" alt="image" src="https://github.com/user-attachments/assets/1faf9a5a-39aa-4d6e-9d0f-ad0ce82e046e" />
