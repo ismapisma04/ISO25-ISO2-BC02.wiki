@@ -32,7 +32,7 @@ Se trata de escribir y probar un método que, aceptando un objeto de tipo fecha 
 - Utilice excepciones en aquellos puntos del programa donde sea necesario controlar el flujo del programa.
 - No acople las clases de dominio con interfaz de usuario (p.ej. no genere salidas por pantalla en las clases de la lógica de dominio)
 
-### **Implementación**
+### **Implementación del pseudocódigo**
 Realizado por: David Ruiz Sánchez y Manuel Porrero Sierra (06/12/2025)
 
 Para realizar la implementación del problema 1, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado tres clases:
@@ -68,7 +68,7 @@ Se requiere diseñar un algoritmo que, a partir de los datos de viajes de un cli
 
 Se supone que no puede haber ambigüedades en el tipo de oferta que se le puede ofrecer a un determinado cliente. Si las encontrara, escriba las suposiciones y excepciones que considere más adecuadas.
 
-### **Implementación**
+### **Implementación del pseudocódigo**
 Realizado por: Ainhoa Sánchez Esteban e Ismael Serrano Usero (02/12/2025)
 
 Para realizar la implementación del problema 2, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado dos clases:
@@ -80,11 +80,22 @@ Para realizar la implementación del problema 2, se ha usado Eclipse para realiz
 
 - **Clase determinarTarifa:** Esta clase contiene la funcion con las operaciones necesarias para determinar la mejor tarifa para viajar, y la función principal
 
-<img width="1089" height="658" alt="image" src="https://github.com/user-attachments/assets/679b0039-c030-455f-9615-08c09eadbb8c" />
-<img width="1103" height="593" alt="image" src="https://github.com/user-attachments/assets/f4ffcfcd-5aa0-4f93-b9bd-c2db71c25741" />
+<img width="876" height="673" alt="image" src="https://github.com/user-attachments/assets/3ca9dd03-e63f-4c0b-9186-3b97dafb5b33" />
+<img width="886" height="218" alt="image" src="https://github.com/user-attachments/assets/2f51691e-510f-44e3-8e23-9285bef7e19e" />
 <img width="1138" height="563" alt="image" src="https://github.com/user-attachments/assets/e9bdf971-1bae-4f00-9c2c-a51dd9eb23ea" />
 
 ### **Diseño de casos de prueba**
+
+#### > Unidades de prueba
+
+* Clase principal: determinarTarifa
+* Método a probar: asignarTarifa
+* Clases objeto:
+                  * Cliente.java
+
+#### > Variables a tener en cuenta
+
+
 
 
 ### **Implementación de las pruebas**
@@ -104,7 +115,7 @@ Una empresa de aventuras quiere que desarrollemos una aplicación que genere una
 - Si la temperatura meteorológica está entre 25 y 35 grados, y no llueve, la recomendación es realizar las actividades culturales, o gastronómicas, respetando los aforos correspondientes).
 - Si la temperatura meteorológica es mayor que 30 grados, y no llueve, la recomendación es irse a la playa o a la piscina. La piscina no puede superar el aforo permitido.
 
-### **Implementación**
+### **Implementación del pseudocódigo**
 Realizado por: Jesús Márquez Duque y Carlos Salgado Rojas (01/12/2025)
 
 Para realizar la implementación del problema 3, se ha usado Eclipse para realizar el código del programa en Java. Para ello, se han creado cinco clases:
