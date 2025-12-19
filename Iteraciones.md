@@ -16,20 +16,6 @@
 | [Iteración 6](#-iteración-6) |
 | [Iteración 7](#-iteración-7) |
 | [Iteración 8](#-iteración-8) |
-| [Iteración 9](#-iteración-9) |
-| [Iteración 10](#-iteración-10) |
-| [Iteración 11](#-iteración-11) |
-| [Iteración 12](#-iteración-12) |
-| [Iteración 13](#-iteración-13) |
-| [Iteración 14](#-iteración-14) |
-| [Iteración 15](#-iteración-15) |
-| [Iteración 16](#-iteración-16) |
-| [Iteración 17](#-iteración-17) |
-| [Iteración 18](#-iteración-18) |
-| [Iteración 19](#-iteración-19) |
-| [Iteración 20](#-iteración-20) |
-| [Iteración 21](#-iteración-21) |
-| [Iteración 22](#-iteración-22) |
 
 </div>
 
@@ -745,7 +731,6 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 
 ## ✅ ITERACIÓN 5
 
-## ✅ ITERACIÓN 5
 Realizado por: (David Ruiz Sanchez y Manuel Porrero Sierra (18/12/2025)
 
 | **CDU 17** | **Configuración de parámetros del sistema** | **1** |
@@ -837,7 +822,6 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 
 <img width="1072" height="672" alt="image" src="https://github.com/user-attachments/assets/5c0644f2-c2e0-44f7-bb6c-b35a514f41d2" />
 
----
 
 
 
@@ -1293,87 +1277,6 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 
 
 ***
-
-## ✅ ITERACIÓN 9
-
-
-
-***
-
-## ✅ ITERACIÓN 10
-
-
-
-***
-
-
-## ✅ ITERACIÓN 11
-
-
-
-***
-
-## ✅ ITERACIÓN 12
-
-
-
-***
-
-## ✅ ITERACIÓN 13
-
-
-
-***
-
-## ✅ ITERACIÓN 14
-
-
-
-***
-
-## ✅ ITERACIÓN 15
-
-
-
-***
-
-## ✅ ITERACIÓN 16
-
-
-
-***
-
-## ✅ ITERACIÓN 17
-
-
-
-***
-
-## ✅ ITERACIÓN 18
-
-
-
-***
-
-## ✅ ITERACIÓN 19
-
-
-
-***
-
-## ✅ ITERACIÓN 20
-
-
-
-***
-
-## ✅ ITERACIÓN 21
-
-
-
-***
-
-## ✅ ITERACIÓN 22
 
 
 
