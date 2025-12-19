@@ -147,8 +147,6 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 
 ***
 
-***
-
 ## ✅ ITERACIÓN 1
 
 
