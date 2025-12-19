@@ -1285,14 +1285,14 @@ Para la implementacion de la iteración 6, hemos creado en eclipse un proyecto m
 
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
-| Reserva | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dominio/MaterialBibliografico.java) |
-| ReservaDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dao/MaterialDAO.java) |
-| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/persistencia/DBBroker.java) |
-| GestionReservasException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/GestionMaterialException.java) |
-| ServicioGestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionMaterial.java) |
-| VentanaGestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/presentacion/VentanaGestionMaterial.java) |
-| API_GestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionMaterial.java)|
-| Principal | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
+| Reserva | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Dominio/Reserva.java) |
+| ReservaDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/DAO/ReservaDAO.java) |
+| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Persistencia/DBBroker.java) |
+| GestionReservasException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Servicio/GestionReservasException.java) |
+| ServicioGestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Servicio/ServicioGestionReservas.java) |
+| VentanaGestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Presentacion/VentanaGestionReservas.java) |
+| API_GestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/API/APIGestionReservas.java)|
+| Principal | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Aplicacion/Principal.java)|
 
 ***
 
