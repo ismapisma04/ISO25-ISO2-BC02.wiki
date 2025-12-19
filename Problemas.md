@@ -50,6 +50,7 @@ Para realizar la implementación del problema 1, se ha usado Eclipse para realiz
 
 ### **Diseño de casos de prueba**
 
+Realizado por: Ismael Serrano Usero y Ainhoa Sánchez Esteban
 
 ### **Implementación de las pruebas**
 
