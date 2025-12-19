@@ -21,7 +21,7 @@ El equipo de desarrollo software de este trabajo ha determinado que es un trabaj
                         
 **Ismael Serrano Usero:** En mi opinión pienso que esta asignatura te ayuda a la hora de tener un equipo de trabajo y a organizarse a la hora de llegar a un entorno laboral y ya no laboral sino que te ayuda a crecer y tener una visión más organizada y realista de lo que es trabajar con personas, y al igual que mi compañera Ainhoa opino que el trabajo es algo largo para el tiempo que disponemos. Mi opinión sobre la nota del trabajo es de un 7.5
                          
-**Carlos Salgado Rojas:**     
+**Carlos Salgado Rojas:** Como opinion personal creo que el trabajo te ayuda a entender conocimientos basicos de la asignatura pero debido al poco tiempo que hay para hacerlo y lo extenso que es no te deja disfrutar bien de hacerlo. Tambien el enunciado puede llegar a ser confuso en algunas ocasiones. Salvando esas pequeñas cosas me parece que el trabajo tiene una idea muy buena y esta bien planteado. Para mi la nota es un 7.
                        
 **Manuel Porrero Sierra:** En mi opinión creo que la asignatura enseña bien como trabajar en equipo, como repartirse el trabajo y como administrar los tiempos a la hora de desarrollar un proyecto. También creo que el trabajo es un poco largo y hay partes del enunciado que pueden resultar confusas. Para mi, la nota ideal es 7     
                 
