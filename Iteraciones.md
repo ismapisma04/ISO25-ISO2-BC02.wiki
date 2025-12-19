@@ -1294,6 +1294,41 @@ Para la implementacion de la iteración 6, hemos creado en eclipse un proyecto m
 | API_GestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/API/APIGestionReservas.java)|
 | Principal | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it8/src/main/java/Aplicacion/Principal.java)|
 
+#### Clase DBBrocker
+
+<img width="927" height="662" alt="image" src="https://github.com/user-attachments/assets/b2c2d662-81e9-4932-86c7-b46de3168d6b" />
+<img width="850" height="823" alt="image" src="https://github.com/user-attachments/assets/3c2f511a-e380-4aa3-9ff9-8bdf47929376" />
+
+#### Clase Reserva
+
+<img width="526" height="821" alt="image" src="https://github.com/user-attachments/assets/72461c89-7c59-4f5c-ae15-4443c9f37565" />
+<img width="1328" height="310" alt="image" src="https://github.com/user-attachments/assets/6cd79cb1-9482-4cf5-b5cb-5bd6e66320ab" />
+
+#### Clase ReservaDAO
+
+<img width="936" height="783" alt="image" src="https://github.com/user-attachments/assets/e923521c-3f47-47a3-b7d1-904b2eb0ca76" />
+
+#### Clase GestionReservasException
+
+<img width="508" height="147" alt="image" src="https://github.com/user-attachments/assets/0ce1797e-6639-4c4b-a8d0-6598f7868bde" />
+
+#### Clase ServicioGestionReservas
+
+<img width="985" height="621" alt="image" src="https://github.com/user-attachments/assets/44bf80d7-620e-4762-b6e2-b1aeea1d4db2" />
+<img width="798" height="463" alt="image" src="https://github.com/user-attachments/assets/0638ec40-f4e5-4369-9a32-ee3d629ac5b7" />
+
+#### Clase VentanaGestionReservas
+
+<img width="1098" height="572" alt="image" src="https://github.com/user-attachments/assets/0ce4c925-a321-4a28-bcb0-94f7a9642053" />
+
+#### Clase API_VentanaReservas
+
+<img width="777" height="594" alt="image" src="https://github.com/user-attachments/assets/b7943eba-023f-4bcf-8ae3-26f6ceecae9e" />
+
+#### Clase Principal
+
+<img width="886" height="367" alt="image" src="https://github.com/user-attachments/assets/7d661a70-fd36-4b28-936c-b41c1539e7f6" />
+
 ***
 
 
