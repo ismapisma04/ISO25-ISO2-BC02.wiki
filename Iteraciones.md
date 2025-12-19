@@ -984,7 +984,7 @@ Realizado por: Jesús Márquez Duque (19/11/2025)
 Para la implementacion de la iteración 6, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
 - **Persistencia:** Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
 - **Dominio:** Esta carpeta guarda los atributos, getters, setters y toStrings de los objectos de la iteración que, en este caso, corresponde con la clase del diseño RecursosElectronicos. También esta la clase de la iteracion 3 UsuarioBiblioteca
-- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta iteración estarán la clases RecursosElectronicosDAO y UsuarioDAO
+- **DAO:** Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En esta carpeta estarán la clases RecursosElectronicosDAO y UsuarioDAO
 - **Servicio:** Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionAccesoRecursosException, GestionUsuariosExcepction, ServicioAccesoRecursos y ServicioGestionUsuarios
 - **Presentacion:** Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaAccesoRecursos
 - **API:** Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_AccesoRecurosos
@@ -1269,6 +1269,32 @@ A continuación se presentan las descripciones para los Diagramas de Clase de Di
 * **Reserva:** Entidad que representa una reserva en el sistema.
 <img width="753" height="541" alt="image" src="https://github.com/user-attachments/assets/f9561fd7-e106-4a9b-86be-8c95a54cf09c" />
 
+### 👨‍💻 Implementacion
+
+Realizado por: Jesús Márquez Duque
+
+Para la implementacion de la iteración 6, hemos creado en eclipse un proyecto maven, en el que cada clase java ha sido guardada en las siguientes carpetas:
+
+* Persistencia: Esta carpeta guarda el código que conecta eclipse con la base de datos MySQL, a la que hemos llamado DBBroker
+* Dominio: Esta carpeta guarda los atributos, getters, setters y toStrings de los objectos de la iteración que, en este caso, corresponde con la clase del diseño Reserva.
+* DAO: Esta carpeta guarda las funciones del objeto que interactúan con la base de datos, como son los métodos CRUD. En este package estarán la clases ReservaDAO
+* Servicio: Esta carpeta guarda las excepciones personalizadas de los objetos de la iteración, y realiza las llamadas a la clase DAO con el control de excepciones personalizadas. En esta carpeta estarán los archivos GestionReservasException, ServicioGestionReservas
+* Presentacion: Esta carpeta guarda todo lo que esté relacionado con la iteración implementada, como son los métodos que hay en el diseño. Es la interfaz de la iteracion. En esta carpeta estará el archivo VentanaGestionReservas
+* API: Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_GestionReservas
+* Principal: Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
+
+Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 8](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It6.vpp)
+
+| **Clase** | **Archivo** | 
+| :---: | :-----: |
+| Reserva | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dominio/MaterialBibliografico.java) |
+| ReservaDAO | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dao/MaterialDAO.java) |
+| DBBroker | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/persistencia/DBBroker.java) |
+| GestionReservasException | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/GestionMaterialException.java) |
+| ServicioGestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/servicio/ServicioGestionMaterial.java) |
+| VentanaGestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/presentacion/VentanaGestionMaterial.java) |
+| API_GestionReservas | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/api/API_GestionMaterial.java)|
+| Principal | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/aplicacion/MainBiblioteca.java)|
 
 ***
 
