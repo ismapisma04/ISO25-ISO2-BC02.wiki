@@ -298,4 +298,151 @@ El código usa < y >. Esto genera casos de prueba críticos.
                 * true (Aforo superado -> Error).                                                         
                 * false (Aforo libre -> Disponible).                           
 
+#### > CÁLCULO MÁXIMO DE COMBINATORIA
 
+Si intentamos probar todas las combinaciones posibles de las clases de equivalencia:
+* Salud: 2 estados (Apto, No Apto).
+* Estado Físico: 2 estados (Apto, No Apto).
+* Temperatura: 5 rangos principales (<0, 0-15, 15-25, 25-35, >35).
+* Humedad: 3 rangos (<15, 15-60, >60).
+* Precipitación Agua: 2 estados.
+* Precipitación Nieve: 2 estados.
+* Nublado: 2 estados.
+* Aforo: 2 estados.
+Obtendremos un total de: 2*2*5*3*2*2*2*2 = 960 casos de prueba.
+Hay combinaciones redundantes debido a la condición de "Salud" que bloquea todo al principio.
+
+#### > CASOS DE PRUEBA EACH USE
+
+
+ID | Salud (Sintomas / Facul.) | Temp. | Humedad | Precip.   (Agua / Nieve) | Nublado | Aforo | Objetivo de Cobertura (Valores   nuevos cubiertos)
+-- | -- | -- | -- | -- | -- | -- | --
+CP01 | SI / NO | -5 | 10 | SI / SI | SI | LLENO | Cubre: Enfermo, No Facultades, T<0, H<15,   Lluvia, Nieve, Nublado, Aforo Lleno.
+CP02 | NO / SI | 10 | 40 | NO / NO | NO | LIBRE | Cubre: Sano, Facultades OK, T(0-15), H(15-60), Sin   Precip., Despejado, Aforo Libre.
+CP03 | NO / SI | 20 | 80 | NO / NO | NO | LIBRE | Cubre: T(15-25), H>60.
+CP04 | NO / SI | 30 | 40 | NO / NO | NO | LIBRE | Cubre: T(25-35).
+CP05 | NO / SI | 40 | 10 | NO / NO | NO | LIBRE | Cubre: T>35.
+
+
+#### > PAIRWISE
+
+Para este punto, se usa la herramienta PICT
+
+ID | Síntomas | Facultades | Temperatura | Humedad | PrecAgua | PrecNieve | Nublado
+-- | -- | -- | -- | -- | -- | -- | --
+CP01 | FALSE | TRUE | RANGO_15_25 | MEDIA | FALSE | FALSE | TRUE
+CP02 | TRUE | FALSE | RANGO_25_35 | MEDIA | TRUE | TRUE | FALSE
+CP03 | TRUE | TRUE | RANGO_15_25 | ALTA | TRUE | TRUE | TRUE
+CP04 | FALSE | FALSE | BAJO_CERO | MEDIA | TRUE | FALSE | FALSE
+CP05 | TRUE | FALSE | MAS_35 | BAJA | FALSE | FALSE | FALSE
+CP06 | FALSE | TRUE | BAJO_CERO | BAJA | FALSE | TRUE | TRUE
+CP07 | FALSE | TRUE | MAS_35 | MEDIA | TRUE | TRUE | TRUE
+CP08 | FALSE | FALSE | MAS_35 | ALTA | FALSE | FALSE | FALSE
+CP09 | FALSE | TRUE | RANGO_25_35 | ALTA | FALSE | FALSE | TRUE
+CP10 | FALSE | TRUE | RANGO_0_15 | MEDIA | FALSE | FALSE | FALSE
+CP11 | TRUE | FALSE | RANGO_25_35 | BAJA | TRUE | FALSE | TRUE
+CP12 | TRUE | FALSE | RANGO_0_15 | ALTA | TRUE | TRUE | TRUE
+CP13 | TRUE | TRUE | BAJO_CERO | ALTA | FALSE | FALSE | FALSE
+CP14 | TRUE | FALSE | RANGO_15_25 | BAJA | TRUE | TRUE | FALSE
+CP15 | FALSE | FALSE | RANGO_0_15 | BAJA | TRUE | TRUE | TRUE
+
+#### > COBERTURA DE DECISIONES
+
+Debemos asegurar que cada decisión (IF) evalúe a TRUE y FALSE al menos una vez.
+Bloque 1: Validación de Salud
+Necesitamos que el sistema rechace usuarios enfermos inmediatamente.
+•	Caso de Prueba CD-01 (Usuario Enfermo)
+o	Entrada: Usuario con síntomas = TRUE.
+o	Resultado esperado: "No hagas ninguna actividad".
+o	Objetivo: Cubrir la rama VERDADERA del primer if.
+Bloque 2: Quedarse en Casa
+Si la temperatura es bajo cero, humedad menor al 15%, pero con precipitaciones.
+•	Caso de Prueba CD-02(Mal tiempo)
+o	Entrada: Usuario sano. Clima con Temp = -5, Humedad = 10, Nieve = TRUE.
+o	Resultado esperado: "Quédate en casa".
+o	Objetivo: Cubrir la rama VERDADERA del segundo if (y la FALSA del primero).
+Bloque 3: Esquí (Con Aforo y Sin Aforo)
+Si la temperatura es bajo cero, humedad menor al 15%, pero no hay precipitaciones, entramos en la lógica de esquí. Aquí hay un if/else anidado para el aforo, así que necesitamos dos pruebas.
+•	Caso de Prueba CD-03 (Esquí Aceptado)
+o	Entrada: Temp = -5, Humedad = 10, Precipitaciones = NINGUNA, Aforo = FALSE (Hay sitio).
+o	Resultado esperado: "Puedes ir a esquiar".
+o	Objetivo: Cubrir la rama de aceptación del esquí.
+•	Caso de Prueba CD-04 (Esquí Rechazado)
+o	Entrada: Temp = -5, Humedad = 10, Precipitaciones = NINGUNA, Aforo = TRUE (Lleno).
+o	Resultado esperado: "No puedes ir a esquiar. El aforo se ha superado".
+o	Objetivo: Cubrir la rama de rechazo por aforo (el else interno).
+Bloque 4: Senderismo (Con Aforo y Sin Aforo)
+Rango de temperatura entre 0 y 15 grados y sin precipitaciones.
+•	Caso de Prueba CD-05 (Senderismo Aceptado)
+o	Entrada: Temp = 10, Precipitaciones = NINGUNA, Aforo = FALSE (Hay sitio).
+o	Resultado esperado: "Puedes hacer senderismo o escalada".
+o	Objetivo: Cubrir la rama de aceptación de senderismo.
+•	Caso de Prueba CD-06 (Senderismo Rechazado)
+o	Entrada: Temp = 10, Precipitaciones = NINGUNA, Aforo = TRUE (Lleno).
+o	Resultado esperado: "No puedes hacer senderismo.".
+o	Objetivo: Cubrir la rama de rechazo por aforo.
+Bloque 5: Catálogo General
+Rango de temperatura entre 15 y 25 grados, humedad inferior al 60%, sin nubes.
+•	Caso de Prueba CD-07 (Buen Tiempo)
+o	Entrada: Temp = 20, Humedad = 40, Nublado = FALSE, Precipitaciones = NINGUNA.
+o	Resultado esperado: "Puedes hacer cualquier actividad del catálogo.".
+o	Objetivo: Cubrir la rama VERDADERA del bloque de catálogo.
+Bloque 6: Cultural / Gastronómico
+Rango de temperatura entre 25 y 35 grados y no llueve.
+•	Caso de Prueba CD-08 (Cultural Aceptado)
+o	Entrada: Temp = 30, Precipitaciones = NINGUNA, Aforo = FALSE.
+o	Resultado esperado: "Puedes hacer cualquier actividad cultural o gastronómica".
+o	Objetivo: Cubrir la rama de aceptación cultural.
+•	Caso de Prueba CD-09 (Cultural Rechazado)
+o	Entrada: Temp = 30, Precipitaciones = NINGUNA, Aforo = TRUE.
+o	Resultado esperado: "No puedes hacer cualquier actividad cultural".
+o	Objetivo: Cubrir la rama de rechazo por aforo.
+Bloque 7: Playa / Piscina
+Temperaturas mayores a 30 grados (aquí probamos con 40 para no caer en el bloque anterior).
+•	Caso de Prueba CD-10 (Playa y Piscina Aceptadas)
+o	Entrada: Temp = 40, Precipitaciones = NINGUNA, Aforo = FALSE.
+o	Resultado esperado: "Puedes ir a la playa o a la piscina".
+o	Objetivo: Cubrir la rama de aceptación de playa.
+•	Caso de Prueba CD-11 (Piscina Rechazada)
+o	Entrada: Temp = 40, Precipitaciones = NINGUNA, Aforo = TRUE.
+o	Resultado esperado: "Puedes ir a la playa, pero no a la piscina.".
+o	Objetivo: Cubrir la rama de rechazo por aforo.
+Bloque 8: Camino sin salida (Defecto del código)
+Probamos un valor que haga que todos los if sean FALSOS.
+•	Caso de Prueba CD-12 (Error)
+o	Entrada: Temp = 15 (Valor frontera exacto).
+o	Resultado esperado: Cadena vacía "".
+o	Objetivo: Cubrir el camino donde ninguna condición se cumple.
+
+#### > Cobertura MC/DC
+
+Analizamos la siguiente decisión: SI (Temp > 15) Y (Temp < 25) Y (Humedad < 60) Y (No Lluvia) Y (No Nublado).
+1. Caso Base (Todo Verdadero)
+•	Entrada: Temp = 20, Humedad = 40, Lluvia = NO, Nublado = NO.
+•	Explicación: Todas las condiciones se cumplen. El código entra en el if.
+2. Prueba para "Temperatura > 15"
+•	Entrada: Temp = 10 (Bajamos de 15), Humedad = 40, Lluvia = NO, Nublado = NO.
+•	Resultado: No entra en el if.
+•	Conclusión: Demuestra que la condición Temp > 15 es necesaria. Si la quitáramos, este caso erróneo entraría.
+3. Prueba para "Temperatura < 25"
+•	Entrada: Temp = 30 (Subimos de 25), Humedad = 40, Lluvia = NO, Nublado = NO.
+•	Resultado: No entra en el if.
+•	Conclusión: Demuestra que el límite superior Temp < 25 funciona independientemente.
+4. Prueba para "Humedad < 60"
+•	Entrada: Temp = 20, Humedad = 80 (Subimos la humedad), Lluvia = NO, Nublado = NO.
+•	Resultado: No entra en el if.
+•	Conclusión: Demuestra que la restricción de humedad es la que impide la recomendación en este caso, aunque la temperatura sea perfecta.
+5. Prueba para "No Lluvia"
+•	Entrada: Temp = 20, Humedad = 40, Lluvia = SI (Llueve), Nublado = NO.
+•	Resultado: No entra en el if.
+•	Conclusión: Demuestra que la lluvia bloquea la actividad por sí sola.
+6. Prueba para "No Nublado"
+•	Entrada: Temp = 20, Humedad = 40, Lluvia = NO, Nublado = SI (Está nublado).
+•	Resultado: No entra en el if.
+•	Conclusión: Demuestra que el cielo nublado bloquea la actividad, aunque no llueva y haga buena temperatura.
+
+#### > COMENTARIO DE RESULTADOS
+
+Observamos que la combinatoria total (960 casos) es imposible de comprobar manualmente. Con la técnica Pairwise podemos reducir este número a menos de 20 casos, llegando así a una predicción del resultado con una alta probabilidad de detección de errores.
+Sin embargo, para sistemas críticos Pairwise no basta. Al realizar un análisis MC/DC se ha podido comprobar que bien son necesarios ciertos casos concretos (como el caso de 'Nublado' aislado) para poder probar si la lógica de negocio tiene redundancias o condiciones muertas.
+Con respecto a la implementación como se usa < y > en vez de <= y >=, complica el testing ya que se deben crear casos de prueba de 'Valores Límite' para detectar los huecos funcionales donde el programa no devuelve ninguna recomendación
