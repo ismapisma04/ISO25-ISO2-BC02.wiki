@@ -1283,8 +1283,6 @@ Para la implementacion de la iteración 6, hemos creado en eclipse un proyecto m
 * API: Esta carpeta guarda el código que llama a todas aquellas funciones implementada en la iteración, tanto en la capa de presentacion, como en la capa de servicios. Esta clase será la que se comunicará con la clase principal. En esta carpeya estarán los archivos API_GestionReservas
 * Principal: Esta carpeta contiene la clase principal, que es la que ejecutará todo el código de la iteración, y la que se comunica con la API
 
-Todo el código que se mostrará y se adjuntará a continuación corresponderá a una clase de los diagramas de diseño del archivo [Iteracion 8](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Diagramas%20de%20an%C3%A1lisis%20y%20dise%C3%B1o/It6.vpp)
-
 | **Clase** | **Archivo** | 
 | :---: | :-----: |
 | Reserva | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/it4/src/main/java/es/uclm/iso2/biblioteca/dominio/MaterialBibliografico.java) |
