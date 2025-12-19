@@ -235,6 +235,67 @@ Para realizar la implementación del problema 3, se ha usado Eclipse para realiz
 
 ### **Diseño de casos de prueba**
 
+Realizado por: Manuel Porrero Sierra y David Ruiz Sánchez
 
 ### **Implementación de las pruebas**
+
+#### > UNIDADES DE PRUEBA
+
+* Clase Principal: Recomendacion
+* Método a probar: getRecomendacion
+* Clases objeto:
+      * Instalaciones.java
+      * Usuario.java
+      * Clima.java
+
+#### > VARIABLES A TENER EN CUENTA
+
+* **usuario.isSintomas() (Booleano):** Indica si el usuario presenta síntomas de enfermedad.
+* **usuario.isPlenas_facultades() (Booleano):** Indica si el usuario está en buen estado físico.
+* **clima.getTemperatura() (Número Entero):** Temperatura actual.
+* **clima.getHumedad() (Número Entero):** Porcentaje de humedad relativa.
+* **clima.isPrec_agua() (Booleano):** Indica si hay precipitación de lluvia.
+* **clima.isPrec_nieve() (Booleano):** Indica si hay precipitación de nieve.
+* **clima.isNublado() (Booleano):** Indica si el cielo está nublado.
+* **instalaciones.isAforo() (Booleano):** Indica si el aforo está superado (true = lleno, false = hay sitio).
+
+#### > VALORES DE PRUEBA
+
+* **Variable: clima.getTemperatura()**
+El código usa < y >. Esto genera casos de prueba críticos.
+        * **Clases de Equivalencia (CE):**
+        	* T < 0 (Invierno/Esquí)
+           	* 0 < T < 15 (Senderismo)
+                * 15 < T < 25 (Catálogo general)
+                * 25 < T < 35 (Cultural - Este rango oculta al de playa entre los valores 30 y 35)
+                * T > 30 (Playa - Solo accesible si T >= 35 debido al condicional anterior)
+        * **Valores Límite (VL):**
+                * Para 0: -1, 0, 1 (El valor 0 provocará error).
+                * Para 15: 14, 15, 16 (El valor 15 provocará error).
+                * Para 25: 24, 25, 26 (El valor 25 provocará error).
+                * Para 30 y 35: 30, 31, 34, 35, 36.
+        * **Conjetura de Errores:**
+                *Los valores que no entran dentro de ningún rango (0, 15, 25) devolverán "" (cadena vacía).
+* **Variable: clima.getHumedad()**
+        * **Clases de Equivalencia (CE):**
+                * H < 15 (Condición para esquí/casa).
+        	* H < 60 (Condición para catálogo general).
+	        * 15 <= H <= 60 (Valores que no activan ninguna condición).
+        * **Valores Límite (VL):**
+                * Para 15: 14,15,16
+                * Para 60: 59,60,61
+* **Variables Booleanas de Clima (isPrec_agua, isPrec_nieve, isNublado)**
+        * **Clases de Equivalencia (CE):**
+                * true, false (Para cada una de las variables).
+        * **Conjetura de Errores (Err):**
+                * Lluvia y Nieve a la vez: isPrec_agua()=true AND isPrec_nieve()=true.
+* **Variables Booleanas de Usuario (isSintomas, isPlenas_facultades)**
+        * **Clases de Equivalencia (CE):**
+                * CE1 (Enfermo): isSintomas()=true OR isPlenas_facultades()=false.
+                * CE2 (Sano): isSintomas()=false AND isPlenas_facultades()=true.
+* **Variable: instalaciones.isAforo()**
+        * **Clases de Equivalencia (CE):**
+                * true (Aforo superado -> Error).
+                * false (Aforo libre -> Disponible).
+
 
