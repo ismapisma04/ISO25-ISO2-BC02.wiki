@@ -54,7 +54,7 @@
 | 4. [Gestión de calidad](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Gesti%C3%B3n-de-calidad) |
 | 5. [Iteraciones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Iteraciones) |
 | 6. [Problemas](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Problemas) |
-| 7. [Autoevaluación y opiniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Autoevaluaci%C3%B3n-y-opiniones-personales) |
+| 7. [Autoevaluación y opiniones](https://github.com/ismapisma04/ISO25-ISO2-BC02/wiki/Autoevaluaci%C3%B3n-y-opiniones) |
 </div>
 
 ***
