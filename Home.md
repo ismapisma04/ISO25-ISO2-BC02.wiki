@@ -67,6 +67,7 @@
 | :-------------: | :-----------: | :------------: |
 | Hoja de planificación | Microsoft Excel | [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/TrabajoISO2.xlsx)|
 | Memoria del trabajo teórico parte 1| Adobe Acrobat Reader| [Abrir archivo](https://github.com/ismapisma04/ISO25-ISO2-BC02/blob/main/Documentos/PLANIFICACI%C3%93N%20PUD%20TRABAJO%20TEORICO%201.pdf)|
+| Memoria del trabajo teórico parte 2 | Word | [Abrir archivo](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/ainhoa_sanchez5_alu_uclm_es/Documents/TRABAJO%20TEORICO%202%20ISO%20II.docx?d=wb992b797f0364ebbb52df7444c264889&e=4%3a9c4619e16174497f93243e8a11b2cff9&sharingv2=true&fromShare=true&at=9)
 
 ***
 
