@@ -145,6 +145,9 @@ El objetivo es simular el desarrollo del proyecto, seleccionando un subconjunto 
 3.  Cliente MySQL Workbench.
 4.  Visual Paradigm.
 
+
+Tal y como se indica en la agenda de la planificación del trabajo, vamos a realizar los requisitos, análisis, diseños, e implementaciones de las 8 primeras iteraciones
+
 ***
 
 ## ✅ ITERACIÓN 1
