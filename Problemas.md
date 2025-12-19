@@ -2651,6 +2651,13 @@ evaluar valores individuales y bordes críticos.<o:p></o:p></p>
 
 ### **Implementación de las pruebas**
 
+Realizado por: Carlos Salgado Rojas
+
+<img width="1026" height="666" alt="image" src="https://github.com/user-attachments/assets/dde13b2b-493e-4d0b-b0ba-3a44ae3d3445" />
+<img width="838" height="372" alt="image" src="https://github.com/user-attachments/assets/ac033be6-937f-45ba-b1d0-644a3ae3beff" />
+<img width="903" height="638" alt="image" src="https://github.com/user-attachments/assets/35b20136-0917-4745-b274-fe703df57716" />
+<img width="685" height="690" alt="image" src="https://github.com/user-attachments/assets/ea3cce7a-0c58-4e71-ba5d-d8260c8615c8" />
+
 
 ***
 
