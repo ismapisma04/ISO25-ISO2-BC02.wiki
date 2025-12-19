@@ -3,7 +3,7 @@
 ***
 
 ## Diario del proyecto
-
+Como equipo, consideramos que el proyecto ha sido largo y laborioso, especialmente la realización de iteraciones y el seguimiento de la planificación. Además los problemas relativos a Maven a veces han resultado frustrantes de resolver 
 
 ***
 
