@@ -15,7 +15,7 @@ El equipo de desarrollo software de este trabajo ha determinado que es un trabaj
 
 ## Autoevaluación de cada integrante del grupo
 
-**Jesús Márquez Duque:** Como opinion personal considero que la asignatura es muy importante para saber como van las empresas de hoy en día, pero se hace un poco pesada, sobre todo con el trabajo. Sin embargo considero que el trabajo es algo largo para el corto tiempo disponible. Mi opinión es que la nota ideal es de 8.5   
+**Jesús Márquez Duque:** Como opinion personal considero que la asignatura es muy importante para saber como van las empresas de hoy en día, pero se hace un poco pesada, sobre todo con el trabajo. Mi opinión es que la nota ideal es de 8.5   
             
 **Ainhoa Sánchez Esteban:** Como opinión personal considero que la asignatura es buena para adquirir conocimientos prácticos y ayuda a desenvolverse en equipo. Sin embargo considero que el trabajo es algo largo para el corto tiempo disponible. Mi opinión es que la nota ideal es de 7  
                         
