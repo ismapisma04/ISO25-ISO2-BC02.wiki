@@ -8,19 +8,24 @@ Como equipo, consideramos que el proyecto ha sido largo y laborioso, especialmen
 ***
 
 ## Autoevaluación grupal
-
+El equipo de desarrollo software de este trabajo ha determinado que es un trabajo largo y completo y tras la realización de este consideramos que nuestra nota general ideal sería de 8
 
 
 ***
 
 ## Autoevaluación de cada integrante del grupo
 
-Jesús Márquez Duque: **8.5**                
-Ainhoa Sánchez Esteban: Como opinión personal considero que la asignatura es buena para adquirir conocimientos prácticos y ayuda a desenvolverse en equipo. Sin embargo considero que el trabajo es algo largo para el corto tiempo disponible. Mi opinión es que la nota ideal es de 7                          
-Ismael Serrano Usero:                             
-Carlos Salgado Rojas:                             
-Manuel Porrero Sierra:                        
-David Ruiz Sánchez:                          
+**Jesús Márquez Duque:** **8.5**    
+            
+**Ainhoa Sánchez Esteban:** Como opinión personal considero que la asignatura es buena para adquirir conocimientos prácticos y ayuda a desenvolverse en equipo. Sin embargo considero que el trabajo es algo largo para el corto tiempo disponible. Mi opinión es que la nota ideal es de 7  
+                        
+**Ismael Serrano Usero:**  
+                         
+**Carlos Salgado Rojas:**     
+                       
+**Manuel Porrero Sierra:**      
+                
+**David Ruiz Sánchez:**                      
 
 ***
 
