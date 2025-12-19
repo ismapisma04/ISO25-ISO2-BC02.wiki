@@ -25,12 +25,9 @@ David Ruiz Sánchez:
 ***
 
 ## Opinión crítica de la asignatura
-
-
+La opinión crítica es que es una asignatura bastante completa que te acerca bastante a el trabajo real de una empresa de software, permitiéndote adquirir una buena capacidad de organización y trabajo en equipo. Cambiaríamos un poco la forma en la que se planifica este trabajo haciéndolo más corto o ajustándolo más al corto tiempo disponible.
 ***
 
 ## Consejos
-
-No apuntarse a ISO 2 (Borrar)
-
+Para futuros estudiantes, aconsejamos realizar el trabajo poco a poco desde el primer día de la publicación del enunciado, para así conseguir completar el ejercicio eficientemente
 ***
