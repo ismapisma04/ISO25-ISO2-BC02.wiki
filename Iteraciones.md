@@ -550,16 +550,9 @@ Todo el código que se mostrará y se adjuntará a continuación corresponderá 
 <img width="773" height="662" alt="image" src="https://github.com/user-attachments/assets/cde8e88b-d0f8-4c54-b08c-afd8c8947366" />
 <img width="840" height="605" alt="image" src="https://github.com/user-attachments/assets/160e25db-b3f7-40e0-baa3-a95c4126bce0" />
 
-#### Clase VentanaGestionUsuarios
-
-
-
 #### Clase API_GestionarUsuarios
 
 <img width="806" height="802" alt="image" src="https://github.com/user-attachments/assets/c25b7de2-793c-4811-91fa-399b73506c30" />
-
-#### Clase MainBiblioteca
-
 
 
 ***
