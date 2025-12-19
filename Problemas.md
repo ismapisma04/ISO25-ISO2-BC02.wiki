@@ -86,16 +86,107 @@ Para realizar la implementación del problema 2, se ha usado Eclipse para realiz
 
 ### **Diseño de casos de prueba**
 
-#### > Unidades de prueba
+Realizado por: Jesús Márquez Duque y Carlos Salgado Rojas
+
+#### > UNIDADES DE PRUEBA
 
 * Clase principal: determinarTarifa
 * Método a probar: asignarTarifa
 * Clases objeto:
                   * Cliente.java
 
-#### > Variables a tener en cuenta
+#### > VARIABLES A TENER EN CUENTA
+
+Para probar el método asignarTarifa, vamos a tener, como métodos de interés, los getters de la clase objeto Cliente:
+* **cliente.getEdad() (Entero):** Indica la edad que tiene el cliente
+* **cliente.getFreqViajes() (Entero):** Indica la frecuencia que tiene el cliente para hacer viajes
+* **cliente.getTipViajero() (String):** Indica el estado civil del cliente que viaja
+* **cliente.getPrefClase() (String):** Indica el tipo de asiento del cliente que viaja
+* **cliente.getDestino() (String):** Indica el destino que desea el cliente
+* **cliente.getDispFinanciera() (Double):** Indica la disponibilidad financiera del cliente 
+* **cliente.isViajarConNiños() (Boolean):** Indica si el cliente viaja con niños o no
+
+#### > VALORES DE LOS CASOS DE PRUEBA
 
 
+<div align=center>
+
+
+Variables | Clases   de equivalencia | Conjuntos   de valores | Conjetura   de errores | Valores   totales
+-- | -- | -- | -- | --
+cliente.getEdad() | (-∞,18),   [18,25], (25, +∞) | -1,10,18,20,25,   30, 85 | 110 | 8
+cliente.getFreqViajes() | (-∞, 3),   [3,6), [6,9) [9, +∞) | -1, 0, 3,   5, 6, 8, 9, 11, 20 | 30 | 10
+cliente.getTipViajero() | {Vive   solo} | “Vive con   sus padres”, “Estudiante”, “Trabajador”, “Independiente” | “ ” | 5
+cliente.getPrefClase() | {Business} | “Turista”,   “Business” | “ ” | 3
+cliente.getDestino() | {Asia} | “Asia”,   “Europa”, “América” | “ ” | 4
+cliente.getDispFinanciera() | (-∞,   20000], (20000, 35000), (35000, +∞) | -10000, 0,   20000, 30000, 35000, 40000, 90000 | 100000 | 8
+cliente.isViajarConNiños() | Con   niños/Sin niños | True/False | Null | 3
+
+
+
+</div>
+
+#### > CÁLCULO MÁXIMO DE CASOS DE PRUEBA
+
+Para diseñar los casos de prueba, vamos a usar las siguientes estrategias:
+* **Each use:** 
+          *Consiste en cubrir cada valor de una variable con todos los valores de las otras variables, pero sin repetir combinaciones
+          * El número máximo de casos de prueba en este enfoque es el valor máximo de los valores de las variables consideradas
+          * Por lo tanto, tendremos 10 casos de prueba
+* **Pairwise:** 
+          * Consiste en buscar todas las combinaciones posibles de pares de valores entre las variables
+          * El número máximo de casos de prueba se obtiene multiplicando los dos valores máximos de los números de valores de las variables
+          * Por lo tanto, tendremos 80 casos de prueba (10*8)
+* **N-Wise:**
+          * Consiste en considerar todas las combinaciones posibles de valores entre las variables, multiplicando los números totales de valores de cada variable
+          * Este enfoque genera el mayor número de casos de prueba debido a la multiplicación de todos los valores posibles
+          * Por lo tanto, tendremos 115200 (8*10*5*3*4*8*3)
+
+#### > CONJUNTOS DE CASOS DE PRUEBA
+
+Vamos a obtener conjuntos de casos de prueba con las siguientes estrategias:
+* **Each use:** Explicado en el apartado anterior, obteniendo, como máximo, 10 casos de prueba 
+* **Pairwise:** Explicado en el apartado anterior, obteniendo, como máximo, 80 casos de prueba
+* **Cobertura de decisiones:** Consiste en evaluar cada decisión a valores true/false, cumpliéndose dicha cobertura cuando cada decisión se evalúe al menos una vez. En nuestro caso, cada decisión será una sentencia if else del pseudo, obteniéndose 5 casos de prueba
+* **Cobertura modificada de condiciones y decisiones (MC/DC):** Consiste en evaluar una condición y una decisión, ambas globales, a valores true/false, cumpliéndose dicha cobertura cuando cada posible valor de la condición global determina la salida de la decisión global tantas veces como el mínimo número de casos de prueba que se pueden obtener. En nuestro caso, esta premisa ha de cumplirse, al menos, 3 veces
+
+#### > EACH USE 
+
+<img width="1044" height="221" alt="image" src="https://github.com/user-attachments/assets/e672d468-21c1-44bc-a642-d6d0af1753b2" />
+
+#### > PAIRWISE 
+
+Debido a que son muchos casos de prueba para esta estrategia, vamos a mostrar los primeros 20 casos de prueba
+
+<img width="950" height="444" alt="image" src="https://github.com/user-attachments/assets/660d4438-992e-4296-82b5-ac05a8d755c7" />
+
+#### > COBERTURA DE DECISIONES
+
+<img width="659" height="134" alt="image" src="https://github.com/user-attachments/assets/0a39befc-6745-474a-962b-4b4a622f6a2b" />
+<img width="886" height="121" alt="image" src="https://github.com/user-attachments/assets/7e34c0bc-551b-4f7d-9db8-91782bb7eeac" />
+<img width="886" height="108" alt="image" src="https://github.com/user-attachments/assets/7d58032c-3ad8-4730-8ff0-077a94c07d14" />
+<img width="1046" height="317" alt="image" src="https://github.com/user-attachments/assets/434cc355-df24-4240-b494-8f1e6474c171" />
+<img width="886" height="347" alt="image" src="https://github.com/user-attachments/assets/9250bd5b-411a-48a3-ab6c-57ab29e2f9e8" />
+<img width="1038" height="296" alt="image" src="https://github.com/user-attachments/assets/3f5a128e-b20a-4343-abfb-42c49439cff6" />
+<img width="886" height="247" alt="image" src="https://github.com/user-attachments/assets/7814e042-1069-440d-907e-57499be64eb8" />
+<img width="1092" height="437" alt="image" src="https://github.com/user-attachments/assets/80fb52e8-a169-4502-9e9e-101f4173d04e" />
+<img width="1089" height="267" alt="image" src="https://github.com/user-attachments/assets/7a8ff5f3-2661-40c5-a7f4-8f087058dc91" />
+<img width="1050" height="441" alt="image" src="https://github.com/user-attachments/assets/27926a73-988b-4128-9b88-442a84b6ef89" />
+
+#### > COBERTURA MC/DC
+
+<img width="886" height="194" alt="image" src="https://github.com/user-attachments/assets/8cdd4184-69e8-433b-adfb-21bc7fb86f37" />
+
+Las condiciones dominantes equivalen a las sentencias if else 1, 2 y 5
+
+#### > OBSERVACIONES
+
+* **Combinatoria total (N-wise):** 46080 casos
+Este método genera todas las combinaciones posibles de los valores de las variables. Esta cobertura es completa ya que asegura que todas las combinaciones son probadas y detecta cualquier error relacionado con interacciones entre variables. Sin embargo, el número de casos puede ser muy alto, lo que incrementa el tiempo y costo de las pruebas
+* **Each-use: 10 casos**
+Este enfoque selecciona un conjunto reducido de pruebas en el que cada valor de cada variable se utiliza al menos una vez. Esto garantiza que todas las clases de equivalencia y límites se prueben. La cobertura es parcial, ya que no considera combinaciones entre valores de diferentes variables, pero es suficiente para validar individualmente cada valor y reducir la cantidad de pruebas
+* **Pairwise: 82 casos**
+Este método combina pares de valores de las variables, asegurando que cada par de valores sea probado al menos una vez. Se enfoca en detectar errores en interacciones entre dos variables. La cobertura es moderada, ya que asegura que los errores que dependen de interacciones entre pares de variables sean detectados, pero no cubre interacciones complejas entre tres o más variables
 
 
 ### **Implementación de las pruebas**
