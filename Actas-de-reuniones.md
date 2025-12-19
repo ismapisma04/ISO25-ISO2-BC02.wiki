@@ -25,6 +25,7 @@
 | [18º](#18º-acta) | Comienzo de la implementación del problema 3 | 26/11/2025 |
 | [19º](#19º-acta) | Continuación de las implementaciones de problemas 1, 2 y 3, , y cambio de algunas iteraciones | 02/12/2025 |
 | [20º](#20º-acta) | Finalización de las implementaciones de los problemas 1, 2 y 3, añadidos a la wiki, y nuevo supuesto | 06/12/2025 |
+| [21º](#21º-acta) | Finalización y entrega del trabajo teórico-práctico | 19/12/2025 |
 
 </div>
 
@@ -268,3 +269,10 @@ En la reunión del dia 6 de diciembre de 2025, se han implementados los tres pro
 
 ***
 
+## 21º Acta
+📅 **Fecha:** 19/12/2025  
+🎯 **Título:** Finalización y entrega del trabajo teórico-práctico         
+👥 **Asistencia:** Todos los integrantes
+
+### 📝 Detalles de la reunión
+En la reunión del 19 de diciembre de 2025, hemos revisado todos los integrantes el trabajo teórico práctico, siendo enviado ese mismo día
