@@ -25,7 +25,7 @@ El equipo de desarrollo software de este trabajo ha determinado que es un trabaj
                        
 **Manuel Porrero Sierra:** En mi opinión creo que la asignatura enseña bien como trabajar en equipo, como repartirse el trabajo y como administrar los tiempos a la hora de desarrollar un proyecto. También creo que el trabajo es un poco largo y hay partes del enunciado que pueden resultar confusas. Para mi, la nota ideal es 7     
                 
-**David Ruiz Sánchez:**                      
+**David Ruiz Sánchez:** En mi opinión al igual que mi compañero Ismael pienso que es muy enriquecedor obtener este tipo de asignaturas para saber trabajar en equipo y saber coordinarse. Sobre todo en el mundo laboral este trabajo simula un poco el mundo laboral y pienso que esto es algo bueno para que no llegue de sopetón a la hora de enfrentarnos a algo similar. Para mi la nota del trabajo es un 7                     
 
 ***
 
